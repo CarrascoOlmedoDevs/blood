@@ -212,7 +212,13 @@ pub fn push_scalar_op(mut e: Emit, mut fe: FnEmitter, c: FnCtx, m: BirModule, op
             let sty: str = match m.types[src_ty.to_u64()] { BirTypeNode.Bool => "i1", BirTypeNode.Scalar { scalar } => llvm_scalar(scalar), _ => llvm_ty(m, mut e.memo, src_ty) }
             let dty: str = match m.types[dst_ty.to_u64()] { BirTypeNode.Bool => "i1", BirTypeNode.Scalar { scalar } => llvm_scalar(scalar), _ => llvm_ty(m, mut e.memo, dst_ty) }
             let dst_sc = body_scalar(m, dst_ty)
-            if fe.monotonic_contracts && (kind is BirCastKind.FloatExtend | BirCastKind.FloatTrunc) && is_float(dst_sc) {
+            if c.target is LlvmTarget.X86_64Windows && kind is BirCastKind.FloatToIntSatUnsigned
+                && dst_sc is BirScalar.U64 && body_scalar(m, src_ty) is BirScalar.F64
+                && feeds_checked_add(c, fe, dst) {
+                fe.traps.allocs.push(text_def_row("@__blood_sat_index", SAT_INDEX_IR.clone(), true))
+                fe.traps.allocs.push(text_def_row("@__blood_sat_upper", SAT_UPPER_IR.clone(), true))
+                emit_ir2(mut e.out, fe, "  ~0 = call i64 @__blood_sat_index(double ~1)\n", 0, reg_ssa(fe, dst), reg_ssa(fe, src))
+            } else if fe.monotonic_contracts && (kind is BirCastKind.FloatExtend | BirCastKind.FloatTrunc) && is_float(dst_sc) {
                 let raw = "%fnan_r_${fresh_tmp(mut fe)}"
                 let s = fe.frame.regs[src.to_u64()]
                 emit_cast(mut e.out, fe, kind, body_scalar(m, src_ty), CastOperands { sty, dty, s, d: raw })
@@ -777,3 +783,23 @@ priv fn push_dev_check(mut out: str, target: LlvmTarget) {
     emit_check_print(mut out, mut fe, "pn", "ptr nonnull @.str_nl")
     out.push("  br label %done\ndone:\n  call void @_exit(i32 1)\n  unreachable\n}\n")
 }
+
+// A checked add already needs scalar overflow control flow. Leave bulk
+// conversions alone so LLVM can still vectorize them.
+priv fn feeds_checked_add(c: FnCtx, fe: FnEmitter, reg: u32) -> bool {
+    let .Some(pos) = fe.at else { return false }
+    let b = pos.block.to_u64()
+    if b >= c.f.blocks.len() || c.f.blocks[b].id != pos.block { return false }
+    let insts = c.f.blocks[b].insts
+    let i = pos.index + 1
+    if i < insts.len() && insts[i].op is BirOp.Const { .. } { i += 1 }
+    if i >= insts.len() { return false }
+    let .Binary { op: BirBinOp.IntAddChecked, lhs, rhs, .. } = insts[i].op else { return false }
+    lhs == reg || rhs == reg
+}
+
+// Ordered comparison maps NaN, negative inputs and both zeros to +0.
+// Only [0, 2^63) reaches fptosi. Keep the full-range intrinsic out of
+// line so the optimizer cannot speculate both conversions on AVX2.
+priv const SAT_INDEX_IR: str = "define internal i64 @__blood_sat_index(double %x) alwaysinline nounwind {\nentry:\n  %positive = fcmp ogt double %x, 0.0\n  %clamp = select i1 %positive, double %x, double 0.0\n  %small = fcmp olt double %clamp, 0x43E0000000000000\n  br i1 %small, label %narrow, label %full\nnarrow:\n  %value = fptosi double %clamp to i64\n  ret i64 %value\nfull:\n  %fallback = call i64 @__blood_sat_upper(double %x)\n  ret i64 %fallback\n}\n"
+priv const SAT_UPPER_IR: str = "define internal i64 @__blood_sat_upper(double %x) noinline cold nounwind {\n  %u = call i64 @llvm.fptoui.sat.i64.f64(double %x)\n  ret i64 %u\n}\n"
