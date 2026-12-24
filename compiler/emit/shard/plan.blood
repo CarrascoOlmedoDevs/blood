@@ -1,5 +1,5 @@
 /// Bridges `ClosedBundle` to `emit_closed_shards_v1_legacy` (`EmitFrozenTable` + `ReceiptBank`
-/// `Key.ShardObj` + 4 `ConstShard`s + 8 `GlueShard`s + rolling LPT `clang`).
+/// `Key.ShardObj` + 4 `ConstShard`s + 16 `GlueShard`s + rolling LPT `clang`).
 namespace blood.emit;
 
 pub const EMIT_FN_SHARD_COUNT: u32 = 128
@@ -428,7 +428,13 @@ priv fn emit_build_fn_shards(move prog: blood.query.ClosedBundle, move all_refs:
         if fn_units.len() == before { fail EmitFault.DuplicateUnit { name: emit_unit_file_name(uid) } }
     }
     let (shared_rt, fn_rows, fn_shards, dep, save_stamps) = emit_fn_shards_from_units_core(table, move label_by_id, fn_units.values_view(), insts, purpose, hints, workers, keep_rows, move cached_stamps, want_save, lto_classes)
-    let fsn = fn_shards.len(); let shards: Vec<ShardSpec> = Vec.with_capacity(fsn + 14u64)
+    // The receipt keeps even empty glue buckets. Reserve the runtime (if
+    // owned), present constants, function shards, glue and one entry or
+    // metadata record before moving any member vectors into the plan.
+    let rt_count = if prog.rt_mode is compiler.RtMode.Shared { 0u64 } else { 1u64 }
+    let glue_count = if fn_units.len() > 0 { EMIT_GLUE_SHARD_COUNT.to_u64() } else { 0u64 }
+    let cap = fn_shards.len() + rt_count + const_digests.len() + glue_count + 1u64
+    let shards: Vec<ShardSpec> = Vec.with_capacity(cap)
     if !(prog.rt_mode is compiler.RtMode.Shared) { shards.push(ShardSpec { kind: ShardKind.RtShard, spec_digest: blood.Hash.of_def(rt_key), members: [] }) }
     for cb: u32 in 0..EMIT_CONST_SHARD_COUNT { if const_digests.get_cloned(cb.to_u8()) is Option.Some(cdig) { shards.push(ShardSpec { kind: ShardKind.ConstShard { bucket: cb.to_u8() }, spec_digest: cdig, members: [] }) } }
     for fs in move fn_shards { shards.push(move fs) }
