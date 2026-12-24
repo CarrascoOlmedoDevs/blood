@@ -237,3 +237,28 @@ intervals include parity. This supports a local allocation reduction,
 without establishing an end-to-end speed or RSS improvement. No other
 CPU was measured for this host-only change. Generated code is unchanged
 in the checked workload.
+
+## Real application · bgrep
+
+Build the same bgrep.main at --opt 3 with all three compilers. All three
+Windows executables were 4,144,128 bytes. Repeat a block of 63 lines of
+`000 flat field normal science observation 1234567890123456789` and one
+line of `001 flagged event science observation 1234567890123456789`
+8,192 times with LF endings (32,473,088 bytes). Run two warmups and
+25 shuffled rounds per case, seed 243, capturing output. The --help
+startup proxy includes rendering and process exit. Its median was 5.670,
+5.675 and 5.664 ms in reference order. The complete invocation with
+`-c "flagged event" grep-fixture.txt` took 10.252, 10.219 and 10.216 ms.
+Every run returned exactly 8,192. The candidate's paired ratio vs official
+was 1.010x (0.984–1.027). No speedup established.
+
+## Open work
+
+Re-run native Linux before considering promotion of b962abe. Repeat
+same-duration gzip trials with pinned clocks, measure peak memory for
+the whole process tree and benchmark self-host PGO with separate training
+and held-out compilation workloads. The self-host builds in this series
+used different cache states and are not comparable timings. The complete
+compiler regression suite has not been run. The two compiler changes were
+evaluated independently. No performance number here represents a combined
+build.
