@@ -113,9 +113,8 @@ rather than attributing small timing differences to code changes.
 See [samples](samples.csv) and [summary](summary.csv). Each summary row
 contains median, p05, p95, median absolute deviation and the median of
 paired time ratios with 95% percentile bootstrap intervals (10,000 draws,
-NumPy seed 108). Values over one mean less time or less memory. The first
-and second variants in each group are the denominators' comparison baselines
-(ref and second, respectively). In the flags series these are fork1 and thin.
+NumPy seed 108). Values over one mean less time or less memory. The ratios divide the time or memory of the first
+and second variants in each group by the value for the current variant. In the flags series these are fork1 and thin.
 For independent blood bench controls, use ratios of medians and independent
 resampling because each executable calibrates its own batches.
 
@@ -140,7 +139,7 @@ intervals. Each CPU row is the wide synthetic trial.
 | Xeon 2650 v2 generic | 539.95 | 521.07 | 509.77 | 1.057x |
 
 All ten passes reproduced all 162 saved curve digests for every build.
-The estimated real speedup was 1.249x (95% interval 1.246–1.260) versus
+The estimated real speedup was 1.249x (95% interval 1.245–1.260) versus
 official and 1.055x (1.048–1.069) versus phase 1. In a post-hoc check,
 the first five passes at lower observed load gave 1.248x and the last
 five at higher load gave 1.260x. An unrelated local compilation overlapped
@@ -166,3 +165,75 @@ The baseline fork and the official seed are different source revisions.
 A single cached build spends significant time outside LLVM. These
 measurements do not isolate the original cast guard as the cause.
 No whole-compiler time or memory target has been met.
+
+## Follow-up and controls
+
+Ten fresh passes with less contention on the 32 curves at zero-based sorted
+positions 2, 7, ..., 157 (shuffle seed 809) gave 1.238x vs official
+(1.232–1.241) and 1.059x vs phase 1. This is a repeat on a subset, not
+another 32 independent stars. A second 28-round generic run on the Xeon v2
+gave 1.035x for the small case (0.908–1.333). The initial dip has not been
+established as a reproducible regression. All outputs remained identical.
+
+Copy [controls](controls/) outside any workspace and use the matching
+compiler and std-store. Run the following in that copy.
+
+```
+blood check bench.blood
+blood lint bench.blood
+blood test bench.blood
+blood bench --samples 15 --warmup-ms 100 --min-ms 50 --sums sums.tsv --save result.json bench.blood
+```
+
+All nine checksums agreed for every build. The initial sequential runs
+showed a large compression gap (39.5 vs 88.4 vs 90.9 microseconds) and
+different JSON times. To separate order effects we also used the linked
+Blood benchmark drivers with --samples 5 --warmup-ms 30 --min-ms 10,
+running each selected benchmark in its own process. Shuffle cases and
+implementations each round with seed 141. Discard one warmup, then record
+the median per case for 15 rounds. For this series fork0 is the extra
+pre-phase-1 control at 934966f. Some runs overlapped compiler lint.
+The paired series uses different calibration and cannot disprove a
+regression specific to the first configuration.
+
+| Paired case, ns/iteration | Official | CODEVS 1 | CODEVS 2 |
+|---|---:|---:|---:|
+| gzip | 62041 | 62981 | 61747 |
+| radix-2 FFT | 5280 | 5312 | 5306 |
+| checked index array | 4306 | 1877 | 1863 |
+| JSON and text | 41.0 | 39.5 | 39.2 |
+| 32 × 32 matrix | 3342 | 3336 | 3335 |
+| sorting and binary search | 37020 | 36870 | 36913 |
+| mean and variance | 5529 | 5530 | 5529 |
+
+The index case gained 2.311x over official but only 1.008x over phase 1.
+This one microbenchmark does not establish a general doubling of speed.
+The paired compression ratio was 1.006x (0.968–1.042). Keep the original
+series as well as the paired measurements for further investigation.
+
+## Shard allocation · 24f8b8d
+
+In compiler/emit/shard/plan.blood the fixed extra capacity of 14 slots
+predated the 16 glue buckets. With nine function shards the old reserve
+was 23 for 31 descriptors. The new code counts owned runtime, populated
+constant buckets, function shards, glue and exactly one entry or metadata
+record. The number of populated constant digests follows the bounded
+bucket loop in shard/plan/scan.blood. No shard ordering, IDs, cache keys
+or receipt rules change. Reverse this change independently with
+`git revert 24f8b8d`.
+
+The fixed-row proxy in controls/bench.blood reduced vector allocations
+from two to one and charged heap bytes from 3,600 to 2,056. Paired phase 1
+medians for the proxy were 52.49 and 27.72 ns. This measures one vector.
+All 31 actual IR shards matched phase 1 byte for byte and the DLL built
+under the same basename had the same SHA-256. The modified compiler built
+its own std-store. Targeted check and lint exited successfully with two
+existing needless-clone advisories outside the changed block.
+
+With 11 new paired Ryzen trials the shared-cache medians were 479.69
+and 473.41 ms, peaks 107.78 and 107.55 MiB. Unchanged rebuilds took
+383.50 and 380.68 ms, peaks 69.34 and 69.71 MiB. All four paired
+intervals include parity. This supports a local allocation reduction,
+without establishing an end-to-end speed or RSS improvement. No other
+CPU was measured for this host-only change. Generated code is unchanged
+in the checked workload.
