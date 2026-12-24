@@ -1,0 +1,47 @@
+name: CODEVS native Linux regression
+on:
+  push:
+    branches: [performance-phase3]
+    paths: ['.github/workflows/codevs-native.yml']
+permissions:
+  contents: read
+jobs:
+  native:
+    if: github.repository == 'CarrascoOlmedoDevs/blood'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      BLOOD_JOBS: "3"
+      BLOOD_CALLS: "off"
+      BLOOD_TEST_TIMEOUT_MS: "120000"
+      BLOOD_RELEASE_REPO: anomalyco/blood
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: bash .github/release/seed.sh linux-x86_64
+      - name: Build stage one
+        run: |
+          sh tools/stage-bootstrap-ws.sh "$RUNNER_TEMP/bootstrap-ws"
+          cd "$RUNNER_TEMP/bootstrap-ws"
+          blood build --db "$RUNNER_TEMP/stage1-db" blood.drive.main -o "$RUNNER_TEMP/blood"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Native smoke tests and numerical controls
+        run: |
+          blood --version
+          blood build --std-store "$RUNNER_TEMP/std-store"
+          export BLOOD_STD_STORE="$RUNNER_TEMP/std-store"
+          cp -r bench/bloodyastro/phase2/controls "$RUNNER_TEMP/controls"
+          cd "$RUNNER_TEMP/controls"
+          blood test bench.blood
+          blood bench --samples 11 --warmup-ms 100 --min-ms 50 --sums sums.tsv bench.blood
+      - uses: ./.github/actions/install-clang-23
+        if: always() && !cancelled()
+        with:
+          packages: clang-23 lld-23 libclang-rt-23-dev
+      - name: Compiler and standard library regression
+        if: always() && !cancelled()
+        run: |
+          test -x "$RUNNER_TEMP/blood"
+          blood load .
+          blood --frozen test compiler/ std/
