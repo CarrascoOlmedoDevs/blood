@@ -694,7 +694,7 @@ test "cc_identity_flags pins Darwin and passes --target= for ELF cross-targets a
     assert linux_arm64.contains("-fPIC") && linux_arm64.contains("-faddrsig")
     let empty_target = cc_identity_flags(blood.drive_core.EmitPurpose.Test, "  ", "", blood.drive_core.LtoMode.Thin)
     let (host_extra, host_addrsig): (u64, bool) = match cc_target_resolved("") {
-        Option.Some { value: pt } => if pt.is_windows() { (3u64, true) } else if pt.is_elf() { (1u64, true) } else { (0u64, !(blood.drive_core.link_apple_os(pt) is Option.Some)) }
+        Option.Some { value: pt } => if pt.is_windows() { (4u64, true) } else if pt.is_elf() { (1u64, true) } else { (0u64, !(blood.drive_core.link_apple_os(pt) is Option.Some)) }
         Option.None => (0u64, true)
     }
     let base_len: u64 = if host_addrsig { 8u64 } else { 7u64 }
@@ -1922,6 +1922,7 @@ test "Windows MSVC targets pass -ffile-compilation-dir=. and -fdebug-compilation
         for purpose in [blood.drive_core.EmitPurpose.Test, blood.drive_core.EmitPurpose.Dev, blood.drive_core.EmitPurpose.Release] {
             let flags = cc_identity_flags(purpose, target, "", blood.drive_core.LtoMode.Thin)
             assert flags.contains("-fms-runtime-lib=dll")
+            assert flags.contains("-mno-incremental-linker-compatible")
             assert flags.contains("-ffile-compilation-dir=.")
             assert flags.contains("-fdebug-compilation-dir=.")
             assert !flags.contains("-fPIC")
@@ -1930,6 +1931,7 @@ test "Windows MSVC targets pass -ffile-compilation-dir=. and -fdebug-compilation
     for non_win in ["x86_64-unknown-linux-gnu", "arm64-apple-darwin", "wasm32-unknown-unknown"] {
         let flags = cc_identity_flags(blood.drive_core.EmitPurpose.Test, non_win, "", blood.drive_core.LtoMode.Thin)
         assert !flags.contains("-fms-runtime-lib=dll")
+        assert !flags.contains("-mno-incremental-linker-compatible")
         assert !flags.contains("-ffile-compilation-dir=.")
         assert !flags.contains("-fdebug-compilation-dir=.")
     }

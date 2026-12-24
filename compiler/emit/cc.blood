@@ -67,6 +67,10 @@ priv fn cc_pre_target_flags_resolved(purpose: blood.drive_core.EmitPurpose, targ
     if cc_target_resolved(target) is Option.Some { value: pt } {
         if pt.is_windows() {
             out.push("-fms-runtime-lib=dll")
+            // The object CAS covers the COFF header too. Clang otherwise
+            // embeds the wall clock in TimeDateStamp, so rebuilding a
+            // damaged cache entry can never reproduce its trusted digest.
+            out.push("-mno-incremental-linker-compatible")
             out.push("-ffile-compilation-dir=.")
             out.push("-fdebug-compilation-dir=.")
         } else if pt.is_elf() {
