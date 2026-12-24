@@ -114,3 +114,54 @@ DLL hash. Link medians were 414.98 and 189.16 ms, respectively. Total
 wall medians were 1267.04 and 1076.82 ms. Concurrent builds made this
 series noisy. Both paired 95% intervals include parity. Keep the existing
 default and its fallback. The direct driver is already enabled.
+
+## Reproducible Windows objects · 443eec9
+
+The repeated corruption-recovery test in compiler/emit/object_receipt_tests.blood
+failed at the rebuilt object digest with the combined compiler (55/56,
+BLOOD_OBJ_CACHE=0). The fixture creates its own explicit host cache.
+Recompile the same exported LLVM shard twice with the manifest flags
+at least one second apart. Compare bytes 4–7 in the COFF header.
+Clang's timestamp changed, even though the input did not. Adding
+`-mno-incremental-linker-compatible` to compiler/emit/cc.blood for
+Windows targets zeroed the timestamp. It is included in compiler
+identity, invalidating prior keys. No digest check or recovery path
+changed. The supported Windows release link is already non-incremental.
+Revisit the flag if introducing an incremental image linker.
+
+Cross-target object probes passed for Windows x64 and ARM64. For the
+native x64 BLS build, use two new workspaces per compiler, disable
+the shared object cache, wait over one second between builds and hash
+every .o and the same-named result.dll. Matching object hashes changed
+from 0/26 to 26/26, with identical DLL hashes across all four builds.
+Rebuild the compiler and std-store, then run
+`blood test compiler/emit/object_receipt_tests.blood compiler/emit/cc_tests.blood`
+with BLOOD_OBJ_CACHE=0. All 195 tests ran and passed. The Windows
+flag-count test and cross-target expectations changed in cc_tests.blood.
+
+One correctness pass compared the official, combined and fixed builds
+on all 162 curves (9,711,377 observations). All output bytes matched.
+Eleven repetitions of the three synthetic BLS workloads also matched.
+This change addresses reproducibility. It adds no scientific speedup.
+
+The coff-* series repeats the five cache cases with fresh host caches
+and mutation 717 + round. Across 12 paired builds per case, every
+wall-time interval includes parity. The local medians were 469.83 and
+468.57 ms. The host medians were 598.11 and 618.69 ms. Matching DLL
+hashes were required for each pair, including the edited program.
+
+## Native regression and compiler profiling
+
+[First Linux run](https://github.com/CarrascoOlmedoDevs/blood/actions/runs/51487834204)
+built the compiler on Ubuntu 24.04 and passed native smoke and numerical
+controls. GitHub reported runner shutdown during the full suite.
+[The retry](https://github.com/CarrascoOlmedoDevs/blood/actions/runs/51491912309)
+uses five independent groups sharing one stage-one executable.
+
+For compiler PGO, build blood.drive.main from cfd64ca with the seed
+and --pgo generate, set LLVM_PROFILE_FILE to driver-%m.profraw in
+a fresh profile directory, build the std-store, check and test the
+phase 2 controls, then build the cast_add edge DLL. Merge with
+llvm-profdata merge. The IR profile contains 78,857 functions and
+1,084,148 blocks. Rebuild the compiler with --pgo use=<profile>
+and a separate std-store. Hold BLS out for evaluation.
