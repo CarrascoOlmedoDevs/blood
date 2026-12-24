@@ -35,13 +35,53 @@ jobs:
           cd "$RUNNER_TEMP/controls"
           blood test bench.blood
           blood bench --samples 11 --warmup-ms 100 --min-ms 50 --sums sums.tsv bench.blood
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: stage-one
+          path: ${{ runner.temp }}/blood
+          if-no-files-found: error
+          retention-days: 1
+  regression:
+    needs: native
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [std, driver, backend, frontend, other]
+    env:
+      BLOOD_JOBS: "2"
+      BLOOD_CALLS: "off"
+      BLOOD_TEST_TIMEOUT_MS: "120000"
+      GROUP: ${{ matrix.group }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: stage-one
+          path: ${{ runner.temp }}
       - uses: ./.github/actions/install-clang-23
-        if: always() && !cancelled()
         with:
           packages: clang-23 lld-23 libclang-rt-23-dev
-      - name: Compiler and standard library regression
-        if: always() && !cancelled()
+      - name: Native regression
         run: |
-          test -x "$RUNNER_TEMP/blood"
+          chmod u+x "$RUNNER_TEMP/blood"
+          export PATH="$RUNNER_TEMP:$PATH"
           blood load .
-          blood --frozen test compiler/ std/
+          paths=()
+          for path in std/ compiler/*/ compiler/*_spec.blood compiler/*_tests.blood; do
+            test -e "$path" || continue
+            case "$path" in
+              std/) part=std ;;
+              compiler/drive/|compiler/drive_core/) part=driver ;;
+              compiler/emit/|compiler/llvm/|compiler/codegen/|compiler/dev*/|compiler/asm/) part=backend ;;
+              compiler/check/|compiler/own/|compiler/resolve/|compiler/syntax/) part=frontend ;;
+              *) part=other ;;
+            esac
+            if [[ "$part" == "$GROUP" ]]; then paths+=("$path"); fi
+          done
+          test "${#paths[@]}" -gt 0
+          blood --frozen test "${paths[@]}"
