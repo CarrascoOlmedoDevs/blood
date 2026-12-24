@@ -1,0 +1,1912 @@
+cpu,case,variant,unit,round,value
+Ryzen 5600G,wide,official,ms,1,72.5705
+Ryzen 5600G,wide,official,ms,2,69.7957
+Ryzen 5600G,wide,official,ms,3,70.7862
+Ryzen 5600G,wide,official,ms,4,69.4807
+Ryzen 5600G,wide,official,ms,5,69.818
+Ryzen 5600G,wide,official,ms,6,70.2871
+Ryzen 5600G,wide,official,ms,7,69.6499
+Ryzen 5600G,wide,official,ms,8,81.4069
+Ryzen 5600G,wide,official,ms,9,71.6079
+Ryzen 5600G,wide,official,ms,10,69.5254
+Ryzen 5600G,wide,official,ms,11,70.071
+Ryzen 5600G,wide,official,ms,12,70.1825
+Ryzen 5600G,wide,official,ms,13,74.7149
+Ryzen 5600G,wide,official,ms,14,69.6989
+Ryzen 5600G,wide,official,ms,15,71.7604
+Ryzen 5600G,wide,fork1,ms,1,59.4262
+Ryzen 5600G,wide,fork1,ms,2,59.5586
+Ryzen 5600G,wide,fork1,ms,3,59.4803
+Ryzen 5600G,wide,fork1,ms,4,58.9332
+Ryzen 5600G,wide,fork1,ms,5,59.5649
+Ryzen 5600G,wide,fork1,ms,6,58.9925
+Ryzen 5600G,wide,fork1,ms,7,59.0812
+Ryzen 5600G,wide,fork1,ms,8,60.1633
+Ryzen 5600G,wide,fork1,ms,9,61.7264
+Ryzen 5600G,wide,fork1,ms,10,59.8614
+Ryzen 5600G,wide,fork1,ms,11,59.4606
+Ryzen 5600G,wide,fork1,ms,12,59.164
+Ryzen 5600G,wide,fork1,ms,13,60.129
+Ryzen 5600G,wide,fork1,ms,14,59.3021
+Ryzen 5600G,wide,fork1,ms,15,59.2543
+Ryzen 5600G,wide,fork2,ms,1,56.0803
+Ryzen 5600G,wide,fork2,ms,2,56.5541
+Ryzen 5600G,wide,fork2,ms,3,58.5895
+Ryzen 5600G,wide,fork2,ms,4,55.8058
+Ryzen 5600G,wide,fork2,ms,5,57.9274
+Ryzen 5600G,wide,fork2,ms,6,58.9116
+Ryzen 5600G,wide,fork2,ms,7,57.5698
+Ryzen 5600G,wide,fork2,ms,8,57.7742
+Ryzen 5600G,wide,fork2,ms,9,57.1907
+Ryzen 5600G,wide,fork2,ms,10,55.9576
+Ryzen 5600G,wide,fork2,ms,11,56.4228
+Ryzen 5600G,wide,fork2,ms,12,56.1968
+Ryzen 5600G,wide,fork2,ms,13,56.7029
+Ryzen 5600G,wide,fork2,ms,14,56.2469
+Ryzen 5600G,wide,fork2,ms,15,56.7714
+Ryzen 5600G,short-period,official,ms,1,61.8848
+Ryzen 5600G,short-period,official,ms,2,58.9681
+Ryzen 5600G,short-period,official,ms,3,83.7377
+Ryzen 5600G,short-period,official,ms,4,170.2367
+Ryzen 5600G,short-period,official,ms,5,52.7108
+Ryzen 5600G,short-period,official,ms,6,52.5686
+Ryzen 5600G,short-period,official,ms,7,52.6534
+Ryzen 5600G,short-period,official,ms,8,53.3752
+Ryzen 5600G,short-period,official,ms,9,53.0611
+Ryzen 5600G,short-period,official,ms,10,61.2934
+Ryzen 5600G,short-period,official,ms,11,53.2392
+Ryzen 5600G,short-period,official,ms,12,58.8574
+Ryzen 5600G,short-period,official,ms,13,55.6057
+Ryzen 5600G,short-period,official,ms,14,59.0038
+Ryzen 5600G,short-period,official,ms,15,55.9693
+Ryzen 5600G,short-period,fork1,ms,1,43.6364
+Ryzen 5600G,short-period,fork1,ms,2,47.8778
+Ryzen 5600G,short-period,fork1,ms,3,44.6748
+Ryzen 5600G,short-period,fork1,ms,4,43.7498
+Ryzen 5600G,short-period,fork1,ms,5,44.066
+Ryzen 5600G,short-period,fork1,ms,6,43.191
+Ryzen 5600G,short-period,fork1,ms,7,42.7423
+Ryzen 5600G,short-period,fork1,ms,8,43.1322
+Ryzen 5600G,short-period,fork1,ms,9,43.5343
+Ryzen 5600G,short-period,fork1,ms,10,45.9664
+Ryzen 5600G,short-period,fork1,ms,11,47.9275
+Ryzen 5600G,short-period,fork1,ms,12,44.1331
+Ryzen 5600G,short-period,fork1,ms,13,49.3486
+Ryzen 5600G,short-period,fork1,ms,14,52.6901
+Ryzen 5600G,short-period,fork1,ms,15,44.3753
+Ryzen 5600G,short-period,fork2,ms,1,39.5947
+Ryzen 5600G,short-period,fork2,ms,2,41.0481
+Ryzen 5600G,short-period,fork2,ms,3,40.5696
+Ryzen 5600G,short-period,fork2,ms,4,41.0022
+Ryzen 5600G,short-period,fork2,ms,5,39.4534
+Ryzen 5600G,short-period,fork2,ms,6,39.4079
+Ryzen 5600G,short-period,fork2,ms,7,39.5846
+Ryzen 5600G,short-period,fork2,ms,8,39.1506
+Ryzen 5600G,short-period,fork2,ms,9,47.3424
+Ryzen 5600G,short-period,fork2,ms,10,39.6754
+Ryzen 5600G,short-period,fork2,ms,11,43.8639
+Ryzen 5600G,short-period,fork2,ms,12,42.3048
+Ryzen 5600G,short-period,fork2,ms,13,40.5166
+Ryzen 5600G,short-period,fork2,ms,14,39.9884
+Ryzen 5600G,short-period,fork2,ms,15,46.6545
+Ryzen 5600G,small,official,ms,1,16.8742
+Ryzen 5600G,small,official,ms,2,16.8099
+Ryzen 5600G,small,official,ms,3,19.9993
+Ryzen 5600G,small,official,ms,4,21.6276
+Ryzen 5600G,small,official,ms,5,16.8916
+Ryzen 5600G,small,official,ms,6,18.4096
+Ryzen 5600G,small,official,ms,7,17.1161
+Ryzen 5600G,small,official,ms,8,17.0791
+Ryzen 5600G,small,official,ms,9,16.9266
+Ryzen 5600G,small,official,ms,10,19.4052
+Ryzen 5600G,small,official,ms,11,19.6048
+Ryzen 5600G,small,official,ms,12,20.8287
+Ryzen 5600G,small,official,ms,13,17.0404
+Ryzen 5600G,small,official,ms,14,17.1003
+Ryzen 5600G,small,official,ms,15,16.8279
+Ryzen 5600G,small,fork1,ms,1,15.9387
+Ryzen 5600G,small,fork1,ms,2,16.107
+Ryzen 5600G,small,fork1,ms,3,15.8288
+Ryzen 5600G,small,fork1,ms,4,15.8427
+Ryzen 5600G,small,fork1,ms,5,17.5132
+Ryzen 5600G,small,fork1,ms,6,19.4638
+Ryzen 5600G,small,fork1,ms,7,16.3521
+Ryzen 5600G,small,fork1,ms,8,17.3212
+Ryzen 5600G,small,fork1,ms,9,17.5302
+Ryzen 5600G,small,fork1,ms,10,17.0457
+Ryzen 5600G,small,fork1,ms,11,15.8135
+Ryzen 5600G,small,fork1,ms,12,15.9065
+Ryzen 5600G,small,fork1,ms,13,16.2357
+Ryzen 5600G,small,fork1,ms,14,16.1933
+Ryzen 5600G,small,fork1,ms,15,16.6332
+Ryzen 5600G,small,fork2,ms,1,15.8637
+Ryzen 5600G,small,fork2,ms,2,15.5578
+Ryzen 5600G,small,fork2,ms,3,16.3593
+Ryzen 5600G,small,fork2,ms,4,17.4116
+Ryzen 5600G,small,fork2,ms,5,15.6861
+Ryzen 5600G,small,fork2,ms,6,15.4924
+Ryzen 5600G,small,fork2,ms,7,16.5531
+Ryzen 5600G,small,fork2,ms,8,15.4672
+Ryzen 5600G,small,fork2,ms,9,15.4976
+Ryzen 5600G,small,fork2,ms,10,17.4124
+Ryzen 5600G,small,fork2,ms,11,15.4379
+Ryzen 5600G,small,fork2,ms,12,15.437
+Ryzen 5600G,small,fork2,ms,13,15.5606
+Ryzen 5600G,small,fork2,ms,14,15.5307
+Ryzen 5600G,small,fork2,ms,15,15.5084
+2680v4,wide,official,ms,1,213.4859
+2680v4,wide,official,ms,2,239.8036
+2680v4,wide,official,ms,3,180.684
+2680v4,wide,official,ms,4,217.5056
+2680v4,wide,official,ms,5,209.7391
+2680v4,wide,official,ms,6,244.6838
+2680v4,wide,official,ms,7,202.1124
+2680v4,wide,official,ms,8,222.4247
+2680v4,wide,official,ms,9,205.7883
+2680v4,wide,official,ms,10,223.3203
+2680v4,wide,official,ms,11,201.3195
+2680v4,wide,official,ms,12,182.2037
+2680v4,wide,official,ms,13,240.095
+2680v4,wide,official,ms,14,223.2539
+2680v4,wide,official,ms,15,193.1192
+2680v4,wide,official,ms,16,228.9407
+2680v4,wide,official,ms,17,237.1457
+2680v4,wide,official,ms,18,246.609
+2680v4,wide,official,ms,19,214.3083
+2680v4,wide,official,ms,20,224.7783
+2680v4,wide,official,ms,21,188.9251
+2680v4,wide,official,ms,22,221.7662
+2680v4,wide,official,ms,23,199.4307
+2680v4,wide,official,ms,24,241.7895
+2680v4,wide,official,ms,25,225.0537
+2680v4,wide,fork1,ms,1,150.1114
+2680v4,wide,fork1,ms,2,154.5153
+2680v4,wide,fork1,ms,3,163.6194
+2680v4,wide,fork1,ms,4,193.8124
+2680v4,wide,fork1,ms,5,178.4337
+2680v4,wide,fork1,ms,6,188.2021
+2680v4,wide,fork1,ms,7,199.408
+2680v4,wide,fork1,ms,8,184.3877
+2680v4,wide,fork1,ms,9,145.3572
+2680v4,wide,fork1,ms,10,196.5996
+2680v4,wide,fork1,ms,11,185.2718
+2680v4,wide,fork1,ms,12,150.7505
+2680v4,wide,fork1,ms,13,195.995
+2680v4,wide,fork1,ms,14,150.7572
+2680v4,wide,fork1,ms,15,195.0426
+2680v4,wide,fork1,ms,16,161.8973
+2680v4,wide,fork1,ms,17,174.5942
+2680v4,wide,fork1,ms,18,172.8699
+2680v4,wide,fork1,ms,19,149.9285
+2680v4,wide,fork1,ms,20,192.9633
+2680v4,wide,fork1,ms,21,173.9608
+2680v4,wide,fork1,ms,22,188.8371
+2680v4,wide,fork1,ms,23,200.0312
+2680v4,wide,fork1,ms,24,186.0804
+2680v4,wide,fork1,ms,25,192.2649
+2680v4,wide,fork2,ms,1,177.2454
+2680v4,wide,fork2,ms,2,172.9677
+2680v4,wide,fork2,ms,3,189.6164
+2680v4,wide,fork2,ms,4,198.4663
+2680v4,wide,fork2,ms,5,160.5285
+2680v4,wide,fork2,ms,6,173.8928
+2680v4,wide,fork2,ms,7,164.0312
+2680v4,wide,fork2,ms,8,152.5357
+2680v4,wide,fork2,ms,9,197.73
+2680v4,wide,fork2,ms,10,152.1284
+2680v4,wide,fork2,ms,11,217.2877
+2680v4,wide,fork2,ms,12,174.1766
+2680v4,wide,fork2,ms,13,167.564
+2680v4,wide,fork2,ms,14,168.6203
+2680v4,wide,fork2,ms,15,182.8803
+2680v4,wide,fork2,ms,16,167.6312
+2680v4,wide,fork2,ms,17,151.4857
+2680v4,wide,fork2,ms,18,150.5674
+2680v4,wide,fork2,ms,19,180.8034
+2680v4,wide,fork2,ms,20,198.1573
+2680v4,wide,fork2,ms,21,151.0778
+2680v4,wide,fork2,ms,22,176.0087
+2680v4,wide,fork2,ms,23,151.7645
+2680v4,wide,fork2,ms,24,161.2567
+2680v4,wide,fork2,ms,25,149.2373
+2680v4,short-period,official,ms,1,192.9547
+2680v4,short-period,official,ms,2,182.184
+2680v4,short-period,official,ms,3,163.9629
+2680v4,short-period,official,ms,4,181.3551
+2680v4,short-period,official,ms,5,165.239
+2680v4,short-period,official,ms,6,182.9066
+2680v4,short-period,official,ms,7,189.3624
+2680v4,short-period,official,ms,8,215.0011
+2680v4,short-period,official,ms,9,185.9736
+2680v4,short-period,official,ms,10,184.8981
+2680v4,short-period,official,ms,11,220.2707
+2680v4,short-period,official,ms,12,154.2465
+2680v4,short-period,official,ms,13,194.8069
+2680v4,short-period,official,ms,14,179.864
+2680v4,short-period,official,ms,15,199.8902
+2680v4,short-period,official,ms,16,211.1715
+2680v4,short-period,official,ms,17,205.0931
+2680v4,short-period,official,ms,18,192.1785
+2680v4,short-period,official,ms,19,175.8724
+2680v4,short-period,official,ms,20,179.0074
+2680v4,short-period,official,ms,21,166.5893
+2680v4,short-period,official,ms,22,178.9947
+2680v4,short-period,official,ms,23,154.4169
+2680v4,short-period,official,ms,24,209.4996
+2680v4,short-period,official,ms,25,154.581
+2680v4,short-period,fork1,ms,1,146.5382
+2680v4,short-period,fork1,ms,2,145.6551
+2680v4,short-period,fork1,ms,3,138.4124
+2680v4,short-period,fork1,ms,4,129.1131
+2680v4,short-period,fork1,ms,5,148.4336
+2680v4,short-period,fork1,ms,6,147.9343
+2680v4,short-period,fork1,ms,7,136.7033
+2680v4,short-period,fork1,ms,8,131.0928
+2680v4,short-period,fork1,ms,9,142.4742
+2680v4,short-period,fork1,ms,10,118.7546
+2680v4,short-period,fork1,ms,11,127.6812
+2680v4,short-period,fork1,ms,12,168.8817
+2680v4,short-period,fork1,ms,13,133.2088
+2680v4,short-period,fork1,ms,14,136.4138
+2680v4,short-period,fork1,ms,15,174.9233
+2680v4,short-period,fork1,ms,16,126.486
+2680v4,short-period,fork1,ms,17,186.6739
+2680v4,short-period,fork1,ms,18,119.0514
+2680v4,short-period,fork1,ms,19,143.8292
+2680v4,short-period,fork1,ms,20,159.0467
+2680v4,short-period,fork1,ms,21,140.686
+2680v4,short-period,fork1,ms,22,134.5073
+2680v4,short-period,fork1,ms,23,161.1841
+2680v4,short-period,fork1,ms,24,137.2129
+2680v4,short-period,fork1,ms,25,131.306
+2680v4,short-period,fork2,ms,1,135.3225
+2680v4,short-period,fork2,ms,2,184.175
+2680v4,short-period,fork2,ms,3,137.8195
+2680v4,short-period,fork2,ms,4,175.3553
+2680v4,short-period,fork2,ms,5,142.9627
+2680v4,short-period,fork2,ms,6,141.5097
+2680v4,short-period,fork2,ms,7,149.2065
+2680v4,short-period,fork2,ms,8,131.8181
+2680v4,short-period,fork2,ms,9,146.7525
+2680v4,short-period,fork2,ms,10,148.9598
+2680v4,short-period,fork2,ms,11,163.319
+2680v4,short-period,fork2,ms,12,132.9183
+2680v4,short-period,fork2,ms,13,146.2104
+2680v4,short-period,fork2,ms,14,168.5743
+2680v4,short-period,fork2,ms,15,127.5547
+2680v4,short-period,fork2,ms,16,120.7633
+2680v4,short-period,fork2,ms,17,122.484
+2680v4,short-period,fork2,ms,18,121.606
+2680v4,short-period,fork2,ms,19,140.1856
+2680v4,short-period,fork2,ms,20,131.9429
+2680v4,short-period,fork2,ms,21,177.3171
+2680v4,short-period,fork2,ms,22,163.5897
+2680v4,short-period,fork2,ms,23,126.2058
+2680v4,short-period,fork2,ms,24,136.6839
+2680v4,short-period,fork2,ms,25,129.1138
+2680v4,small,official,ms,1,41.7489
+2680v4,small,official,ms,2,34.4454
+2680v4,small,official,ms,3,34.7973
+2680v4,small,official,ms,4,48.0187
+2680v4,small,official,ms,5,36.4382
+2680v4,small,official,ms,6,42.2047
+2680v4,small,official,ms,7,49.9472
+2680v4,small,official,ms,8,38.5891
+2680v4,small,official,ms,9,47.5729
+2680v4,small,official,ms,10,35.9652
+2680v4,small,official,ms,11,35.5562
+2680v4,small,official,ms,12,34.6273
+2680v4,small,official,ms,13,45.2586
+2680v4,small,official,ms,14,35.253
+2680v4,small,official,ms,15,35.4953
+2680v4,small,official,ms,16,50.6076
+2680v4,small,official,ms,17,34.7757
+2680v4,small,official,ms,18,50.4818
+2680v4,small,official,ms,19,36.8249
+2680v4,small,official,ms,20,42.6674
+2680v4,small,official,ms,21,35.1316
+2680v4,small,official,ms,22,34.7436
+2680v4,small,official,ms,23,34.5099
+2680v4,small,official,ms,24,35.6235
+2680v4,small,official,ms,25,48.0242
+2680v4,small,fork1,ms,1,31.8318
+2680v4,small,fork1,ms,2,57.5508
+2680v4,small,fork1,ms,3,32.7817
+2680v4,small,fork1,ms,4,32.4586
+2680v4,small,fork1,ms,5,32.3582
+2680v4,small,fork1,ms,6,48.875
+2680v4,small,fork1,ms,7,34.1367
+2680v4,small,fork1,ms,8,32.7243
+2680v4,small,fork1,ms,9,65.1659
+2680v4,small,fork1,ms,10,32.1763
+2680v4,small,fork1,ms,11,32.5522
+2680v4,small,fork1,ms,12,44.3523
+2680v4,small,fork1,ms,13,32.9276
+2680v4,small,fork1,ms,14,32.4473
+2680v4,small,fork1,ms,15,34.2199
+2680v4,small,fork1,ms,16,56.2586
+2680v4,small,fork1,ms,17,67.6122
+2680v4,small,fork1,ms,18,32.782
+2680v4,small,fork1,ms,19,37.428
+2680v4,small,fork1,ms,20,34.5845
+2680v4,small,fork1,ms,21,33.0233
+2680v4,small,fork1,ms,22,32.8516
+2680v4,small,fork1,ms,23,33.2767
+2680v4,small,fork1,ms,24,32.4134
+2680v4,small,fork1,ms,25,32.9166
+2680v4,small,fork2,ms,1,33.9335
+2680v4,small,fork2,ms,2,32.5527
+2680v4,small,fork2,ms,3,44.3557
+2680v4,small,fork2,ms,4,33.3366
+2680v4,small,fork2,ms,5,32.7435
+2680v4,small,fork2,ms,6,33.0726
+2680v4,small,fork2,ms,7,37.5628
+2680v4,small,fork2,ms,8,32.6281
+2680v4,small,fork2,ms,9,32.5402
+2680v4,small,fork2,ms,10,47.9788
+2680v4,small,fork2,ms,11,32.441
+2680v4,small,fork2,ms,12,32.298
+2680v4,small,fork2,ms,13,32.7647
+2680v4,small,fork2,ms,14,32.8475
+2680v4,small,fork2,ms,15,33.8796
+2680v4,small,fork2,ms,16,32.5018
+2680v4,small,fork2,ms,17,38.2068
+2680v4,small,fork2,ms,18,32.5781
+2680v4,small,fork2,ms,19,51.4603
+2680v4,small,fork2,ms,20,37.0708
+2680v4,small,fork2,ms,21,44.726
+2680v4,small,fork2,ms,22,33.34
+2680v4,small,fork2,ms,23,35.0444
+2680v4,small,fork2,ms,24,38.093
+2680v4,small,fork2,ms,25,52.0184
+2650v4,wide,official,ms,1,293.9791
+2650v4,wide,official,ms,2,208.3251
+2650v4,wide,official,ms,3,224.1164
+2650v4,wide,official,ms,4,204.0578
+2650v4,wide,official,ms,5,249.0499
+2650v4,wide,official,ms,6,268.8953
+2650v4,wide,official,ms,7,274.2843
+2650v4,wide,official,ms,8,235.1891
+2650v4,wide,official,ms,9,206.9167
+2650v4,wide,official,ms,10,226.0365
+2650v4,wide,official,ms,11,226.5028
+2650v4,wide,official,ms,12,225.2186
+2650v4,wide,official,ms,13,207.463
+2650v4,wide,official,ms,14,206.5443
+2650v4,wide,official,ms,15,254.1064
+2650v4,wide,official,ms,16,206.0606
+2650v4,wide,official,ms,17,254.4233
+2650v4,wide,official,ms,18,240.6681
+2650v4,wide,official,ms,19,282.1166
+2650v4,wide,official,ms,20,255.378
+2650v4,wide,official,ms,21,207.2365
+2650v4,wide,official,ms,22,254.383
+2650v4,wide,official,ms,23,222.8374
+2650v4,wide,official,ms,24,219.2169
+2650v4,wide,official,ms,25,280.9035
+2650v4,wide,fork1,ms,1,188.4748
+2650v4,wide,fork1,ms,2,186.088
+2650v4,wide,fork1,ms,3,171.4227
+2650v4,wide,fork1,ms,4,272.4613
+2650v4,wide,fork1,ms,5,172.5266
+2650v4,wide,fork1,ms,6,171.9469
+2650v4,wide,fork1,ms,7,189.8516
+2650v4,wide,fork1,ms,8,170.8608
+2650v4,wide,fork1,ms,9,212.3473
+2650v4,wide,fork1,ms,10,182.6179
+2650v4,wide,fork1,ms,11,185.5958
+2650v4,wide,fork1,ms,12,190.1126
+2650v4,wide,fork1,ms,13,187.7654
+2650v4,wide,fork1,ms,14,190.3799
+2650v4,wide,fork1,ms,15,186.383
+2650v4,wide,fork1,ms,16,181.664
+2650v4,wide,fork1,ms,17,167.2077
+2650v4,wide,fork1,ms,18,182.0583
+2650v4,wide,fork1,ms,19,184.9244
+2650v4,wide,fork1,ms,20,188.1308
+2650v4,wide,fork1,ms,21,187.3197
+2650v4,wide,fork1,ms,22,200.941
+2650v4,wide,fork1,ms,23,269.9308
+2650v4,wide,fork1,ms,24,173.1579
+2650v4,wide,fork1,ms,25,167.3048
+2650v4,wide,fork2,ms,1,169.2877
+2650v4,wide,fork2,ms,2,283.1452
+2650v4,wide,fork2,ms,3,167.9294
+2650v4,wide,fork2,ms,4,189.1548
+2650v4,wide,fork2,ms,5,186.3486
+2650v4,wide,fork2,ms,6,173.8844
+2650v4,wide,fork2,ms,7,226.8417
+2650v4,wide,fork2,ms,8,174.3409
+2650v4,wide,fork2,ms,9,202.451
+2650v4,wide,fork2,ms,10,228.8542
+2650v4,wide,fork2,ms,11,169.578
+2650v4,wide,fork2,ms,12,221.6736
+2650v4,wide,fork2,ms,13,204.4686
+2650v4,wide,fork2,ms,14,215.2819
+2650v4,wide,fork2,ms,15,205.9121
+2650v4,wide,fork2,ms,16,198.2306
+2650v4,wide,fork2,ms,17,218.1685
+2650v4,wide,fork2,ms,18,171.0418
+2650v4,wide,fork2,ms,19,171.2739
+2650v4,wide,fork2,ms,20,205.2974
+2650v4,wide,fork2,ms,21,186.6976
+2650v4,wide,fork2,ms,22,170.6217
+2650v4,wide,fork2,ms,23,189.2836
+2650v4,wide,fork2,ms,24,205.799
+2650v4,wide,fork2,ms,25,169.0398
+2650v4,short-period,official,ms,1,183.0766
+2650v4,short-period,official,ms,2,244.3812
+2650v4,short-period,official,ms,3,193.6392
+2650v4,short-period,official,ms,4,235.732
+2650v4,short-period,official,ms,5,195.1197
+2650v4,short-period,official,ms,6,273.276
+2650v4,short-period,official,ms,7,178.4679
+2650v4,short-period,official,ms,8,177.0821
+2650v4,short-period,official,ms,9,174.5628
+2650v4,short-period,official,ms,10,177.4745
+2650v4,short-period,official,ms,11,193.1957
+2650v4,short-period,official,ms,12,193.2872
+2650v4,short-period,official,ms,13,175.8763
+2650v4,short-period,official,ms,14,190.0899
+2650v4,short-period,official,ms,15,220.0196
+2650v4,short-period,official,ms,16,196.2006
+2650v4,short-period,official,ms,17,176.0072
+2650v4,short-period,official,ms,18,183.4965
+2650v4,short-period,official,ms,19,175.9206
+2650v4,short-period,official,ms,20,210.9913
+2650v4,short-period,official,ms,21,177.829
+2650v4,short-period,official,ms,22,209.804
+2650v4,short-period,official,ms,23,175.8854
+2650v4,short-period,official,ms,24,175.8651
+2650v4,short-period,official,ms,25,206.1255
+2650v4,short-period,fork1,ms,1,157.9578
+2650v4,short-period,fork1,ms,2,151.5462
+2650v4,short-period,fork1,ms,3,135.8818
+2650v4,short-period,fork1,ms,4,151.135
+2650v4,short-period,fork1,ms,5,141.0567
+2650v4,short-period,fork1,ms,6,140.1274
+2650v4,short-period,fork1,ms,7,138.8963
+2650v4,short-period,fork1,ms,8,237.7481
+2650v4,short-period,fork1,ms,9,155.9342
+2650v4,short-period,fork1,ms,10,250.9688
+2650v4,short-period,fork1,ms,11,137.8307
+2650v4,short-period,fork1,ms,12,256.3424
+2650v4,short-period,fork1,ms,13,137.2849
+2650v4,short-period,fork1,ms,14,139.8777
+2650v4,short-period,fork1,ms,15,138.2196
+2650v4,short-period,fork1,ms,16,182.7486
+2650v4,short-period,fork1,ms,17,149.7933
+2650v4,short-period,fork1,ms,18,151.364
+2650v4,short-period,fork1,ms,19,218.7871
+2650v4,short-period,fork1,ms,20,170.2315
+2650v4,short-period,fork1,ms,21,183.5806
+2650v4,short-period,fork1,ms,22,152.2266
+2650v4,short-period,fork1,ms,23,197.1706
+2650v4,short-period,fork1,ms,24,175.8763
+2650v4,short-period,fork1,ms,25,178.6182
+2650v4,short-period,fork2,ms,1,149.9913
+2650v4,short-period,fork2,ms,2,141.1041
+2650v4,short-period,fork2,ms,3,156.9829
+2650v4,short-period,fork2,ms,4,139.5385
+2650v4,short-period,fork2,ms,5,149.0594
+2650v4,short-period,fork2,ms,6,139.8751
+2650v4,short-period,fork2,ms,7,155.0936
+2650v4,short-period,fork2,ms,8,151.2197
+2650v4,short-period,fork2,ms,9,137.8567
+2650v4,short-period,fork2,ms,10,136.9788
+2650v4,short-period,fork2,ms,11,137.9701
+2650v4,short-period,fork2,ms,12,144.7047
+2650v4,short-period,fork2,ms,13,167.1213
+2650v4,short-period,fork2,ms,14,222.1173
+2650v4,short-period,fork2,ms,15,139.9319
+2650v4,short-period,fork2,ms,16,157.2768
+2650v4,short-period,fork2,ms,17,138.0295
+2650v4,short-period,fork2,ms,18,217.815
+2650v4,short-period,fork2,ms,19,138.3217
+2650v4,short-period,fork2,ms,20,139.1248
+2650v4,short-period,fork2,ms,21,151.6876
+2650v4,short-period,fork2,ms,22,138.7461
+2650v4,short-period,fork2,ms,23,151.3676
+2650v4,short-period,fork2,ms,24,137.297
+2650v4,short-period,fork2,ms,25,138.075
+2650v4,small,official,ms,1,61.9062
+2650v4,small,official,ms,2,40.5935
+2650v4,small,official,ms,3,39.7057
+2650v4,small,official,ms,4,39.4899
+2650v4,small,official,ms,5,80.6332
+2650v4,small,official,ms,6,43.5424
+2650v4,small,official,ms,7,40.7467
+2650v4,small,official,ms,8,47.9371
+2650v4,small,official,ms,9,40.5872
+2650v4,small,official,ms,10,40.5572
+2650v4,small,official,ms,11,39.6303
+2650v4,small,official,ms,12,40.1306
+2650v4,small,official,ms,13,39.9812
+2650v4,small,official,ms,14,57.0251
+2650v4,small,official,ms,15,40.3408
+2650v4,small,official,ms,16,73.3106
+2650v4,small,official,ms,17,39.5793
+2650v4,small,official,ms,18,41.0974
+2650v4,small,official,ms,19,40.4678
+2650v4,small,official,ms,20,40.6961
+2650v4,small,official,ms,21,69.0942
+2650v4,small,official,ms,22,40.0219
+2650v4,small,official,ms,23,56.4968
+2650v4,small,official,ms,24,49.7219
+2650v4,small,official,ms,25,39.9045
+2650v4,small,fork1,ms,1,37.786
+2650v4,small,fork1,ms,2,36.9083
+2650v4,small,fork1,ms,3,38.3089
+2650v4,small,fork1,ms,4,37.558
+2650v4,small,fork1,ms,5,38.6106
+2650v4,small,fork1,ms,6,37.5448
+2650v4,small,fork1,ms,7,38.6175
+2650v4,small,fork1,ms,8,38.0979
+2650v4,small,fork1,ms,9,63.0696
+2650v4,small,fork1,ms,10,38.0232
+2650v4,small,fork1,ms,11,37.3341
+2650v4,small,fork1,ms,12,51.061
+2650v4,small,fork1,ms,13,77.397
+2650v4,small,fork1,ms,14,38.9956
+2650v4,small,fork1,ms,15,37.5533
+2650v4,small,fork1,ms,16,36.6476
+2650v4,small,fork1,ms,17,37.3005
+2650v4,small,fork1,ms,18,36.7517
+2650v4,small,fork1,ms,19,38.3002
+2650v4,small,fork1,ms,20,48.7408
+2650v4,small,fork1,ms,21,48.5389
+2650v4,small,fork1,ms,22,46.7563
+2650v4,small,fork1,ms,23,41.6149
+2650v4,small,fork1,ms,24,37.969
+2650v4,small,fork1,ms,25,38.7394
+2650v4,small,fork2,ms,1,49.071
+2650v4,small,fork2,ms,2,37.4347
+2650v4,small,fork2,ms,3,37.1407
+2650v4,small,fork2,ms,4,66.4183
+2650v4,small,fork2,ms,5,36.9092
+2650v4,small,fork2,ms,6,37.9988
+2650v4,small,fork2,ms,7,38.4148
+2650v4,small,fork2,ms,8,37.7533
+2650v4,small,fork2,ms,9,37.5125
+2650v4,small,fork2,ms,10,38.9883
+2650v4,small,fork2,ms,11,37.8454
+2650v4,small,fork2,ms,12,53.692
+2650v4,small,fork2,ms,13,47.4187
+2650v4,small,fork2,ms,14,40.4641
+2650v4,small,fork2,ms,15,37.1253
+2650v4,small,fork2,ms,16,37.6065
+2650v4,small,fork2,ms,17,37.1266
+2650v4,small,fork2,ms,18,37.5337
+2650v4,small,fork2,ms,19,37.1576
+2650v4,small,fork2,ms,20,36.7871
+2650v4,small,fork2,ms,21,37.4523
+2650v4,small,fork2,ms,22,37.9309
+2650v4,small,fork2,ms,23,54.9165
+2650v4,small,fork2,ms,24,37.1188
+2650v4,small,fork2,ms,25,37.1574
+2630v4,wide,official,ms,1,300.1264
+2630v4,wide,official,ms,2,274.0448
+2630v4,wide,official,ms,3,262.0379
+2630v4,wide,official,ms,4,250.3191
+2630v4,wide,official,ms,5,288.081
+2630v4,wide,official,ms,6,307.8798
+2630v4,wide,official,ms,7,336.171
+2630v4,wide,official,ms,8,297.4874
+2630v4,wide,official,ms,9,305.8976
+2630v4,wide,official,ms,10,299.1505
+2630v4,wide,official,ms,11,291.0619
+2630v4,wide,official,ms,12,260.8014
+2630v4,wide,official,ms,13,275.3887
+2630v4,wide,official,ms,14,286.3298
+2630v4,wide,official,ms,15,269.0058
+2630v4,wide,official,ms,16,305.3602
+2630v4,wide,official,ms,17,276.5249
+2630v4,wide,official,ms,18,276.4897
+2630v4,wide,official,ms,19,305.4852
+2630v4,wide,official,ms,20,302.0028
+2630v4,wide,official,ms,21,283.3374
+2630v4,wide,official,ms,22,263.9813
+2630v4,wide,official,ms,23,315.9662
+2630v4,wide,official,ms,24,288.7086
+2630v4,wide,official,ms,25,293.842
+2630v4,wide,fork1,ms,1,264.6663
+2630v4,wide,fork1,ms,2,187.3907
+2630v4,wide,fork1,ms,3,276.2804
+2630v4,wide,fork1,ms,4,189.4686
+2630v4,wide,fork1,ms,5,206.3032
+2630v4,wide,fork1,ms,6,235.5792
+2630v4,wide,fork1,ms,7,250.9749
+2630v4,wide,fork1,ms,8,245.4361
+2630v4,wide,fork1,ms,9,257.9149
+2630v4,wide,fork1,ms,10,207.5751
+2630v4,wide,fork1,ms,11,224.0703
+2630v4,wide,fork1,ms,12,248.649
+2630v4,wide,fork1,ms,13,239.8031
+2630v4,wide,fork1,ms,14,238.0068
+2630v4,wide,fork1,ms,15,255.8622
+2630v4,wide,fork1,ms,16,270.0702
+2630v4,wide,fork1,ms,17,254.8811
+2630v4,wide,fork1,ms,18,275.0645
+2630v4,wide,fork1,ms,19,235.5334
+2630v4,wide,fork1,ms,20,241.5218
+2630v4,wide,fork1,ms,21,270.6493
+2630v4,wide,fork1,ms,22,225.9108
+2630v4,wide,fork1,ms,23,232.6844
+2630v4,wide,fork1,ms,24,255.1263
+2630v4,wide,fork1,ms,25,261.3053
+2630v4,wide,fork2,ms,1,246.0085
+2630v4,wide,fork2,ms,2,235.931
+2630v4,wide,fork2,ms,3,183.9036
+2630v4,wide,fork2,ms,4,263.959
+2630v4,wide,fork2,ms,5,235.6746
+2630v4,wide,fork2,ms,6,241.3416
+2630v4,wide,fork2,ms,7,208.2374
+2630v4,wide,fork2,ms,8,240.3522
+2630v4,wide,fork2,ms,9,237.3633
+2630v4,wide,fork2,ms,10,262.6495
+2630v4,wide,fork2,ms,11,197.4482
+2630v4,wide,fork2,ms,12,223.3602
+2630v4,wide,fork2,ms,13,253.6282
+2630v4,wide,fork2,ms,14,221.1738
+2630v4,wide,fork2,ms,15,195.64
+2630v4,wide,fork2,ms,16,192.2519
+2630v4,wide,fork2,ms,17,245.3096
+2630v4,wide,fork2,ms,18,191.0288
+2630v4,wide,fork2,ms,19,200.264
+2630v4,wide,fork2,ms,20,192.2191
+2630v4,wide,fork2,ms,21,233.0703
+2630v4,wide,fork2,ms,22,233.5879
+2630v4,wide,fork2,ms,23,195.8053
+2630v4,wide,fork2,ms,24,203.2747
+2630v4,wide,fork2,ms,25,248.4836
+2630v4,short-period,official,ms,1,232.4315
+2630v4,short-period,official,ms,2,194.2248
+2630v4,short-period,official,ms,3,261.3435
+2630v4,short-period,official,ms,4,244.9769
+2630v4,short-period,official,ms,5,250.412
+2630v4,short-period,official,ms,6,237.4111
+2630v4,short-period,official,ms,7,230.1714
+2630v4,short-period,official,ms,8,235.2428
+2630v4,short-period,official,ms,9,314.9369
+2630v4,short-period,official,ms,10,263.5197
+2630v4,short-period,official,ms,11,213.5948
+2630v4,short-period,official,ms,12,272.8523
+2630v4,short-period,official,ms,13,225.4761
+2630v4,short-period,official,ms,14,239.0331
+2630v4,short-period,official,ms,15,261.4926
+2630v4,short-period,official,ms,16,213.28
+2630v4,short-period,official,ms,17,229.4945
+2630v4,short-period,official,ms,18,243.1036
+2630v4,short-period,official,ms,19,263.8612
+2630v4,short-period,official,ms,20,273.8669
+2630v4,short-period,official,ms,21,230.6008
+2630v4,short-period,official,ms,22,230.447
+2630v4,short-period,official,ms,23,182.6077
+2630v4,short-period,official,ms,24,258.721
+2630v4,short-period,official,ms,25,249.3046
+2630v4,short-period,fork1,ms,1,224.1076
+2630v4,short-period,fork1,ms,2,197.3583
+2630v4,short-period,fork1,ms,3,181.5503
+2630v4,short-period,fork1,ms,4,176.3118
+2630v4,short-period,fork1,ms,5,229.3688
+2630v4,short-period,fork1,ms,6,241.7987
+2630v4,short-period,fork1,ms,7,168.3946
+2630v4,short-period,fork1,ms,8,255.0878
+2630v4,short-period,fork1,ms,9,179.6028
+2630v4,short-period,fork1,ms,10,158.781
+2630v4,short-period,fork1,ms,11,179.2688
+2630v4,short-period,fork1,ms,12,201.6948
+2630v4,short-period,fork1,ms,13,209.5334
+2630v4,short-period,fork1,ms,14,193.2335
+2630v4,short-period,fork1,ms,15,190.0384
+2630v4,short-period,fork1,ms,16,190.8014
+2630v4,short-period,fork1,ms,17,187.9244
+2630v4,short-period,fork1,ms,18,181.8882
+2630v4,short-period,fork1,ms,19,194.9233
+2630v4,short-period,fork1,ms,20,161.8737
+2630v4,short-period,fork1,ms,21,209.7677
+2630v4,short-period,fork1,ms,22,170.3444
+2630v4,short-period,fork1,ms,23,173.3085
+2630v4,short-period,fork1,ms,24,142.7181
+2630v4,short-period,fork1,ms,25,228.0326
+2630v4,short-period,fork2,ms,1,183.8438
+2630v4,short-period,fork2,ms,2,195.1729
+2630v4,short-period,fork2,ms,3,301.5953
+2630v4,short-period,fork2,ms,4,186.4465
+2630v4,short-period,fork2,ms,5,164.0463
+2630v4,short-period,fork2,ms,6,208.4384
+2630v4,short-period,fork2,ms,7,190.961
+2630v4,short-period,fork2,ms,8,171.9144
+2630v4,short-period,fork2,ms,9,158.6382
+2630v4,short-period,fork2,ms,10,192.2372
+2630v4,short-period,fork2,ms,11,246.1834
+2630v4,short-period,fork2,ms,12,218.9701
+2630v4,short-period,fork2,ms,13,161.9533
+2630v4,short-period,fork2,ms,14,181.4441
+2630v4,short-period,fork2,ms,15,185.2576
+2630v4,short-period,fork2,ms,16,202.889
+2630v4,short-period,fork2,ms,17,205.2744
+2630v4,short-period,fork2,ms,18,150.1004
+2630v4,short-period,fork2,ms,19,205.6623
+2630v4,short-period,fork2,ms,20,190.4132
+2630v4,short-period,fork2,ms,21,168.7272
+2630v4,short-period,fork2,ms,22,168.3787
+2630v4,short-period,fork2,ms,23,177.1506
+2630v4,short-period,fork2,ms,24,184.6796
+2630v4,short-period,fork2,ms,25,188.6507
+2630v4,small,official,ms,1,45.3046
+2630v4,small,official,ms,2,46.1472
+2630v4,small,official,ms,3,42.0882
+2630v4,small,official,ms,4,71.7079
+2630v4,small,official,ms,5,42.5248
+2630v4,small,official,ms,6,42.1592
+2630v4,small,official,ms,7,46.1555
+2630v4,small,official,ms,8,51.7289
+2630v4,small,official,ms,9,47.3398
+2630v4,small,official,ms,10,43.0146
+2630v4,small,official,ms,11,68.7612
+2630v4,small,official,ms,12,41.7464
+2630v4,small,official,ms,13,62.6432
+2630v4,small,official,ms,14,44.4359
+2630v4,small,official,ms,15,57.6644
+2630v4,small,official,ms,16,59.9941
+2630v4,small,official,ms,17,45.5056
+2630v4,small,official,ms,18,68.4415
+2630v4,small,official,ms,19,82.5441
+2630v4,small,official,ms,20,42.3474
+2630v4,small,official,ms,21,41.5695
+2630v4,small,official,ms,22,53.0131
+2630v4,small,official,ms,23,67.7408
+2630v4,small,official,ms,24,43.7371
+2630v4,small,official,ms,25,45.0365
+2630v4,small,fork1,ms,1,74.8413
+2630v4,small,fork1,ms,2,48.3687
+2630v4,small,fork1,ms,3,65.1605
+2630v4,small,fork1,ms,4,86.4639
+2630v4,small,fork1,ms,5,40.6376
+2630v4,small,fork1,ms,6,49.166
+2630v4,small,fork1,ms,7,56.1035
+2630v4,small,fork1,ms,8,43.2698
+2630v4,small,fork1,ms,9,63.7399
+2630v4,small,fork1,ms,10,46.1381
+2630v4,small,fork1,ms,11,56.3533
+2630v4,small,fork1,ms,12,36.9641
+2630v4,small,fork1,ms,13,40.4097
+2630v4,small,fork1,ms,14,43.6102
+2630v4,small,fork1,ms,15,52.1214
+2630v4,small,fork1,ms,16,68.0083
+2630v4,small,fork1,ms,17,45.9264
+2630v4,small,fork1,ms,18,36.8775
+2630v4,small,fork1,ms,19,48.2006
+2630v4,small,fork1,ms,20,39.5539
+2630v4,small,fork1,ms,21,40.8782
+2630v4,small,fork1,ms,22,58.599
+2630v4,small,fork1,ms,23,40.4658
+2630v4,small,fork1,ms,24,65.2631
+2630v4,small,fork1,ms,25,52.368
+2630v4,small,fork2,ms,1,47.7095
+2630v4,small,fork2,ms,2,42.0326
+2630v4,small,fork2,ms,3,38.6595
+2630v4,small,fork2,ms,4,67.7535
+2630v4,small,fork2,ms,5,37.883
+2630v4,small,fork2,ms,6,46.0476
+2630v4,small,fork2,ms,7,40.7816
+2630v4,small,fork2,ms,8,41.6189
+2630v4,small,fork2,ms,9,63.0829
+2630v4,small,fork2,ms,10,42.0839
+2630v4,small,fork2,ms,11,77.9264
+2630v4,small,fork2,ms,12,39.3634
+2630v4,small,fork2,ms,13,40.4952
+2630v4,small,fork2,ms,14,40.6597
+2630v4,small,fork2,ms,15,37.7451
+2630v4,small,fork2,ms,16,39.3906
+2630v4,small,fork2,ms,17,38.6679
+2630v4,small,fork2,ms,18,82.4376
+2630v4,small,fork2,ms,19,43.1487
+2630v4,small,fork2,ms,20,43.1681
+2630v4,small,fork2,ms,21,43.31
+2630v4,small,fork2,ms,22,65.6004
+2630v4,small,fork2,ms,23,40.894
+2630v4,small,fork2,ms,24,69.3422
+2630v4,small,fork2,ms,25,63.0104
+2666v3 A,wide,official,ms,1,255.5762
+2666v3 A,wide,official,ms,2,257.5905
+2666v3 A,wide,official,ms,3,244.8912
+2666v3 A,wide,official,ms,4,233.6293
+2666v3 A,wide,official,ms,5,248.8309
+2666v3 A,wide,official,ms,6,307.194
+2666v3 A,wide,official,ms,7,328.6099
+2666v3 A,wide,official,ms,8,337.802
+2666v3 A,wide,official,ms,9,254.5369
+2666v3 A,wide,official,ms,10,290.3296
+2666v3 A,wide,official,ms,11,230.2134
+2666v3 A,wide,official,ms,12,273.5427
+2666v3 A,wide,official,ms,13,300.6806
+2666v3 A,wide,official,ms,14,260.464
+2666v3 A,wide,official,ms,15,283.7731
+2666v3 A,wide,official,ms,16,231.4631
+2666v3 A,wide,official,ms,17,316.6453
+2666v3 A,wide,official,ms,18,291.9082
+2666v3 A,wide,official,ms,19,234.8321
+2666v3 A,wide,official,ms,20,234.7508
+2666v3 A,wide,official,ms,21,320.9762
+2666v3 A,wide,official,ms,22,318.3014
+2666v3 A,wide,official,ms,23,233.7086
+2666v3 A,wide,official,ms,24,284.6394
+2666v3 A,wide,official,ms,25,297.2102
+2666v3 A,wide,fork1,ms,1,248.2429
+2666v3 A,wide,fork1,ms,2,229.9841
+2666v3 A,wide,fork1,ms,3,221.5779
+2666v3 A,wide,fork1,ms,4,237.4727
+2666v3 A,wide,fork1,ms,5,243.508
+2666v3 A,wide,fork1,ms,6,227.7508
+2666v3 A,wide,fork1,ms,7,242.8682
+2666v3 A,wide,fork1,ms,8,216.3864
+2666v3 A,wide,fork1,ms,9,235.737
+2666v3 A,wide,fork1,ms,10,246.3779
+2666v3 A,wide,fork1,ms,11,272.0878
+2666v3 A,wide,fork1,ms,12,206.7919
+2666v3 A,wide,fork1,ms,13,206.0103
+2666v3 A,wide,fork1,ms,14,262.5004
+2666v3 A,wide,fork1,ms,15,210.7854
+2666v3 A,wide,fork1,ms,16,221.3797
+2666v3 A,wide,fork1,ms,17,203.2642
+2666v3 A,wide,fork1,ms,18,245.9912
+2666v3 A,wide,fork1,ms,19,275.0435
+2666v3 A,wide,fork1,ms,20,229.7631
+2666v3 A,wide,fork1,ms,21,210.5543
+2666v3 A,wide,fork1,ms,22,210.635
+2666v3 A,wide,fork1,ms,23,254.3841
+2666v3 A,wide,fork1,ms,24,209.2177
+2666v3 A,wide,fork1,ms,25,222.398
+2666v3 A,wide,fork2,ms,1,219.4227
+2666v3 A,wide,fork2,ms,2,207.4571
+2666v3 A,wide,fork2,ms,3,286.8557
+2666v3 A,wide,fork2,ms,4,242.2314
+2666v3 A,wide,fork2,ms,5,211.7315
+2666v3 A,wide,fork2,ms,6,208.9944
+2666v3 A,wide,fork2,ms,7,226.1926
+2666v3 A,wide,fork2,ms,8,212.6785
+2666v3 A,wide,fork2,ms,9,208.3104
+2666v3 A,wide,fork2,ms,10,200.474
+2666v3 A,wide,fork2,ms,11,253.4524
+2666v3 A,wide,fork2,ms,12,214.115
+2666v3 A,wide,fork2,ms,13,209.5638
+2666v3 A,wide,fork2,ms,14,259.7878
+2666v3 A,wide,fork2,ms,15,238.2301
+2666v3 A,wide,fork2,ms,16,239.1074
+2666v3 A,wide,fork2,ms,17,208.5677
+2666v3 A,wide,fork2,ms,18,222.3308
+2666v3 A,wide,fork2,ms,19,215.308
+2666v3 A,wide,fork2,ms,20,203.657
+2666v3 A,wide,fork2,ms,21,241.7868
+2666v3 A,wide,fork2,ms,22,231.8045
+2666v3 A,wide,fork2,ms,23,220.2653
+2666v3 A,wide,fork2,ms,24,201.6816
+2666v3 A,wide,fork2,ms,25,235.3419
+2666v3 A,short-period,official,ms,1,225.5481
+2666v3 A,short-period,official,ms,2,196.4967
+2666v3 A,short-period,official,ms,3,222.4526
+2666v3 A,short-period,official,ms,4,194.662
+2666v3 A,short-period,official,ms,5,195.0108
+2666v3 A,short-period,official,ms,6,234.099
+2666v3 A,short-period,official,ms,7,192.6192
+2666v3 A,short-period,official,ms,8,216.2803
+2666v3 A,short-period,official,ms,9,252.8217
+2666v3 A,short-period,official,ms,10,194.1364
+2666v3 A,short-period,official,ms,11,236.8882
+2666v3 A,short-period,official,ms,12,217.1917
+2666v3 A,short-period,official,ms,13,257.5738
+2666v3 A,short-period,official,ms,14,271.5676
+2666v3 A,short-period,official,ms,15,227.7434
+2666v3 A,short-period,official,ms,16,267.1718
+2666v3 A,short-period,official,ms,17,213.2655
+2666v3 A,short-period,official,ms,18,200.2995
+2666v3 A,short-period,official,ms,19,208.8551
+2666v3 A,short-period,official,ms,20,195.0499
+2666v3 A,short-period,official,ms,21,235.9808
+2666v3 A,short-period,official,ms,22,210.4534
+2666v3 A,short-period,official,ms,23,217.5572
+2666v3 A,short-period,official,ms,24,219.6024
+2666v3 A,short-period,official,ms,25,222.9511
+2666v3 A,short-period,fork1,ms,1,200.095
+2666v3 A,short-period,fork1,ms,2,186.351
+2666v3 A,short-period,fork1,ms,3,213.7604
+2666v3 A,short-period,fork1,ms,4,170.8589
+2666v3 A,short-period,fork1,ms,5,229.7343
+2666v3 A,short-period,fork1,ms,6,179.8767
+2666v3 A,short-period,fork1,ms,7,185.8014
+2666v3 A,short-period,fork1,ms,8,234.43
+2666v3 A,short-period,fork1,ms,9,167.37
+2666v3 A,short-period,fork1,ms,10,182.9394
+2666v3 A,short-period,fork1,ms,11,173.5356
+2666v3 A,short-period,fork1,ms,12,169.2423
+2666v3 A,short-period,fork1,ms,13,166.8261
+2666v3 A,short-period,fork1,ms,14,189.7832
+2666v3 A,short-period,fork1,ms,15,163.1387
+2666v3 A,short-period,fork1,ms,16,217.3299
+2666v3 A,short-period,fork1,ms,17,203.2327
+2666v3 A,short-period,fork1,ms,18,166.0023
+2666v3 A,short-period,fork1,ms,19,202.7788
+2666v3 A,short-period,fork1,ms,20,177.1223
+2666v3 A,short-period,fork1,ms,21,185.4122
+2666v3 A,short-period,fork1,ms,22,166.3819
+2666v3 A,short-period,fork1,ms,23,174.1456
+2666v3 A,short-period,fork1,ms,24,220.069
+2666v3 A,short-period,fork1,ms,25,166.7573
+2666v3 A,short-period,fork2,ms,1,211.5064
+2666v3 A,short-period,fork2,ms,2,172.8652
+2666v3 A,short-period,fork2,ms,3,210.3791
+2666v3 A,short-period,fork2,ms,4,230.9006
+2666v3 A,short-period,fork2,ms,5,166.9767
+2666v3 A,short-period,fork2,ms,6,226.8071
+2666v3 A,short-period,fork2,ms,7,166.4623
+2666v3 A,short-period,fork2,ms,8,194.9596
+2666v3 A,short-period,fork2,ms,9,182.1245
+2666v3 A,short-period,fork2,ms,10,187.7763
+2666v3 A,short-period,fork2,ms,11,239.7161
+2666v3 A,short-period,fork2,ms,12,188.1505
+2666v3 A,short-period,fork2,ms,13,166.9964
+2666v3 A,short-period,fork2,ms,14,188.0868
+2666v3 A,short-period,fork2,ms,15,177.6079
+2666v3 A,short-period,fork2,ms,16,171.5466
+2666v3 A,short-period,fork2,ms,17,195.5965
+2666v3 A,short-period,fork2,ms,18,210.7393
+2666v3 A,short-period,fork2,ms,19,206.6716
+2666v3 A,short-period,fork2,ms,20,194.1617
+2666v3 A,short-period,fork2,ms,21,207.9092
+2666v3 A,short-period,fork2,ms,22,213.2955
+2666v3 A,short-period,fork2,ms,23,186.4679
+2666v3 A,short-period,fork2,ms,24,193.7361
+2666v3 A,short-period,fork2,ms,25,179.7672
+2666v3 A,small,official,ms,1,45.8473
+2666v3 A,small,official,ms,2,45.8248
+2666v3 A,small,official,ms,3,47.1396
+2666v3 A,small,official,ms,4,55.9088
+2666v3 A,small,official,ms,5,46.5859
+2666v3 A,small,official,ms,6,50.5113
+2666v3 A,small,official,ms,7,54.4137
+2666v3 A,small,official,ms,8,48.6911
+2666v3 A,small,official,ms,9,47.4436
+2666v3 A,small,official,ms,10,47.8867
+2666v3 A,small,official,ms,11,64.3097
+2666v3 A,small,official,ms,12,51.6848
+2666v3 A,small,official,ms,13,53.256
+2666v3 A,small,official,ms,14,48.0327
+2666v3 A,small,official,ms,15,45.7359
+2666v3 A,small,official,ms,16,44.8885
+2666v3 A,small,official,ms,17,45.3866
+2666v3 A,small,official,ms,18,45.5195
+2666v3 A,small,official,ms,19,58.1062
+2666v3 A,small,official,ms,20,85.1142
+2666v3 A,small,official,ms,21,46.6754
+2666v3 A,small,official,ms,22,47.693
+2666v3 A,small,official,ms,23,46.3901
+2666v3 A,small,official,ms,24,47.9188
+2666v3 A,small,official,ms,25,45.2979
+2666v3 A,small,fork1,ms,1,44.4569
+2666v3 A,small,fork1,ms,2,54.0567
+2666v3 A,small,fork1,ms,3,45.6625
+2666v3 A,small,fork1,ms,4,53.27
+2666v3 A,small,fork1,ms,5,44.7043
+2666v3 A,small,fork1,ms,6,64.6879
+2666v3 A,small,fork1,ms,7,46.3482
+2666v3 A,small,fork1,ms,8,45.9104
+2666v3 A,small,fork1,ms,9,44.6682
+2666v3 A,small,fork1,ms,10,44.6787
+2666v3 A,small,fork1,ms,11,45.5657
+2666v3 A,small,fork1,ms,12,58.1885
+2666v3 A,small,fork1,ms,13,56.2651
+2666v3 A,small,fork1,ms,14,43.6383
+2666v3 A,small,fork1,ms,15,43.4293
+2666v3 A,small,fork1,ms,16,47.7465
+2666v3 A,small,fork1,ms,17,58.0328
+2666v3 A,small,fork1,ms,18,45.0345
+2666v3 A,small,fork1,ms,19,57.2761
+2666v3 A,small,fork1,ms,20,47.0977
+2666v3 A,small,fork1,ms,21,45.3273
+2666v3 A,small,fork1,ms,22,43.2081
+2666v3 A,small,fork1,ms,23,43.2924
+2666v3 A,small,fork1,ms,24,58.116
+2666v3 A,small,fork1,ms,25,68.8197
+2666v3 A,small,fork2,ms,1,45.654
+2666v3 A,small,fork2,ms,2,43.9348
+2666v3 A,small,fork2,ms,3,46.0075
+2666v3 A,small,fork2,ms,4,43.1955
+2666v3 A,small,fork2,ms,5,44.613
+2666v3 A,small,fork2,ms,6,50.0597
+2666v3 A,small,fork2,ms,7,88.4531
+2666v3 A,small,fork2,ms,8,43.4989
+2666v3 A,small,fork2,ms,9,43.7747
+2666v3 A,small,fork2,ms,10,45.5181
+2666v3 A,small,fork2,ms,11,44.2473
+2666v3 A,small,fork2,ms,12,43.4714
+2666v3 A,small,fork2,ms,13,71.1421
+2666v3 A,small,fork2,ms,14,59.6907
+2666v3 A,small,fork2,ms,15,45.594
+2666v3 A,small,fork2,ms,16,45.2838
+2666v3 A,small,fork2,ms,17,43.6118
+2666v3 A,small,fork2,ms,18,49.6028
+2666v3 A,small,fork2,ms,19,42.8366
+2666v3 A,small,fork2,ms,20,68.2142
+2666v3 A,small,fork2,ms,21,44.9371
+2666v3 A,small,fork2,ms,22,43.4849
+2666v3 A,small,fork2,ms,23,44.9528
+2666v3 A,small,fork2,ms,24,49.0093
+2666v3 A,small,fork2,ms,25,46.1621
+2666v3 B,wide,official,ms,1,322.7659
+2666v3 B,wide,official,ms,2,500.1931
+2666v3 B,wide,official,ms,3,428.4126
+2666v3 B,wide,official,ms,4,508.7859
+2666v3 B,wide,official,ms,5,352.188
+2666v3 B,wide,official,ms,6,387.9261
+2666v3 B,wide,official,ms,7,357.2977
+2666v3 B,wide,official,ms,8,462.5468
+2666v3 B,wide,official,ms,9,343.5795
+2666v3 B,wide,official,ms,10,349.7056
+2666v3 B,wide,official,ms,11,408.9062
+2666v3 B,wide,official,ms,12,362.4467
+2666v3 B,wide,official,ms,13,395.6983
+2666v3 B,wide,official,ms,14,459.469
+2666v3 B,wide,official,ms,15,358.674
+2666v3 B,wide,official,ms,16,386.5722
+2666v3 B,wide,official,ms,17,408.026
+2666v3 B,wide,official,ms,18,462.8654
+2666v3 B,wide,official,ms,19,480.5307
+2666v3 B,wide,official,ms,20,384.5448
+2666v3 B,wide,official,ms,21,410.3676
+2666v3 B,wide,official,ms,22,398.7319
+2666v3 B,wide,official,ms,23,413.9741
+2666v3 B,wide,official,ms,24,423.9294
+2666v3 B,wide,official,ms,25,488.6881
+2666v3 B,wide,fork1,ms,1,291.7126
+2666v3 B,wide,fork1,ms,2,270.0344
+2666v3 B,wide,fork1,ms,3,295.0906
+2666v3 B,wide,fork1,ms,4,353.2189
+2666v3 B,wide,fork1,ms,5,436.2973
+2666v3 B,wide,fork1,ms,6,416.5584
+2666v3 B,wide,fork1,ms,7,378.8605
+2666v3 B,wide,fork1,ms,8,392.3048
+2666v3 B,wide,fork1,ms,9,303.209
+2666v3 B,wide,fork1,ms,10,294.2015
+2666v3 B,wide,fork1,ms,11,307.0444
+2666v3 B,wide,fork1,ms,12,340.1267
+2666v3 B,wide,fork1,ms,13,308.9757
+2666v3 B,wide,fork1,ms,14,321.9533
+2666v3 B,wide,fork1,ms,15,339.0409
+2666v3 B,wide,fork1,ms,16,314.3037
+2666v3 B,wide,fork1,ms,17,426.63
+2666v3 B,wide,fork1,ms,18,443.6915
+2666v3 B,wide,fork1,ms,19,321.859
+2666v3 B,wide,fork1,ms,20,415.1497
+2666v3 B,wide,fork1,ms,21,438.9972
+2666v3 B,wide,fork1,ms,22,355.531
+2666v3 B,wide,fork1,ms,23,353.5094
+2666v3 B,wide,fork1,ms,24,428.3649
+2666v3 B,wide,fork1,ms,25,412.0509
+2666v3 B,wide,fork2,ms,1,398.6224
+2666v3 B,wide,fork2,ms,2,341.1903
+2666v3 B,wide,fork2,ms,3,439.8617
+2666v3 B,wide,fork2,ms,4,371.3139
+2666v3 B,wide,fork2,ms,5,320.4675
+2666v3 B,wide,fork2,ms,6,405.1014
+2666v3 B,wide,fork2,ms,7,279.627
+2666v3 B,wide,fork2,ms,8,431.8749
+2666v3 B,wide,fork2,ms,9,328.6388
+2666v3 B,wide,fork2,ms,10,331.9798
+2666v3 B,wide,fork2,ms,11,339.158
+2666v3 B,wide,fork2,ms,12,316.1531
+2666v3 B,wide,fork2,ms,13,314.5222
+2666v3 B,wide,fork2,ms,14,436.7
+2666v3 B,wide,fork2,ms,15,274.6875
+2666v3 B,wide,fork2,ms,16,292.5135
+2666v3 B,wide,fork2,ms,17,321.6432
+2666v3 B,wide,fork2,ms,18,353.5529
+2666v3 B,wide,fork2,ms,19,351.5665
+2666v3 B,wide,fork2,ms,20,328.143
+2666v3 B,wide,fork2,ms,21,449.9855
+2666v3 B,wide,fork2,ms,22,402.077
+2666v3 B,wide,fork2,ms,23,488.9139
+2666v3 B,wide,fork2,ms,24,322.8596
+2666v3 B,wide,fork2,ms,25,306.3148
+2666v3 B,short-period,official,ms,1,372.6546
+2666v3 B,short-period,official,ms,2,374.1305
+2666v3 B,short-period,official,ms,3,292.6438
+2666v3 B,short-period,official,ms,4,389.303
+2666v3 B,short-period,official,ms,5,319.9523
+2666v3 B,short-period,official,ms,6,342.8084
+2666v3 B,short-period,official,ms,7,387.9487
+2666v3 B,short-period,official,ms,8,342.9976
+2666v3 B,short-period,official,ms,9,445.5873
+2666v3 B,short-period,official,ms,10,483.9425
+2666v3 B,short-period,official,ms,11,301.4819
+2666v3 B,short-period,official,ms,12,364.0539
+2666v3 B,short-period,official,ms,13,335.5105
+2666v3 B,short-period,official,ms,14,361.8857
+2666v3 B,short-period,official,ms,15,304.858
+2666v3 B,short-period,official,ms,16,387.8971
+2666v3 B,short-period,official,ms,17,425.2272
+2666v3 B,short-period,official,ms,18,379.3998
+2666v3 B,short-period,official,ms,19,340.6179
+2666v3 B,short-period,official,ms,20,437.1915
+2666v3 B,short-period,official,ms,21,447.732
+2666v3 B,short-period,official,ms,22,355.0196
+2666v3 B,short-period,official,ms,23,318.0757
+2666v3 B,short-period,official,ms,24,383.4323
+2666v3 B,short-period,official,ms,25,340.8177
+2666v3 B,short-period,fork1,ms,1,284.8268
+2666v3 B,short-period,fork1,ms,2,454.7798
+2666v3 B,short-period,fork1,ms,3,451.1535
+2666v3 B,short-period,fork1,ms,4,290.9642
+2666v3 B,short-period,fork1,ms,5,275.7951
+2666v3 B,short-period,fork1,ms,6,402.8778
+2666v3 B,short-period,fork1,ms,7,275.7315
+2666v3 B,short-period,fork1,ms,8,226.5923
+2666v3 B,short-period,fork1,ms,9,290.8484
+2666v3 B,short-period,fork1,ms,10,314.2543
+2666v3 B,short-period,fork1,ms,11,307.0425
+2666v3 B,short-period,fork1,ms,12,261.9163
+2666v3 B,short-period,fork1,ms,13,327.1063
+2666v3 B,short-period,fork1,ms,14,423.6299
+2666v3 B,short-period,fork1,ms,15,254.2909
+2666v3 B,short-period,fork1,ms,16,299.9569
+2666v3 B,short-period,fork1,ms,17,282.8746
+2666v3 B,short-period,fork1,ms,18,403.2767
+2666v3 B,short-period,fork1,ms,19,280.8766
+2666v3 B,short-period,fork1,ms,20,288.943
+2666v3 B,short-period,fork1,ms,21,266.3794
+2666v3 B,short-period,fork1,ms,22,271.0501
+2666v3 B,short-period,fork1,ms,23,385.6239
+2666v3 B,short-period,fork1,ms,24,306.3567
+2666v3 B,short-period,fork1,ms,25,344.3985
+2666v3 B,short-period,fork2,ms,1,314.136
+2666v3 B,short-period,fork2,ms,2,267.4225
+2666v3 B,short-period,fork2,ms,3,283.798
+2666v3 B,short-period,fork2,ms,4,308.339
+2666v3 B,short-period,fork2,ms,5,311.7715
+2666v3 B,short-period,fork2,ms,6,269.0331
+2666v3 B,short-period,fork2,ms,7,310.1749
+2666v3 B,short-period,fork2,ms,8,334.0339
+2666v3 B,short-period,fork2,ms,9,323.3898
+2666v3 B,short-period,fork2,ms,10,268.9881
+2666v3 B,short-period,fork2,ms,11,353.2648
+2666v3 B,short-period,fork2,ms,12,437.4103
+2666v3 B,short-period,fork2,ms,13,309.997
+2666v3 B,short-period,fork2,ms,14,309.1496
+2666v3 B,short-period,fork2,ms,15,454.0019
+2666v3 B,short-period,fork2,ms,16,264.9525
+2666v3 B,short-period,fork2,ms,17,328.6983
+2666v3 B,short-period,fork2,ms,18,225.5682
+2666v3 B,short-period,fork2,ms,19,290.8047
+2666v3 B,short-period,fork2,ms,20,319.3173
+2666v3 B,short-period,fork2,ms,21,311.4427
+2666v3 B,short-period,fork2,ms,22,299.8158
+2666v3 B,short-period,fork2,ms,23,279.8868
+2666v3 B,short-period,fork2,ms,24,353.003
+2666v3 B,short-period,fork2,ms,25,227.9851
+2666v3 B,small,official,ms,1,65.374
+2666v3 B,small,official,ms,2,123.8775
+2666v3 B,small,official,ms,3,91.6224
+2666v3 B,small,official,ms,4,125.6246
+2666v3 B,small,official,ms,5,82.6849
+2666v3 B,small,official,ms,6,83.8866
+2666v3 B,small,official,ms,7,69.9099
+2666v3 B,small,official,ms,8,86.5088
+2666v3 B,small,official,ms,9,96.6131
+2666v3 B,small,official,ms,10,129.4124
+2666v3 B,small,official,ms,11,66.5653
+2666v3 B,small,official,ms,12,79.5998
+2666v3 B,small,official,ms,13,85.5335
+2666v3 B,small,official,ms,14,80.6279
+2666v3 B,small,official,ms,15,56.8814
+2666v3 B,small,official,ms,16,121.4419
+2666v3 B,small,official,ms,17,72.9569
+2666v3 B,small,official,ms,18,63.9476
+2666v3 B,small,official,ms,19,85.8555
+2666v3 B,small,official,ms,20,81.4892
+2666v3 B,small,official,ms,21,88.8036
+2666v3 B,small,official,ms,22,95.2408
+2666v3 B,small,official,ms,23,62.3468
+2666v3 B,small,official,ms,24,79.2128
+2666v3 B,small,official,ms,25,115.6095
+2666v3 B,small,fork1,ms,1,87.6475
+2666v3 B,small,fork1,ms,2,84.8133
+2666v3 B,small,fork1,ms,3,79.6453
+2666v3 B,small,fork1,ms,4,119.9652
+2666v3 B,small,fork1,ms,5,89.1031
+2666v3 B,small,fork1,ms,6,96.0733
+2666v3 B,small,fork1,ms,7,76.1098
+2666v3 B,small,fork1,ms,8,91.6112
+2666v3 B,small,fork1,ms,9,69.4685
+2666v3 B,small,fork1,ms,10,88.5586
+2666v3 B,small,fork1,ms,11,71.6938
+2666v3 B,small,fork1,ms,12,117.8889
+2666v3 B,small,fork1,ms,13,147.0625
+2666v3 B,small,fork1,ms,14,67.5598
+2666v3 B,small,fork1,ms,15,59.7361
+2666v3 B,small,fork1,ms,16,79.1323
+2666v3 B,small,fork1,ms,17,53.5255
+2666v3 B,small,fork1,ms,18,63.6823
+2666v3 B,small,fork1,ms,19,106.1224
+2666v3 B,small,fork1,ms,20,69.6271
+2666v3 B,small,fork1,ms,21,65.0884
+2666v3 B,small,fork1,ms,22,58.8682
+2666v3 B,small,fork1,ms,23,57.4355
+2666v3 B,small,fork1,ms,24,52.9812
+2666v3 B,small,fork1,ms,25,73.1916
+2666v3 B,small,fork2,ms,1,56.1877
+2666v3 B,small,fork2,ms,2,112.4995
+2666v3 B,small,fork2,ms,3,136.5367
+2666v3 B,small,fork2,ms,4,81.8259
+2666v3 B,small,fork2,ms,5,55.1465
+2666v3 B,small,fork2,ms,6,66.739
+2666v3 B,small,fork2,ms,7,57.6268
+2666v3 B,small,fork2,ms,8,111.6241
+2666v3 B,small,fork2,ms,9,107.343
+2666v3 B,small,fork2,ms,10,103.9832
+2666v3 B,small,fork2,ms,11,74.7118
+2666v3 B,small,fork2,ms,12,65.9457
+2666v3 B,small,fork2,ms,13,69.7606
+2666v3 B,small,fork2,ms,14,91.8199
+2666v3 B,small,fork2,ms,15,49.7568
+2666v3 B,small,fork2,ms,16,67.5048
+2666v3 B,small,fork2,ms,17,58.063
+2666v3 B,small,fork2,ms,18,74.6423
+2666v3 B,small,fork2,ms,19,100.7201
+2666v3 B,small,fork2,ms,20,118.687
+2666v3 B,small,fork2,ms,21,92.9642
+2666v3 B,small,fork2,ms,22,91.8955
+2666v3 B,small,fork2,ms,23,62.5299
+2666v3 B,small,fork2,ms,24,62.4933
+2666v3 B,small,fork2,ms,25,51.6084
+2650v2 generic,wide,official,ms,1,490.2066
+2650v2 generic,wide,official,ms,2,515.8681
+2650v2 generic,wide,official,ms,3,546.1513
+2650v2 generic,wide,official,ms,4,652.6363
+2650v2 generic,wide,official,ms,5,606.8528
+2650v2 generic,wide,official,ms,6,519.345
+2650v2 generic,wide,official,ms,7,486.7414
+2650v2 generic,wide,official,ms,8,568.2826
+2650v2 generic,wide,official,ms,9,554.3348
+2650v2 generic,wide,official,ms,10,521.7807
+2650v2 generic,wide,official,ms,11,533.7436
+2650v2 generic,wide,official,ms,12,627.3249
+2650v2 generic,wide,fork1,ms,1,508.1209
+2650v2 generic,wide,fork1,ms,2,531.4937
+2650v2 generic,wide,fork1,ms,3,446.137
+2650v2 generic,wide,fork1,ms,4,501.2702
+2650v2 generic,wide,fork1,ms,5,523.8864
+2650v2 generic,wide,fork1,ms,6,579.6994
+2650v2 generic,wide,fork1,ms,7,630.409
+2650v2 generic,wide,fork1,ms,8,518.1066
+2650v2 generic,wide,fork1,ms,9,518.2593
+2650v2 generic,wide,fork1,ms,10,544.8357
+2650v2 generic,wide,fork1,ms,11,442.5018
+2650v2 generic,wide,fork1,ms,12,606.6324
+2650v2 generic,wide,fork2,ms,1,585.4686
+2650v2 generic,wide,fork2,ms,2,504.3133
+2650v2 generic,wide,fork2,ms,3,541.803
+2650v2 generic,wide,fork2,ms,4,503.6101
+2650v2 generic,wide,fork2,ms,5,504.5339
+2650v2 generic,wide,fork2,ms,6,411.9035
+2650v2 generic,wide,fork2,ms,7,641.6393
+2650v2 generic,wide,fork2,ms,8,511.9014
+2650v2 generic,wide,fork2,ms,9,507.6478
+2650v2 generic,wide,fork2,ms,10,561.3285
+2650v2 generic,wide,fork2,ms,11,569.3048
+2650v2 generic,wide,fork2,ms,12,420.1923
+2650v2 generic,short-period,official,ms,1,451.4202
+2650v2 generic,short-period,official,ms,2,593.2368
+2650v2 generic,short-period,official,ms,3,491.0971
+2650v2 generic,short-period,official,ms,4,544.9891
+2650v2 generic,short-period,official,ms,5,530.1219
+2650v2 generic,short-period,official,ms,6,431.5183
+2650v2 generic,short-period,official,ms,7,441.4338
+2650v2 generic,short-period,official,ms,8,578.0055
+2650v2 generic,short-period,official,ms,9,562.3892
+2650v2 generic,short-period,official,ms,10,446.3281
+2650v2 generic,short-period,official,ms,11,494.5469
+2650v2 generic,short-period,official,ms,12,500.9418
+2650v2 generic,short-period,fork1,ms,1,455.2424
+2650v2 generic,short-period,fork1,ms,2,449.7492
+2650v2 generic,short-period,fork1,ms,3,525.2408
+2650v2 generic,short-period,fork1,ms,4,430.5005
+2650v2 generic,short-period,fork1,ms,5,467.1631
+2650v2 generic,short-period,fork1,ms,6,518.1715
+2650v2 generic,short-period,fork1,ms,7,634.7855
+2650v2 generic,short-period,fork1,ms,8,507.6943
+2650v2 generic,short-period,fork1,ms,9,531.6989
+2650v2 generic,short-period,fork1,ms,10,521.0268
+2650v2 generic,short-period,fork1,ms,11,484.8424
+2650v2 generic,short-period,fork1,ms,12,412.0913
+2650v2 generic,short-period,fork2,ms,1,437.645
+2650v2 generic,short-period,fork2,ms,2,483.2574
+2650v2 generic,short-period,fork2,ms,3,483.1937
+2650v2 generic,short-period,fork2,ms,4,459.08
+2650v2 generic,short-period,fork2,ms,5,392.03
+2650v2 generic,short-period,fork2,ms,6,362.1717
+2650v2 generic,short-period,fork2,ms,7,557.559
+2650v2 generic,short-period,fork2,ms,8,616.5313
+2650v2 generic,short-period,fork2,ms,9,442.7217
+2650v2 generic,short-period,fork2,ms,10,476.5539
+2650v2 generic,short-period,fork2,ms,11,420.645
+2650v2 generic,short-period,fork2,ms,12,570.2832
+2650v2 generic,small,official,ms,1,75.8688
+2650v2 generic,small,official,ms,2,95.4696
+2650v2 generic,small,official,ms,3,72.2637
+2650v2 generic,small,official,ms,4,73.6095
+2650v2 generic,small,official,ms,5,91.4385
+2650v2 generic,small,official,ms,6,73.109
+2650v2 generic,small,official,ms,7,76.6142
+2650v2 generic,small,official,ms,8,156.0822
+2650v2 generic,small,official,ms,9,66.6704
+2650v2 generic,small,official,ms,10,153.4641
+2650v2 generic,small,official,ms,11,71.9887
+2650v2 generic,small,official,ms,12,63.7348
+2650v2 generic,small,fork1,ms,1,96.8236
+2650v2 generic,small,fork1,ms,2,130.7075
+2650v2 generic,small,fork1,ms,3,169.3426
+2650v2 generic,small,fork1,ms,4,72.1565
+2650v2 generic,small,fork1,ms,5,110.5461
+2650v2 generic,small,fork1,ms,6,106.4061
+2650v2 generic,small,fork1,ms,7,67.4459
+2650v2 generic,small,fork1,ms,8,69.124
+2650v2 generic,small,fork1,ms,9,80.2247
+2650v2 generic,small,fork1,ms,10,111.0242
+2650v2 generic,small,fork1,ms,11,93.5671
+2650v2 generic,small,fork1,ms,12,111.1344
+2650v2 generic,small,fork2,ms,1,79.5492
+2650v2 generic,small,fork2,ms,2,70.8762
+2650v2 generic,small,fork2,ms,3,136.5604
+2650v2 generic,small,fork2,ms,4,78.9084
+2650v2 generic,small,fork2,ms,5,168.2322
+2650v2 generic,small,fork2,ms,6,155.012
+2650v2 generic,small,fork2,ms,7,77.5671
+2650v2 generic,small,fork2,ms,8,81.8301
+2650v2 generic,small,fork2,ms,9,96.839
+2650v2 generic,small,fork2,ms,10,73.839
+2650v2 generic,small,fork2,ms,11,77.0503
+2650v2 generic,small,fork2,ms,12,130.3558
+Ryzen 5600G,flags-wide,fork1,ms,1,59.9401
+Ryzen 5600G,flags-wide,fork1,ms,2,67.3784
+Ryzen 5600G,flags-wide,fork1,ms,3,65.0859
+Ryzen 5600G,flags-wide,fork1,ms,4,60.5373
+Ryzen 5600G,flags-wide,fork1,ms,5,66.0417
+Ryzen 5600G,flags-wide,fork1,ms,6,59.9387
+Ryzen 5600G,flags-wide,fork1,ms,7,62.6675
+Ryzen 5600G,flags-wide,fork1,ms,8,62.2159
+Ryzen 5600G,flags-wide,fork1,ms,9,59.7603
+Ryzen 5600G,flags-wide,fork1,ms,10,62.2467
+Ryzen 5600G,flags-wide,fork1,ms,11,60.0335
+Ryzen 5600G,flags-wide,fork1,ms,12,59.5491
+Ryzen 5600G,flags-wide,fork1,ms,13,60.9165
+Ryzen 5600G,flags-wide,fork1,ms,14,60.215
+Ryzen 5600G,flags-wide,fork1,ms,15,65.264
+Ryzen 5600G,flags-wide,thin,ms,1,67.2605
+Ryzen 5600G,flags-wide,thin,ms,2,69.3206
+Ryzen 5600G,flags-wide,thin,ms,3,69.1422
+Ryzen 5600G,flags-wide,thin,ms,4,67.1867
+Ryzen 5600G,flags-wide,thin,ms,5,65.303
+Ryzen 5600G,flags-wide,thin,ms,6,65.6972
+Ryzen 5600G,flags-wide,thin,ms,7,66.9186
+Ryzen 5600G,flags-wide,thin,ms,8,74.153
+Ryzen 5600G,flags-wide,thin,ms,9,65.3996
+Ryzen 5600G,flags-wide,thin,ms,10,69.5473
+Ryzen 5600G,flags-wide,thin,ms,11,65.1634
+Ryzen 5600G,flags-wide,thin,ms,12,64.75
+Ryzen 5600G,flags-wide,thin,ms,13,68.4758
+Ryzen 5600G,flags-wide,thin,ms,14,64.1943
+Ryzen 5600G,flags-wide,thin,ms,15,65.9974
+Ryzen 5600G,flags-wide,full,ms,1,64.1799
+Ryzen 5600G,flags-wide,full,ms,2,65.7805
+Ryzen 5600G,flags-wide,full,ms,3,71.6755
+Ryzen 5600G,flags-wide,full,ms,4,70.7257
+Ryzen 5600G,flags-wide,full,ms,5,70.3992
+Ryzen 5600G,flags-wide,full,ms,6,61.7626
+Ryzen 5600G,flags-wide,full,ms,7,74.5454
+Ryzen 5600G,flags-wide,full,ms,8,64.6255
+Ryzen 5600G,flags-wide,full,ms,9,62.6011
+Ryzen 5600G,flags-wide,full,ms,10,67.2286
+Ryzen 5600G,flags-wide,full,ms,11,61.8857
+Ryzen 5600G,flags-wide,full,ms,12,75.1094
+Ryzen 5600G,flags-wide,full,ms,13,94.1677
+Ryzen 5600G,flags-wide,full,ms,14,61.3375
+Ryzen 5600G,flags-wide,full,ms,15,61.5539
+Ryzen 5600G,flags-wide,opt2,ms,1,60.8464
+Ryzen 5600G,flags-wide,opt2,ms,2,67.547
+Ryzen 5600G,flags-wide,opt2,ms,3,60.5798
+Ryzen 5600G,flags-wide,opt2,ms,4,60.1479
+Ryzen 5600G,flags-wide,opt2,ms,5,59.658
+Ryzen 5600G,flags-wide,opt2,ms,6,60.2823
+Ryzen 5600G,flags-wide,opt2,ms,7,70.0979
+Ryzen 5600G,flags-wide,opt2,ms,8,62.9495
+Ryzen 5600G,flags-wide,opt2,ms,9,59.7861
+Ryzen 5600G,flags-wide,opt2,ms,10,60.3684
+Ryzen 5600G,flags-wide,opt2,ms,11,60.4822
+Ryzen 5600G,flags-wide,opt2,ms,12,64.9177
+Ryzen 5600G,flags-wide,opt2,ms,13,59.7587
+Ryzen 5600G,flags-wide,opt2,ms,14,60.2265
+Ryzen 5600G,flags-wide,opt2,ms,15,59.7103
+Ryzen 5600G,flags-wide,pgo,ms,1,72.6758
+Ryzen 5600G,flags-wide,pgo,ms,2,73.4691
+Ryzen 5600G,flags-wide,pgo,ms,3,77.8891
+Ryzen 5600G,flags-wide,pgo,ms,4,63.7076
+Ryzen 5600G,flags-wide,pgo,ms,5,65.2564
+Ryzen 5600G,flags-wide,pgo,ms,6,68.1051
+Ryzen 5600G,flags-wide,pgo,ms,7,62.6442
+Ryzen 5600G,flags-wide,pgo,ms,8,63.0415
+Ryzen 5600G,flags-wide,pgo,ms,9,62.9549
+Ryzen 5600G,flags-wide,pgo,ms,10,65.5155
+Ryzen 5600G,flags-wide,pgo,ms,11,62.7958
+Ryzen 5600G,flags-wide,pgo,ms,12,62.3437
+Ryzen 5600G,flags-wide,pgo,ms,13,68.0776
+Ryzen 5600G,flags-wide,pgo,ms,14,62.7566
+Ryzen 5600G,flags-wide,pgo,ms,15,62.986
+Ryzen 5600G,flags-wide,generic,ms,1,129.251
+Ryzen 5600G,flags-wide,generic,ms,2,127.8805
+Ryzen 5600G,flags-wide,generic,ms,3,127.7424
+Ryzen 5600G,flags-wide,generic,ms,4,123.4619
+Ryzen 5600G,flags-wide,generic,ms,5,123.1706
+Ryzen 5600G,flags-wide,generic,ms,6,125.3143
+Ryzen 5600G,flags-wide,generic,ms,7,128.9989
+Ryzen 5600G,flags-wide,generic,ms,8,125.5977
+Ryzen 5600G,flags-wide,generic,ms,9,123.5571
+Ryzen 5600G,flags-wide,generic,ms,10,125.6913
+Ryzen 5600G,flags-wide,generic,ms,11,125.7866
+Ryzen 5600G,flags-wide,generic,ms,12,131.243
+Ryzen 5600G,flags-wide,generic,ms,13,240.2964
+Ryzen 5600G,flags-wide,generic,ms,14,124.9471
+Ryzen 5600G,flags-wide,generic,ms,15,123.5217
+Ryzen 5600G,flags-wide,znver3,ms,1,66.6165
+Ryzen 5600G,flags-wide,znver3,ms,2,66.8607
+Ryzen 5600G,flags-wide,znver3,ms,3,67.2573
+Ryzen 5600G,flags-wide,znver3,ms,4,71.4223
+Ryzen 5600G,flags-wide,znver3,ms,5,70.2082
+Ryzen 5600G,flags-wide,znver3,ms,6,69.9716
+Ryzen 5600G,flags-wide,znver3,ms,7,70.8159
+Ryzen 5600G,flags-wide,znver3,ms,8,66.6054
+Ryzen 5600G,flags-wide,znver3,ms,9,70.6458
+Ryzen 5600G,flags-wide,znver3,ms,10,67.7466
+Ryzen 5600G,flags-wide,znver3,ms,11,71.1666
+Ryzen 5600G,flags-wide,znver3,ms,12,68.969
+Ryzen 5600G,flags-wide,znver3,ms,13,67.7126
+Ryzen 5600G,flags-wide,znver3,ms,14,66.5291
+Ryzen 5600G,flags-wide,znver3,ms,15,66.3513
+Ryzen 5600G,flags-short-period,fork1,ms,1,43.134
+Ryzen 5600G,flags-short-period,fork1,ms,2,42.5203
+Ryzen 5600G,flags-short-period,fork1,ms,3,57.1389
+Ryzen 5600G,flags-short-period,fork1,ms,4,41.5211
+Ryzen 5600G,flags-short-period,fork1,ms,5,41.844
+Ryzen 5600G,flags-short-period,fork1,ms,6,41.6061
+Ryzen 5600G,flags-short-period,fork1,ms,7,43.5562
+Ryzen 5600G,flags-short-period,fork1,ms,8,41.8669
+Ryzen 5600G,flags-short-period,fork1,ms,9,47.92
+Ryzen 5600G,flags-short-period,fork1,ms,10,42.0125
+Ryzen 5600G,flags-short-period,fork1,ms,11,43.5471
+Ryzen 5600G,flags-short-period,fork1,ms,12,41.698
+Ryzen 5600G,flags-short-period,fork1,ms,13,47.2634
+Ryzen 5600G,flags-short-period,fork1,ms,14,41.6218
+Ryzen 5600G,flags-short-period,fork1,ms,15,43.3005
+Ryzen 5600G,flags-short-period,thin,ms,1,44.1055
+Ryzen 5600G,flags-short-period,thin,ms,2,43.7349
+Ryzen 5600G,flags-short-period,thin,ms,3,43.7769
+Ryzen 5600G,flags-short-period,thin,ms,4,44.2181
+Ryzen 5600G,flags-short-period,thin,ms,5,43.713
+Ryzen 5600G,flags-short-period,thin,ms,6,43.7394
+Ryzen 5600G,flags-short-period,thin,ms,7,43.8867
+Ryzen 5600G,flags-short-period,thin,ms,8,44.2626
+Ryzen 5600G,flags-short-period,thin,ms,9,43.5709
+Ryzen 5600G,flags-short-period,thin,ms,10,43.551
+Ryzen 5600G,flags-short-period,thin,ms,11,44.1848
+Ryzen 5600G,flags-short-period,thin,ms,12,43.7636
+Ryzen 5600G,flags-short-period,thin,ms,13,43.7744
+Ryzen 5600G,flags-short-period,thin,ms,14,43.7709
+Ryzen 5600G,flags-short-period,thin,ms,15,43.6905
+Ryzen 5600G,flags-short-period,full,ms,1,44.2933
+Ryzen 5600G,flags-short-period,full,ms,2,43.6339
+Ryzen 5600G,flags-short-period,full,ms,3,45.2308
+Ryzen 5600G,flags-short-period,full,ms,4,43.4287
+Ryzen 5600G,flags-short-period,full,ms,5,48.1121
+Ryzen 5600G,flags-short-period,full,ms,6,44.9213
+Ryzen 5600G,flags-short-period,full,ms,7,46.8119
+Ryzen 5600G,flags-short-period,full,ms,8,43.6967
+Ryzen 5600G,flags-short-period,full,ms,9,44.8983
+Ryzen 5600G,flags-short-period,full,ms,10,43.4048
+Ryzen 5600G,flags-short-period,full,ms,11,44.1946
+Ryzen 5600G,flags-short-period,full,ms,12,43.7584
+Ryzen 5600G,flags-short-period,full,ms,13,43.7323
+Ryzen 5600G,flags-short-period,full,ms,14,43.7659
+Ryzen 5600G,flags-short-period,full,ms,15,43.3779
+Ryzen 5600G,flags-short-period,opt2,ms,1,43.2172
+Ryzen 5600G,flags-short-period,opt2,ms,2,47.5959
+Ryzen 5600G,flags-short-period,opt2,ms,3,60.0535
+Ryzen 5600G,flags-short-period,opt2,ms,4,50.5218
+Ryzen 5600G,flags-short-period,opt2,ms,5,41.8169
+Ryzen 5600G,flags-short-period,opt2,ms,6,44.1823
+Ryzen 5600G,flags-short-period,opt2,ms,7,42.1996
+Ryzen 5600G,flags-short-period,opt2,ms,8,41.6899
+Ryzen 5600G,flags-short-period,opt2,ms,9,41.8901
+Ryzen 5600G,flags-short-period,opt2,ms,10,42.9856
+Ryzen 5600G,flags-short-period,opt2,ms,11,42.1131
+Ryzen 5600G,flags-short-period,opt2,ms,12,42.4055
+Ryzen 5600G,flags-short-period,opt2,ms,13,42.1018
+Ryzen 5600G,flags-short-period,opt2,ms,14,41.8944
+Ryzen 5600G,flags-short-period,opt2,ms,15,45.913
+Ryzen 5600G,flags-short-period,pgo,ms,1,45.8183
+Ryzen 5600G,flags-short-period,pgo,ms,2,45.606
+Ryzen 5600G,flags-short-period,pgo,ms,3,46.1177
+Ryzen 5600G,flags-short-period,pgo,ms,4,45.3086
+Ryzen 5600G,flags-short-period,pgo,ms,5,47.425
+Ryzen 5600G,flags-short-period,pgo,ms,6,45.8357
+Ryzen 5600G,flags-short-period,pgo,ms,7,45.4635
+Ryzen 5600G,flags-short-period,pgo,ms,8,45.9629
+Ryzen 5600G,flags-short-period,pgo,ms,9,45.4673
+Ryzen 5600G,flags-short-period,pgo,ms,10,52.5329
+Ryzen 5600G,flags-short-period,pgo,ms,11,45.5556
+Ryzen 5600G,flags-short-period,pgo,ms,12,45.9576
+Ryzen 5600G,flags-short-period,pgo,ms,13,53.1128
+Ryzen 5600G,flags-short-period,pgo,ms,14,45.8044
+Ryzen 5600G,flags-short-period,pgo,ms,15,45.3914
+Ryzen 5600G,flags-short-period,generic,ms,1,108.3368
+Ryzen 5600G,flags-short-period,generic,ms,2,107.0183
+Ryzen 5600G,flags-short-period,generic,ms,3,107.1326
+Ryzen 5600G,flags-short-period,generic,ms,4,107.7781
+Ryzen 5600G,flags-short-period,generic,ms,5,107.7201
+Ryzen 5600G,flags-short-period,generic,ms,6,109.6966
+Ryzen 5600G,flags-short-period,generic,ms,7,108.5724
+Ryzen 5600G,flags-short-period,generic,ms,8,107.1536
+Ryzen 5600G,flags-short-period,generic,ms,9,107.8211
+Ryzen 5600G,flags-short-period,generic,ms,10,109.1723
+Ryzen 5600G,flags-short-period,generic,ms,11,109.3045
+Ryzen 5600G,flags-short-period,generic,ms,12,107.0878
+Ryzen 5600G,flags-short-period,generic,ms,13,107.2827
+Ryzen 5600G,flags-short-period,generic,ms,14,107.2925
+Ryzen 5600G,flags-short-period,generic,ms,15,107.763
+Ryzen 5600G,flags-short-period,znver3,ms,1,50.3758
+Ryzen 5600G,flags-short-period,znver3,ms,2,49.114
+Ryzen 5600G,flags-short-period,znver3,ms,3,49.3339
+Ryzen 5600G,flags-short-period,znver3,ms,4,54.203
+Ryzen 5600G,flags-short-period,znver3,ms,5,49.0207
+Ryzen 5600G,flags-short-period,znver3,ms,6,49.5962
+Ryzen 5600G,flags-short-period,znver3,ms,7,49.9292
+Ryzen 5600G,flags-short-period,znver3,ms,8,49.5177
+Ryzen 5600G,flags-short-period,znver3,ms,9,49.1292
+Ryzen 5600G,flags-short-period,znver3,ms,10,49.3989
+Ryzen 5600G,flags-short-period,znver3,ms,11,49.7411
+Ryzen 5600G,flags-short-period,znver3,ms,12,50.5144
+Ryzen 5600G,flags-short-period,znver3,ms,13,48.9291
+Ryzen 5600G,flags-short-period,znver3,ms,14,49.9689
+Ryzen 5600G,flags-short-period,znver3,ms,15,49.1531
+Ryzen 5600G,flags-small,fork1,ms,1,15.6251
+Ryzen 5600G,flags-small,fork1,ms,2,15.8871
+Ryzen 5600G,flags-small,fork1,ms,3,15.9026
+Ryzen 5600G,flags-small,fork1,ms,4,16.3057
+Ryzen 5600G,flags-small,fork1,ms,5,15.6385
+Ryzen 5600G,flags-small,fork1,ms,6,15.6723
+Ryzen 5600G,flags-small,fork1,ms,7,15.6529
+Ryzen 5600G,flags-small,fork1,ms,8,15.702
+Ryzen 5600G,flags-small,fork1,ms,9,15.8728
+Ryzen 5600G,flags-small,fork1,ms,10,15.9239
+Ryzen 5600G,flags-small,fork1,ms,11,15.6436
+Ryzen 5600G,flags-small,fork1,ms,12,15.9085
+Ryzen 5600G,flags-small,fork1,ms,13,15.6766
+Ryzen 5600G,flags-small,fork1,ms,14,15.7192
+Ryzen 5600G,flags-small,fork1,ms,15,15.8012
+Ryzen 5600G,flags-small,thin,ms,1,19.8903
+Ryzen 5600G,flags-small,thin,ms,2,19.1708
+Ryzen 5600G,flags-small,thin,ms,3,19.2525
+Ryzen 5600G,flags-small,thin,ms,4,19.1869
+Ryzen 5600G,flags-small,thin,ms,5,19.1642
+Ryzen 5600G,flags-small,thin,ms,6,19.2134
+Ryzen 5600G,flags-small,thin,ms,7,19.3426
+Ryzen 5600G,flags-small,thin,ms,8,19.2002
+Ryzen 5600G,flags-small,thin,ms,9,19.5333
+Ryzen 5600G,flags-small,thin,ms,10,19.7745
+Ryzen 5600G,flags-small,thin,ms,11,19.609
+Ryzen 5600G,flags-small,thin,ms,12,19.5507
+Ryzen 5600G,flags-small,thin,ms,13,21.4751
+Ryzen 5600G,flags-small,thin,ms,14,19.3589
+Ryzen 5600G,flags-small,thin,ms,15,19.1724
+Ryzen 5600G,flags-small,full,ms,1,16.7607
+Ryzen 5600G,flags-small,full,ms,2,16.9954
+Ryzen 5600G,flags-small,full,ms,3,16.7715
+Ryzen 5600G,flags-small,full,ms,4,16.9142
+Ryzen 5600G,flags-small,full,ms,5,16.8492
+Ryzen 5600G,flags-small,full,ms,6,16.7151
+Ryzen 5600G,flags-small,full,ms,7,16.8737
+Ryzen 5600G,flags-small,full,ms,8,16.7046
+Ryzen 5600G,flags-small,full,ms,9,16.9052
+Ryzen 5600G,flags-small,full,ms,10,17.0816
+Ryzen 5600G,flags-small,full,ms,11,16.8474
+Ryzen 5600G,flags-small,full,ms,12,16.9911
+Ryzen 5600G,flags-small,full,ms,13,16.9981
+Ryzen 5600G,flags-small,full,ms,14,16.7746
+Ryzen 5600G,flags-small,full,ms,15,16.7067
+Ryzen 5600G,flags-small,opt2,ms,1,15.8083
+Ryzen 5600G,flags-small,opt2,ms,2,15.7917
+Ryzen 5600G,flags-small,opt2,ms,3,15.805
+Ryzen 5600G,flags-small,opt2,ms,4,16.0425
+Ryzen 5600G,flags-small,opt2,ms,5,15.6498
+Ryzen 5600G,flags-small,opt2,ms,6,15.6705
+Ryzen 5600G,flags-small,opt2,ms,7,15.9468
+Ryzen 5600G,flags-small,opt2,ms,8,15.905
+Ryzen 5600G,flags-small,opt2,ms,9,15.6938
+Ryzen 5600G,flags-small,opt2,ms,10,15.7001
+Ryzen 5600G,flags-small,opt2,ms,11,15.6876
+Ryzen 5600G,flags-small,opt2,ms,12,16.03
+Ryzen 5600G,flags-small,opt2,ms,13,15.655
+Ryzen 5600G,flags-small,opt2,ms,14,15.6581
+Ryzen 5600G,flags-small,opt2,ms,15,15.8545
+Ryzen 5600G,flags-small,pgo,ms,1,15.9601
+Ryzen 5600G,flags-small,pgo,ms,2,15.9507
+Ryzen 5600G,flags-small,pgo,ms,3,18.2378
+Ryzen 5600G,flags-small,pgo,ms,4,16.4927
+Ryzen 5600G,flags-small,pgo,ms,5,16.1584
+Ryzen 5600G,flags-small,pgo,ms,6,15.9966
+Ryzen 5600G,flags-small,pgo,ms,7,16.027
+Ryzen 5600G,flags-small,pgo,ms,8,15.9904
+Ryzen 5600G,flags-small,pgo,ms,9,16.0674
+Ryzen 5600G,flags-small,pgo,ms,10,16.6085
+Ryzen 5600G,flags-small,pgo,ms,11,15.9557
+Ryzen 5600G,flags-small,pgo,ms,12,15.98
+Ryzen 5600G,flags-small,pgo,ms,13,17.8869
+Ryzen 5600G,flags-small,pgo,ms,14,15.9843
+Ryzen 5600G,flags-small,pgo,ms,15,16.2847
+Ryzen 5600G,flags-small,generic,ms,1,20.4563
+Ryzen 5600G,flags-small,generic,ms,2,20.601
+Ryzen 5600G,flags-small,generic,ms,3,20.8349
+Ryzen 5600G,flags-small,generic,ms,4,21.1015
+Ryzen 5600G,flags-small,generic,ms,5,20.6649
+Ryzen 5600G,flags-small,generic,ms,6,20.7737
+Ryzen 5600G,flags-small,generic,ms,7,20.9568
+Ryzen 5600G,flags-small,generic,ms,8,20.7899
+Ryzen 5600G,flags-small,generic,ms,9,20.5404
+Ryzen 5600G,flags-small,generic,ms,10,20.7588
+Ryzen 5600G,flags-small,generic,ms,11,20.6866
+Ryzen 5600G,flags-small,generic,ms,12,21.0054
+Ryzen 5600G,flags-small,generic,ms,13,20.7796
+Ryzen 5600G,flags-small,generic,ms,14,20.628
+Ryzen 5600G,flags-small,generic,ms,15,20.6824
+Ryzen 5600G,flags-small,znver3,ms,1,16.1653
+Ryzen 5600G,flags-small,znver3,ms,2,21.9454
+Ryzen 5600G,flags-small,znver3,ms,3,16.504
+Ryzen 5600G,flags-small,znver3,ms,4,16.5303
+Ryzen 5600G,flags-small,znver3,ms,5,16.1278
+Ryzen 5600G,flags-small,znver3,ms,6,16.2661
+Ryzen 5600G,flags-small,znver3,ms,7,16.837
+Ryzen 5600G,flags-small,znver3,ms,8,16.1665
+Ryzen 5600G,flags-small,znver3,ms,9,16.2009
+Ryzen 5600G,flags-small,znver3,ms,10,16.7296
+Ryzen 5600G,flags-small,znver3,ms,11,16.1734
+Ryzen 5600G,flags-small,znver3,ms,12,16.1668
+Ryzen 5600G,flags-small,znver3,ms,13,16.1841
+Ryzen 5600G,flags-small,znver3,ms,14,16.223
+Ryzen 5600G,flags-small,znver3,ms,15,16.5035
+Ryzen 5600G,cache,official,ms,1,490.9833
+Ryzen 5600G,cache,official,ms,2,515.555
+Ryzen 5600G,cache,official,ms,3,495.4139
+Ryzen 5600G,cache,official,ms,4,479.1936
+Ryzen 5600G,cache,official,ms,5,493.9982
+Ryzen 5600G,cache,official,ms,6,499.5287
+Ryzen 5600G,cache,official,ms,7,474.7993
+Ryzen 5600G,cache,official,ms,8,466.436
+Ryzen 5600G,cache,official,ms,9,486.5078
+Ryzen 5600G,cache,official,ms,10,523.8298
+Ryzen 5600G,cache,official,ms,11,477.2724
+Ryzen 5600G,cache,fork1,ms,1,505.3092
+Ryzen 5600G,cache,fork1,ms,2,478.2496
+Ryzen 5600G,cache,fork1,ms,3,500.0697
+Ryzen 5600G,cache,fork1,ms,4,482.6637
+Ryzen 5600G,cache,fork1,ms,5,509.6836
+Ryzen 5600G,cache,fork1,ms,6,494.6464
+Ryzen 5600G,cache,fork1,ms,7,485.3997
+Ryzen 5600G,cache,fork1,ms,8,495.9853
+Ryzen 5600G,cache,fork1,ms,9,517.9937
+Ryzen 5600G,cache,fork1,ms,10,492.1282
+Ryzen 5600G,cache,fork1,ms,11,496.0602
+Ryzen 5600G,cache,fork2,ms,1,507.3796
+Ryzen 5600G,cache,fork2,ms,2,573.331
+Ryzen 5600G,cache,fork2,ms,3,484.9119
+Ryzen 5600G,cache,fork2,ms,4,485.1699
+Ryzen 5600G,cache,fork2,ms,5,512.9728
+Ryzen 5600G,cache,fork2,ms,6,500.2958
+Ryzen 5600G,cache,fork2,ms,7,486.1698
+Ryzen 5600G,cache,fork2,ms,8,512.9219
+Ryzen 5600G,cache,fork2,ms,9,488.5257
+Ryzen 5600G,cache,fork2,ms,10,502.523
+Ryzen 5600G,cache,fork2,ms,11,490.0878
+Ryzen 5600G,cache,official,MiB,1,107.34375
+Ryzen 5600G,cache,official,MiB,2,107.48828125
+Ryzen 5600G,cache,official,MiB,3,107.97265625
+Ryzen 5600G,cache,official,MiB,4,107.07421875
+Ryzen 5600G,cache,official,MiB,5,107.55859375
+Ryzen 5600G,cache,official,MiB,6,107.3671875
+Ryzen 5600G,cache,official,MiB,7,107.23828125
+Ryzen 5600G,cache,official,MiB,8,107.08984375
+Ryzen 5600G,cache,official,MiB,9,108.06640625
+Ryzen 5600G,cache,official,MiB,10,107.50390625
+Ryzen 5600G,cache,official,MiB,11,107.75390625
+Ryzen 5600G,cache,fork1,MiB,1,107.85546875
+Ryzen 5600G,cache,fork1,MiB,2,107.93359375
+Ryzen 5600G,cache,fork1,MiB,3,107.4921875
+Ryzen 5600G,cache,fork1,MiB,4,107.8515625
+Ryzen 5600G,cache,fork1,MiB,5,107.890625
+Ryzen 5600G,cache,fork1,MiB,6,107.109375
+Ryzen 5600G,cache,fork1,MiB,7,107.5078125
+Ryzen 5600G,cache,fork1,MiB,8,107.55078125
+Ryzen 5600G,cache,fork1,MiB,9,107.07421875
+Ryzen 5600G,cache,fork1,MiB,10,106.984375
+Ryzen 5600G,cache,fork1,MiB,11,106.87109375
+Ryzen 5600G,cache,fork2,MiB,1,107.81640625
+Ryzen 5600G,cache,fork2,MiB,2,108.1171875
+Ryzen 5600G,cache,fork2,MiB,3,106.625
+Ryzen 5600G,cache,fork2,MiB,4,108.2734375
+Ryzen 5600G,cache,fork2,MiB,5,106.9453125
+Ryzen 5600G,cache,fork2,MiB,6,108.09375
+Ryzen 5600G,cache,fork2,MiB,7,107.6015625
+Ryzen 5600G,cache,fork2,MiB,8,107.93359375
+Ryzen 5600G,cache,fork2,MiB,9,108.140625
+Ryzen 5600G,cache,fork2,MiB,10,108.1796875
+Ryzen 5600G,cache,fork2,MiB,11,107.99609375
+Ryzen 5600G,cold,official,ms,1,1612.0377
+Ryzen 5600G,cold,official,ms,2,1624.3572
+Ryzen 5600G,cold,official,ms,3,1675.0587
+Ryzen 5600G,cold,official,ms,4,1992.0007
+Ryzen 5600G,cold,official,ms,5,1862.8224
+Ryzen 5600G,cold,official,ms,6,1835.6208
+Ryzen 5600G,cold,official,ms,7,1795.3196
+Ryzen 5600G,cold,official,ms,8,1674.3165
+Ryzen 5600G,cold,official,ms,9,1645.6514
+Ryzen 5600G,cold,official,ms,10,1488.1967
+Ryzen 5600G,cold,official,ms,11,1669.6781
+Ryzen 5600G,cold,fork1,ms,1,1636.7024
+Ryzen 5600G,cold,fork1,ms,2,1679.12
+Ryzen 5600G,cold,fork1,ms,3,1578.2048
+Ryzen 5600G,cold,fork1,ms,4,1637.959
+Ryzen 5600G,cold,fork1,ms,5,1684.3339
+Ryzen 5600G,cold,fork1,ms,6,1893.5797
+Ryzen 5600G,cold,fork1,ms,7,1925.4663
+Ryzen 5600G,cold,fork1,ms,8,1666.5642
+Ryzen 5600G,cold,fork1,ms,9,1713.3492
+Ryzen 5600G,cold,fork1,ms,10,1562.736
+Ryzen 5600G,cold,fork1,ms,11,1737.2956
+Ryzen 5600G,cold,fork2,ms,1,1581.4929
+Ryzen 5600G,cold,fork2,ms,2,1534.9049
+Ryzen 5600G,cold,fork2,ms,3,1643.6912
+Ryzen 5600G,cold,fork2,ms,4,1916.0035
+Ryzen 5600G,cold,fork2,ms,5,1706.0374
+Ryzen 5600G,cold,fork2,ms,6,1968.7471
+Ryzen 5600G,cold,fork2,ms,7,1811.9991
+Ryzen 5600G,cold,fork2,ms,8,1663.5814
+Ryzen 5600G,cold,fork2,ms,9,1873.0093
+Ryzen 5600G,cold,fork2,ms,10,1590.7132
+Ryzen 5600G,cold,fork2,ms,11,1517.8182
+Ryzen 5600G,cold,official,MiB,1,108.609375
+Ryzen 5600G,cold,official,MiB,2,106.96484375
+Ryzen 5600G,cold,official,MiB,3,108.0625
+Ryzen 5600G,cold,official,MiB,4,107.43359375
+Ryzen 5600G,cold,official,MiB,5,107.5546875
+Ryzen 5600G,cold,official,MiB,6,107.72265625
+Ryzen 5600G,cold,official,MiB,7,107.296875
+Ryzen 5600G,cold,official,MiB,8,106.62109375
+Ryzen 5600G,cold,official,MiB,9,107.921875
+Ryzen 5600G,cold,official,MiB,10,106.96875
+Ryzen 5600G,cold,official,MiB,11,107.3828125
+Ryzen 5600G,cold,fork1,MiB,1,107.9765625
+Ryzen 5600G,cold,fork1,MiB,2,106.515625
+Ryzen 5600G,cold,fork1,MiB,3,108.26171875
+Ryzen 5600G,cold,fork1,MiB,4,107.31640625
+Ryzen 5600G,cold,fork1,MiB,5,107.9609375
+Ryzen 5600G,cold,fork1,MiB,6,107.7109375
+Ryzen 5600G,cold,fork1,MiB,7,107.125
+Ryzen 5600G,cold,fork1,MiB,8,107.0625
+Ryzen 5600G,cold,fork1,MiB,9,108.48046875
+Ryzen 5600G,cold,fork1,MiB,10,106.7109375
+Ryzen 5600G,cold,fork1,MiB,11,107.87109375
+Ryzen 5600G,cold,fork2,MiB,1,107.08203125
+Ryzen 5600G,cold,fork2,MiB,2,106.94140625
+Ryzen 5600G,cold,fork2,MiB,3,107.46875
+Ryzen 5600G,cold,fork2,MiB,4,107.93359375
+Ryzen 5600G,cold,fork2,MiB,5,107.86328125
+Ryzen 5600G,cold,fork2,MiB,6,108.234375
+Ryzen 5600G,cold,fork2,MiB,7,108.3984375
+Ryzen 5600G,cold,fork2,MiB,8,107.30078125
+Ryzen 5600G,cold,fork2,MiB,9,107.25
+Ryzen 5600G,cold,fork2,MiB,10,107.76953125
+Ryzen 5600G,cold,fork2,MiB,11,107.32421875
+Ryzen 5600G,incremental,official,ms,1,412.0455
+Ryzen 5600G,incremental,official,ms,2,388.1719
+Ryzen 5600G,incremental,official,ms,3,373.2129
+Ryzen 5600G,incremental,official,ms,4,368.8573
+Ryzen 5600G,incremental,official,ms,5,387.8603
+Ryzen 5600G,incremental,official,ms,6,393.504
+Ryzen 5600G,incremental,official,ms,7,450.4783
+Ryzen 5600G,incremental,official,ms,8,431.5238
+Ryzen 5600G,incremental,official,ms,9,390.2414
+Ryzen 5600G,incremental,official,ms,10,381.2041
+Ryzen 5600G,incremental,official,ms,11,375.878
+Ryzen 5600G,incremental,fork1,ms,1,445.2606
+Ryzen 5600G,incremental,fork1,ms,2,393.935
+Ryzen 5600G,incremental,fork1,ms,3,396.4367
+Ryzen 5600G,incremental,fork1,ms,4,392.0373
+Ryzen 5600G,incremental,fork1,ms,5,418.5197
+Ryzen 5600G,incremental,fork1,ms,6,380.3307
+Ryzen 5600G,incremental,fork1,ms,7,405.3448
+Ryzen 5600G,incremental,fork1,ms,8,407.3062
+Ryzen 5600G,incremental,fork1,ms,9,415.2633
+Ryzen 5600G,incremental,fork1,ms,10,373.3148
+Ryzen 5600G,incremental,fork1,ms,11,395.9986
+Ryzen 5600G,incremental,fork2,ms,1,402.3689
+Ryzen 5600G,incremental,fork2,ms,2,383.3298
+Ryzen 5600G,incremental,fork2,ms,3,380.3089
+Ryzen 5600G,incremental,fork2,ms,4,387.1417
+Ryzen 5600G,incremental,fork2,ms,5,404.8881
+Ryzen 5600G,incremental,fork2,ms,6,454.8552
+Ryzen 5600G,incremental,fork2,ms,7,430.7526
+Ryzen 5600G,incremental,fork2,ms,8,460.5661
+Ryzen 5600G,incremental,fork2,ms,9,389.7986
+Ryzen 5600G,incremental,fork2,ms,10,379.6233
+Ryzen 5600G,incremental,fork2,ms,11,374.9861
+Ryzen 5600G,incremental,official,MiB,1,68.8828125
+Ryzen 5600G,incremental,official,MiB,2,69.85546875
+Ryzen 5600G,incremental,official,MiB,3,68.94140625
+Ryzen 5600G,incremental,official,MiB,4,69.37890625
+Ryzen 5600G,incremental,official,MiB,5,68.90234375
+Ryzen 5600G,incremental,official,MiB,6,68.52734375
+Ryzen 5600G,incremental,official,MiB,7,69.95703125
+Ryzen 5600G,incremental,official,MiB,8,70.26953125
+Ryzen 5600G,incremental,official,MiB,9,68.71875
+Ryzen 5600G,incremental,official,MiB,10,68.4375
+Ryzen 5600G,incremental,official,MiB,11,69.984375
+Ryzen 5600G,incremental,fork1,MiB,1,70.2421875
+Ryzen 5600G,incremental,fork1,MiB,2,69.34765625
+Ryzen 5600G,incremental,fork1,MiB,3,69.90234375
+Ryzen 5600G,incremental,fork1,MiB,4,70.328125
+Ryzen 5600G,incremental,fork1,MiB,5,70.66015625
+Ryzen 5600G,incremental,fork1,MiB,6,68.921875
+Ryzen 5600G,incremental,fork1,MiB,7,70.51171875
+Ryzen 5600G,incremental,fork1,MiB,8,69.40625
+Ryzen 5600G,incremental,fork1,MiB,9,69.08984375
+Ryzen 5600G,incremental,fork1,MiB,10,70.4375
+Ryzen 5600G,incremental,fork1,MiB,11,69.421875
+Ryzen 5600G,incremental,fork2,MiB,1,78.49609375
+Ryzen 5600G,incremental,fork2,MiB,2,69.484375
+Ryzen 5600G,incremental,fork2,MiB,3,69.09375
+Ryzen 5600G,incremental,fork2,MiB,4,69.5546875
+Ryzen 5600G,incremental,fork2,MiB,5,69.828125
+Ryzen 5600G,incremental,fork2,MiB,6,69.19921875
+Ryzen 5600G,incremental,fork2,MiB,7,68.77734375
+Ryzen 5600G,incremental,fork2,MiB,8,68.80859375
+Ryzen 5600G,incremental,fork2,MiB,9,68.21875
+Ryzen 5600G,incremental,fork2,MiB,10,69.47265625
+Ryzen 5600G,incremental,fork2,MiB,11,69.7421875
+Ryzen 5600G,162 curves,official,ms,1,10493.801099999993
+Ryzen 5600G,162 curves,official,ms,2,10653.126399999997
+Ryzen 5600G,162 curves,official,ms,3,10720.311300000001
+Ryzen 5600G,162 curves,official,ms,4,11022.147099999998
+Ryzen 5600G,162 curves,official,ms,5,11202.664899999994
+Ryzen 5600G,162 curves,official,ms,6,13781.843699999992
+Ryzen 5600G,162 curves,official,ms,7,11762.1541
+Ryzen 5600G,162 curves,official,ms,8,13941.916800000008
+Ryzen 5600G,162 curves,official,ms,9,13045.4928
+Ryzen 5600G,162 curves,official,ms,10,11818.689799999993
+Ryzen 5600G,162 curves,fork1,ms,1,9003.297499999997
+Ryzen 5600G,162 curves,fork1,ms,2,9107.539700000003
+Ryzen 5600G,162 curves,fork1,ms,3,9171.898799999997
+Ryzen 5600G,162 curves,fork1,ms,4,9283.146300000002
+Ryzen 5600G,162 curves,fork1,ms,5,9469.834400000002
+Ryzen 5600G,162 curves,fork1,ms,6,11460.722899999997
+Ryzen 5600G,162 curves,fork1,ms,7,9869.922299999991
+Ryzen 5600G,162 curves,fork1,ms,8,11535.507899999999
+Ryzen 5600G,162 curves,fork1,ms,9,10857.429400000005
+Ryzen 5600G,162 curves,fork1,ms,10,10084.595
+Ryzen 5600G,162 curves,fork2,ms,1,8418.048899999996
+Ryzen 5600G,162 curves,fork2,ms,2,8488.342499999993
+Ryzen 5600G,162 curves,fork2,ms,3,8582.846
+Ryzen 5600G,162 curves,fork2,ms,4,8874.138700000001
+Ryzen 5600G,162 curves,fork2,ms,5,8973.460100000002
+Ryzen 5600G,162 curves,fork2,ms,6,11031.787700000003
+Ryzen 5600G,162 curves,fork2,ms,7,9332.526000000005
+Ryzen 5600G,162 curves,fork2,ms,8,10985.950399999994
+Ryzen 5600G,162 curves,fork2,ms,9,10343.384499999998
+Ryzen 5600G,162 curves,fork2,ms,10,9553.840599999998
