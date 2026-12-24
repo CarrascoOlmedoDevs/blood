@@ -413,3 +413,22 @@ test "lex_integer rejects float suffixes and values exceeding their integer suff
         assert try { let _ = lex_integer(bad, 0u32)?; false } catch { Rejected { .. } => true }
     }
 }
+
+
+test "space runs preserve token offsets and CRLF across block and tail paths" {
+    let ts = parse_lex("    a\r\n        b  c   d    e")?
+    let offsets: Vec<u32> = [4, 15, 18, 22, 27, 28]
+    assert ts.len() == offsets.len()
+    for i in 0..offsets.len() {
+        assert ts[i].span.lo == offsets[i]
+        assert ts[i].newline == (i == 1)
+    }
+}
+
+
+test "workspace detection rejects NUL even in skipped trivia and after the opener" {
+    assert is_workspace_manifest_text("// header\n    .Workspace { }")
+    assert !is_workspace_manifest_text("// head\0er\n    .Workspace { }")
+    assert !is_workspace_manifest_text("Workspace { }\0")
+    assert !is_workspace_manifest_text("WorkspaceExtra { }")
+}
