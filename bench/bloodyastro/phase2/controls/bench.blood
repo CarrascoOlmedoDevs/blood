@@ -1,0 +1,163 @@
+namespace controls
+
+priv fn fold(xs: Vec<f64>) -> u64 {
+    let h = 0u64
+    for x in xs { h = h.wrapping_mul(31) ^ x.to_bits() }
+    h
+}
+
+pub fn bench_matrix(mut b: std.perf.Bencher) -> u64 {
+    let a: Vec<f64> = [(i % 37).to_f64() / 37.0 for i in 0u64..1024]
+    let out: Vec<f64> = Vec.filled(1024, 0.0)
+    let h = 0u64
+    while b.step() {
+        a[0] = std.f64.black_box(1.0)
+        for i in 0u64..32 {
+            for j in 0u64..32 {
+                let s = 0.0
+                for k in 0u64..32 { s += a[i * 32 + k] * a[k * 32 + j] }
+                out[i * 32 + j] = s
+            }
+        }
+        h = std.u64.black_box(fold(out))
+    }
+    h
+}
+
+// Iterative radix-2 decimation in time on a bit-reversed impulse.
+pub fn bench_fft(mut b: std.perf.Bencher) -> u64 {
+    let re: Vec<f64> = Vec.filled(256, 0.0)
+    let im: Vec<f64> = Vec.filled(256, 0.0)
+    let h = 0u64
+    while b.step() {
+        for i in 0u64..256 { re[i] = 0.0; im[i] = 0.0 }
+        re[128] = std.f64.black_box(1.0)
+        let size = 2u64
+        while size <= 256 {
+            let half = size / 2
+            for k in 0u64..half {
+                let theta = -6.283185307179586 * k.to_f64() / size.to_f64()
+                let c = theta.cos()
+                let s = theta.sin()
+                let i = k
+                while i < 256 {
+                    let j = i + half
+                    let x = re[j] * c - im[j] * s
+                    let y = re[j] * s + im[j] * c
+                    re[j] = re[i] - x
+                    im[j] = im[i] - y
+                    re[i] += x
+                    im[i] += y
+                    i += size
+                }
+            }
+            size *= 2
+        }
+        assert re[0] == 1.0 && re[128] == -1.0
+        h = std.u64.black_box(fold(re) ^ fold(im))
+    }
+    h
+}
+
+pub fn bench_statistics(mut b: std.perf.Bencher) -> u64 {
+    let a: Vec<f64> = [i.to_f64() / 7.0 for i in 0u64..4096]
+    let h = 0u64
+    while b.step() {
+        a[0] = std.f64.black_box(0.0)
+        let sum = 0.0
+        for x in a { sum += x }
+        let mean = sum / 4096.0
+        let variance = 0.0
+        for x in a { variance += (x - mean) * (x - mean) }
+        h = std.u64.black_box((variance / 4096.0).to_bits())
+    }
+    h
+}
+
+pub fn bench_order_search(mut b: std.perf.Bencher) -> u64 {
+    let h = 0u64
+    while b.step() {
+        let v: Vec<u64> = [(i * 197) % 2048 for i in 0u64..2048]
+        v.sort()
+        h = 0
+        for i in 0u64..128 {
+            let key = std.u64.black_box(i * 13)
+            let lo = 0u64
+            let hi = v.len()
+            while lo < hi {
+                let mid = lo + (hi - lo) / 2
+                if v[mid] < key { lo = mid + 1 } else { hi = mid }
+            }
+            assert lo == key
+            h += lo
+        }
+    }
+    h
+}
+
+pub fn bench_json_text(mut b: std.perf.Bencher) -> u64 {
+    let h = 0u64
+    while b.step() {
+        let v: Vec<str> = std.json.decode<Vec<str>>("[\"array-one\",\"array-two\",\"array-three\"]") ?? []
+        assert v.len() == 3
+        h = std.u64.black_box(std.text.find(v[2], "three") ?? 0u64)
+        assert h == 6
+    }
+    h
+}
+
+pub fn bench_compression(mut b: std.perf.Bencher) -> u64 {
+    let bytes: Vec<u8> = [(i % 91).to_u8() for i in 0u64..8192]
+    let h = 0u64
+    while b.step() {
+        let packed = std.compress.gzip.compress(bytes.view_of())
+        h = 0
+        for byte in packed { h = h.wrapping_mul(31) ^ byte.to_u64() }
+        let _ = std.u64.black_box(h)
+    }
+    h
+}
+
+pub fn bench_indices(mut b: std.perf.Bencher) -> u64 {
+    let a: Vec<f64> = [i.to_f64() / 7.0 - 200.0 for i in 0u64..4096]
+    let h = 0u64
+    while b.step() {
+        a[0] = std.f64.black_box(-1.0)
+        h = 0
+        for x in a { h += x.to_u64() + 1 }
+        let _ = std.u64.black_box(h)
+    }
+    h
+}
+
+// Controlled growth experiment. Each fixed-size row is a proxy for a
+// shard descriptor. Allocation counts describe this vector only.
+priv fn rows(cap: u64) -> u64 {
+    let v: Vec<[u64; 8]> = Vec.with_capacity(cap)
+    for i in 0u64..31 { v.push([i, i, i, i, i, i, i, i]) }
+    let h = 0u64
+    for row in v { h += row[0] }
+    h
+}
+
+pub fn bench_reserve_old(mut b: std.perf.Bencher) -> u64 {
+    let h = 0u64
+    while b.step() { h = std.u64.black_box(rows(std.u64.black_box(23))) }
+    h
+}
+
+pub fn bench_reserve_exact(mut b: std.perf.Bencher) -> u64 {
+    let h = 0u64
+    while b.step() { h = std.u64.black_box(rows(std.u64.black_box(31))) }
+    h
+}
+
+test "preallocation reduces growth without changing rows" {
+    let start = std.perf.heap_bytes()
+    let old = rows(std.u64.black_box(23))
+    let mid = std.perf.heap_bytes()
+    let exact = rows(std.u64.black_box(31))
+    let end = std.perf.heap_bytes()
+    assert old == 465 && exact == old
+    assert end - mid < mid - start
+}
