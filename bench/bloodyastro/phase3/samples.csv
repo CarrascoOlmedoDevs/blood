@@ -1,0 +1,4014 @@
+case,metric,variant,round,value
+real,wall,official,1,10866.188200000004
+real,wall,official,2,10859.734099999994
+real,wall,official,3,11618.146099999994
+real,wall,official,4,12898.9588
+real,wall,official,5,13180.250200000004
+real,wall,official,6,14133.082799999993
+real,wall,official,7,12020.589500000004
+real,wall,official,8,12939.3237
+real,wall,official,9,13234.1147
+real,wall,official,10,14447.1799
+real,wall,fork1,1,9341.201500000003
+real,wall,fork1,2,9254.375000000002
+real,wall,fork1,3,9856.484600000003
+real,wall,fork1,4,10736.208499999993
+real,wall,fork1,5,10891.7472
+real,wall,fork1,6,11965.598700000002
+real,wall,fork1,7,10241.065300000004
+real,wall,fork1,8,10980.371400000004
+real,wall,fork1,9,11174.875999999998
+real,wall,fork1,10,12041.1996
+real,wall,combined,1,8790.61230000001
+real,wall,combined,2,8757.293999999998
+real,wall,combined,3,9303.613900000002
+real,wall,combined,4,10071.848699999999
+real,wall,combined,5,10408.908699999996
+real,wall,combined,6,10813.740700000002
+real,wall,combined,7,9706.688900000001
+real,wall,combined,8,10454.600999999993
+real,wall,combined,9,10754.715900000007
+real,wall,combined,10,11256.679300000003
+link,wall,driver,1,148.3828
+link,wall,driver,2,155.6758
+link,wall,driver,3,142.585
+link,wall,driver,4,133.554
+link,wall,driver,5,138.4453
+link,wall,driver,6,154.832
+link,wall,driver,7,130.5942
+link,wall,driver,8,119.1663
+link,wall,driver,9,134.665
+link,wall,driver,10,125.4059
+link,wall,driver,11,109.1344
+link,wall,driver,12,117.3772
+link,wall,driver,13,109.7696
+link,wall,driver,14,118.0711
+link,wall,driver,15,94.1496
+link,wall,driver,16,115.416
+link,wall,driver,17,97.3678
+link,wall,driver,18,108.3028
+link,wall,driver,19,111.1302
+link,wall,driver,20,100.7068
+link,wall,driver,21,99.9325
+link,wall,driver,22,110.1268
+link,wall,driver,23,115.1857
+link,wall,driver,24,98.5245
+link,wall,driver,25,120.1218
+link,wall,direct,1,75.5821
+link,wall,direct,2,71.8853
+link,wall,direct,3,75.9592
+link,wall,direct,4,84.8704
+link,wall,direct,5,85.7072
+link,wall,direct,6,96.1601
+link,wall,direct,7,63.3703
+link,wall,direct,8,75.8704
+link,wall,direct,9,69.5978
+link,wall,direct,10,61.2959
+link,wall,direct,11,61.7221
+link,wall,direct,12,59.545
+link,wall,direct,13,58.3063
+link,wall,direct,14,61.3645
+link,wall,direct,15,66.1834
+link,wall,direct,16,59.3758
+link,wall,direct,17,75.212
+link,wall,direct,18,56.2164
+link,wall,direct,19,55.2215
+link,wall,direct,20,75.2035
+link,wall,direct,21,49.7392
+link,wall,direct,22,56.1728
+link,wall,direct,23,53.4539
+link,wall,direct,24,58.3633
+link,wall,direct,25,63.4849
+Ryzen wide,wall,parallel,1,74.3766
+Ryzen wide,wall,parallel,2,65.9682
+Ryzen wide,wall,parallel,3,63.8686
+Ryzen wide,wall,parallel,4,80.5739
+Ryzen wide,wall,parallel,5,87.3576
+Ryzen wide,wall,parallel,6,66.8368
+Ryzen wide,wall,parallel,7,70.9862
+Ryzen wide,wall,parallel,8,61.2475
+Ryzen wide,wall,parallel,9,57.3843
+Ryzen wide,wall,parallel,10,57.5559
+Ryzen wide,wall,parallel,11,59.6982
+Ryzen wide,wall,parallel,12,59.3871
+Ryzen wide,wall,parallel,13,62.3316
+Ryzen wide,wall,parallel,14,59.9292
+Ryzen wide,wall,parallel,15,74.8877
+Ryzen wide,wall,unsigned,1,65.7436
+Ryzen wide,wall,unsigned,2,70.2568
+Ryzen wide,wall,unsigned,3,63.7803
+Ryzen wide,wall,unsigned,4,59.3636
+Ryzen wide,wall,unsigned,5,71.6695
+Ryzen wide,wall,unsigned,6,67.6056
+Ryzen wide,wall,unsigned,7,91.5135
+Ryzen wide,wall,unsigned,8,73.8261
+Ryzen wide,wall,unsigned,9,63.3698
+Ryzen wide,wall,unsigned,10,56.5934
+Ryzen wide,wall,unsigned,11,55.302
+Ryzen wide,wall,unsigned,12,60.4207
+Ryzen wide,wall,unsigned,13,57.5287
+Ryzen wide,wall,unsigned,14,90.8259
+Ryzen wide,wall,unsigned,15,86.9519
+Ryzen wide,wall,split,1,64.8849
+Ryzen wide,wall,split,2,77.7905
+Ryzen wide,wall,split,3,99.9488
+Ryzen wide,wall,split,4,63.0339
+Ryzen wide,wall,split,5,70.0784
+Ryzen wide,wall,split,6,93.4031
+Ryzen wide,wall,split,7,73.5969
+Ryzen wide,wall,split,8,60.9826
+Ryzen wide,wall,split,9,84.0903
+Ryzen wide,wall,split,10,56.5157
+Ryzen wide,wall,split,11,60.5847
+Ryzen wide,wall,split,12,75.4893
+Ryzen wide,wall,split,13,78.1058
+Ryzen wide,wall,split,14,70.7077
+Ryzen wide,wall,split,15,58.3261
+Ryzen wide,wall,ordered,1,76.143
+Ryzen wide,wall,ordered,2,73.9428
+Ryzen wide,wall,ordered,3,76.4411
+Ryzen wide,wall,ordered,4,73.809
+Ryzen wide,wall,ordered,5,68.1541
+Ryzen wide,wall,ordered,6,74.6117
+Ryzen wide,wall,ordered,7,102.4486
+Ryzen wide,wall,ordered,8,67.5163
+Ryzen wide,wall,ordered,9,64.6587
+Ryzen wide,wall,ordered,10,62.9713
+Ryzen wide,wall,ordered,11,64.3585
+Ryzen wide,wall,ordered,12,68.4483
+Ryzen wide,wall,ordered,13,62.2697
+Ryzen wide,wall,ordered,14,71.4789
+Ryzen wide,wall,ordered,15,99.5608
+Ryzen wide,wall,clamped,1,90.8863
+Ryzen wide,wall,clamped,2,81.374
+Ryzen wide,wall,clamped,3,71.2507
+Ryzen wide,wall,clamped,4,79.544
+Ryzen wide,wall,clamped,5,70.9031
+Ryzen wide,wall,clamped,6,72.0951
+Ryzen wide,wall,clamped,7,74.5742
+Ryzen wide,wall,clamped,8,69.9461
+Ryzen wide,wall,clamped,9,71.3108
+Ryzen wide,wall,clamped,10,76.5935
+Ryzen wide,wall,clamped,11,75.8691
+Ryzen wide,wall,clamped,12,76.6559
+Ryzen wide,wall,clamped,13,61.9525
+Ryzen wide,wall,clamped,14,75.0053
+Ryzen wide,wall,clamped,15,77.4538
+Ryzen short,wall,parallel,1,48.3181
+Ryzen short,wall,parallel,2,46.5937
+Ryzen short,wall,parallel,3,49.0331
+Ryzen short,wall,parallel,4,42.5001
+Ryzen short,wall,parallel,5,43.4403
+Ryzen short,wall,parallel,6,45.2806
+Ryzen short,wall,parallel,7,45.7309
+Ryzen short,wall,parallel,8,43.5376
+Ryzen short,wall,parallel,9,69.4991
+Ryzen short,wall,parallel,10,42.9754
+Ryzen short,wall,parallel,11,43.4573
+Ryzen short,wall,parallel,12,43.77
+Ryzen short,wall,parallel,13,41.6285
+Ryzen short,wall,parallel,14,39.4859
+Ryzen short,wall,parallel,15,39.2333
+Ryzen short,wall,unsigned,1,65.1732
+Ryzen short,wall,unsigned,2,44.2446
+Ryzen short,wall,unsigned,3,40.1232
+Ryzen short,wall,unsigned,4,51.778
+Ryzen short,wall,unsigned,5,41.7201
+Ryzen short,wall,unsigned,6,44.2357
+Ryzen short,wall,unsigned,7,39.9085
+Ryzen short,wall,unsigned,8,38.4317
+Ryzen short,wall,unsigned,9,40.2003
+Ryzen short,wall,unsigned,10,64.0205
+Ryzen short,wall,unsigned,11,39.7018
+Ryzen short,wall,unsigned,12,42.3291
+Ryzen short,wall,unsigned,13,42.8151
+Ryzen short,wall,unsigned,14,38.8341
+Ryzen short,wall,unsigned,15,38.5501
+Ryzen short,wall,split,1,47.9894
+Ryzen short,wall,split,2,44.3654
+Ryzen short,wall,split,3,66.6587
+Ryzen short,wall,split,4,46.1158
+Ryzen short,wall,split,5,69.2251
+Ryzen short,wall,split,6,63.7115
+Ryzen short,wall,split,7,60.2449
+Ryzen short,wall,split,8,61.9398
+Ryzen short,wall,split,9,39.6799
+Ryzen short,wall,split,10,42.1162
+Ryzen short,wall,split,11,59.4982
+Ryzen short,wall,split,12,40.03
+Ryzen short,wall,split,13,48.2272
+Ryzen short,wall,split,14,40.6876
+Ryzen short,wall,split,15,40.5208
+Ryzen short,wall,ordered,1,57.9111
+Ryzen short,wall,ordered,2,65.4711
+Ryzen short,wall,ordered,3,47.1418
+Ryzen short,wall,ordered,4,68.5664
+Ryzen short,wall,ordered,5,51.7215
+Ryzen short,wall,ordered,6,49.2717
+Ryzen short,wall,ordered,7,54.7929
+Ryzen short,wall,ordered,8,44.1694
+Ryzen short,wall,ordered,9,47.6464
+Ryzen short,wall,ordered,10,54.3038
+Ryzen short,wall,ordered,11,44.6553
+Ryzen short,wall,ordered,12,61.494
+Ryzen short,wall,ordered,13,50.0959
+Ryzen short,wall,ordered,14,59.3405
+Ryzen short,wall,ordered,15,44.2672
+Ryzen short,wall,clamped,1,43.1128
+Ryzen short,wall,clamped,2,55.781
+Ryzen short,wall,clamped,3,47.4142
+Ryzen short,wall,clamped,4,78.5701
+Ryzen short,wall,clamped,5,48.5223
+Ryzen short,wall,clamped,6,46.4924
+Ryzen short,wall,clamped,7,42.4819
+Ryzen short,wall,clamped,8,44.4073
+Ryzen short,wall,clamped,9,50.2844
+Ryzen short,wall,clamped,10,48.0108
+Ryzen short,wall,clamped,11,42.9586
+Ryzen short,wall,clamped,12,51.6237
+Ryzen short,wall,clamped,13,57.8564
+Ryzen short,wall,clamped,14,45.3308
+Ryzen short,wall,clamped,15,42.0381
+Ryzen small,wall,parallel,1,27.9868
+Ryzen small,wall,parallel,2,15.5866
+Ryzen small,wall,parallel,3,15.5014
+Ryzen small,wall,parallel,4,31.2083
+Ryzen small,wall,parallel,5,15.6546
+Ryzen small,wall,parallel,6,15.4789
+Ryzen small,wall,parallel,7,24.09
+Ryzen small,wall,parallel,8,16.3458
+Ryzen small,wall,parallel,9,15.7054
+Ryzen small,wall,parallel,10,16.0226
+Ryzen small,wall,parallel,11,15.6333
+Ryzen small,wall,parallel,12,15.9567
+Ryzen small,wall,parallel,13,16.4114
+Ryzen small,wall,parallel,14,15.7892
+Ryzen small,wall,parallel,15,17.9364
+Ryzen small,wall,unsigned,1,15.5387
+Ryzen small,wall,unsigned,2,15.6748
+Ryzen small,wall,unsigned,3,15.4831
+Ryzen small,wall,unsigned,4,15.7904
+Ryzen small,wall,unsigned,5,17.3454
+Ryzen small,wall,unsigned,6,15.3538
+Ryzen small,wall,unsigned,7,15.3988
+Ryzen small,wall,unsigned,8,16.5239
+Ryzen small,wall,unsigned,9,15.8263
+Ryzen small,wall,unsigned,10,16.8207
+Ryzen small,wall,unsigned,11,15.9837
+Ryzen small,wall,unsigned,12,17.2956
+Ryzen small,wall,unsigned,13,18.2569
+Ryzen small,wall,unsigned,14,19.4701
+Ryzen small,wall,unsigned,15,18.0845
+Ryzen small,wall,split,1,16.5924
+Ryzen small,wall,split,2,16.013
+Ryzen small,wall,split,3,15.471
+Ryzen small,wall,split,4,15.5755
+Ryzen small,wall,split,5,15.4257
+Ryzen small,wall,split,6,16.36
+Ryzen small,wall,split,7,15.3938
+Ryzen small,wall,split,8,15.5328
+Ryzen small,wall,split,9,17.0778
+Ryzen small,wall,split,10,15.8245
+Ryzen small,wall,split,11,18.8003
+Ryzen small,wall,split,12,17.1637
+Ryzen small,wall,split,13,16.0267
+Ryzen small,wall,split,14,16.5365
+Ryzen small,wall,split,15,15.8056
+Ryzen small,wall,ordered,1,17.3049
+Ryzen small,wall,ordered,2,15.7828
+Ryzen small,wall,ordered,3,16.2926
+Ryzen small,wall,ordered,4,15.8599
+Ryzen small,wall,ordered,5,16.4106
+Ryzen small,wall,ordered,6,16.6882
+Ryzen small,wall,ordered,7,15.9043
+Ryzen small,wall,ordered,8,23.8245
+Ryzen small,wall,ordered,9,16.1756
+Ryzen small,wall,ordered,10,16.3457
+Ryzen small,wall,ordered,11,16.4865
+Ryzen small,wall,ordered,12,17.0864
+Ryzen small,wall,ordered,13,31.2462
+Ryzen small,wall,ordered,14,20.7534
+Ryzen small,wall,ordered,15,16.5349
+Ryzen small,wall,clamped,1,16.2897
+Ryzen small,wall,clamped,2,16.2596
+Ryzen small,wall,clamped,3,16.7501
+Ryzen small,wall,clamped,4,16.0223
+Ryzen small,wall,clamped,5,16.2227
+Ryzen small,wall,clamped,6,16.0081
+Ryzen small,wall,clamped,7,15.9457
+Ryzen small,wall,clamped,8,16.7832
+Ryzen small,wall,clamped,9,16.5792
+Ryzen small,wall,clamped,10,35.956
+Ryzen small,wall,clamped,11,19.6541
+Ryzen small,wall,clamped,12,16.545
+Ryzen small,wall,clamped,13,19.7843
+Ryzen small,wall,clamped,14,18.5808
+Ryzen small,wall,clamped,15,18.0497
+2680v4 wide,wall,parallel,1,176.8605
+2680v4 wide,wall,parallel,2,158.3175
+2680v4 wide,wall,parallel,3,170.0612
+2680v4 wide,wall,parallel,4,165.1251
+2680v4 wide,wall,parallel,5,150.6859
+2680v4 wide,wall,parallel,6,180.1973
+2680v4 wide,wall,parallel,7,164.5768
+2680v4 wide,wall,parallel,8,187.998
+2680v4 wide,wall,parallel,9,216.4077
+2680v4 wide,wall,parallel,10,162.2107
+2680v4 wide,wall,parallel,11,208.7057
+2680v4 wide,wall,parallel,12,190.0582
+2680v4 wide,wall,parallel,13,211.3706
+2680v4 wide,wall,unsigned,1,139.8465
+2680v4 wide,wall,unsigned,2,150.2481
+2680v4 wide,wall,unsigned,3,141.3378
+2680v4 wide,wall,unsigned,4,145.5077
+2680v4 wide,wall,unsigned,5,243.283
+2680v4 wide,wall,unsigned,6,143.1736
+2680v4 wide,wall,unsigned,7,165.7161
+2680v4 wide,wall,unsigned,8,167.1054
+2680v4 wide,wall,unsigned,9,193.9518
+2680v4 wide,wall,unsigned,10,156.2201
+2680v4 wide,wall,unsigned,11,148.4775
+2680v4 wide,wall,unsigned,12,157.9469
+2680v4 wide,wall,unsigned,13,174.01
+2680v4 wide,wall,split,1,154.1014
+2680v4 wide,wall,split,2,254.4702
+2680v4 wide,wall,split,3,155.416
+2680v4 wide,wall,split,4,158.5519
+2680v4 wide,wall,split,5,155.922
+2680v4 wide,wall,split,6,264.6606
+2680v4 wide,wall,split,7,217.1715
+2680v4 wide,wall,split,8,224.4099
+2680v4 wide,wall,split,9,157.1821
+2680v4 wide,wall,split,10,158.0832
+2680v4 wide,wall,split,11,166.7054
+2680v4 wide,wall,split,12,158.4062
+2680v4 wide,wall,split,13,155.5283
+2680v4 wide,wall,ordered,1,168.9155
+2680v4 wide,wall,ordered,2,166.4454
+2680v4 wide,wall,ordered,3,147.9481
+2680v4 wide,wall,ordered,4,254.2212
+2680v4 wide,wall,ordered,5,164.9448
+2680v4 wide,wall,ordered,6,151.0851
+2680v4 wide,wall,ordered,7,148.8035
+2680v4 wide,wall,ordered,8,161.061
+2680v4 wide,wall,ordered,9,147.3381
+2680v4 wide,wall,ordered,10,191.4832
+2680v4 wide,wall,ordered,11,151.3957
+2680v4 wide,wall,ordered,12,169.2996
+2680v4 wide,wall,ordered,13,161.9913
+2680v4 wide,wall,clamped,1,232.122
+2680v4 wide,wall,clamped,2,173.8217
+2680v4 wide,wall,clamped,3,170.4223
+2680v4 wide,wall,clamped,4,154.4574
+2680v4 wide,wall,clamped,5,180.6858
+2680v4 wide,wall,clamped,6,148.0459
+2680v4 wide,wall,clamped,7,184.1141
+2680v4 wide,wall,clamped,8,161.8817
+2680v4 wide,wall,clamped,9,150.7994
+2680v4 wide,wall,clamped,10,227.2159
+2680v4 wide,wall,clamped,11,164.391
+2680v4 wide,wall,clamped,12,165.0825
+2680v4 wide,wall,clamped,13,146.9357
+2680v4 short,wall,parallel,1,138.5263
+2680v4 short,wall,parallel,2,131.5154
+2680v4 short,wall,parallel,3,121.4343
+2680v4 short,wall,parallel,4,122.1683
+2680v4 short,wall,parallel,5,152.4181
+2680v4 short,wall,parallel,6,122.7629
+2680v4 short,wall,parallel,7,124.3426
+2680v4 short,wall,parallel,8,141.279
+2680v4 short,wall,parallel,9,146.6841
+2680v4 short,wall,parallel,10,127.1759
+2680v4 short,wall,parallel,11,178.3565
+2680v4 short,wall,parallel,12,147.3129
+2680v4 short,wall,parallel,13,137.2747
+2680v4 short,wall,unsigned,1,115.9627
+2680v4 short,wall,unsigned,2,191.2556
+2680v4 short,wall,unsigned,3,137.4218
+2680v4 short,wall,unsigned,4,169.9794
+2680v4 short,wall,unsigned,5,181.6121
+2680v4 short,wall,unsigned,6,126.4961
+2680v4 short,wall,unsigned,7,127.7905
+2680v4 short,wall,unsigned,8,129.542
+2680v4 short,wall,unsigned,9,129.8927
+2680v4 short,wall,unsigned,10,207.8104
+2680v4 short,wall,unsigned,11,127.2053
+2680v4 short,wall,unsigned,12,146.5116
+2680v4 short,wall,unsigned,13,126.0684
+2680v4 short,wall,split,1,149.6403
+2680v4 short,wall,split,2,115.1149
+2680v4 short,wall,split,3,122.3864
+2680v4 short,wall,split,4,178.3569
+2680v4 short,wall,split,5,121.2109
+2680v4 short,wall,split,6,155.8
+2680v4 short,wall,split,7,116.7965
+2680v4 short,wall,split,8,130.9624
+2680v4 short,wall,split,9,206.253
+2680v4 short,wall,split,10,133.1404
+2680v4 short,wall,split,11,133.8598
+2680v4 short,wall,split,12,118.0111
+2680v4 short,wall,split,13,121.4454
+2680v4 short,wall,ordered,1,131.4081
+2680v4 short,wall,ordered,2,125.7257
+2680v4 short,wall,ordered,3,138.155
+2680v4 short,wall,ordered,4,123.0958
+2680v4 short,wall,ordered,5,123.1746
+2680v4 short,wall,ordered,6,139.6903
+2680v4 short,wall,ordered,7,197.3777
+2680v4 short,wall,ordered,8,166.0118
+2680v4 short,wall,ordered,9,124.3244
+2680v4 short,wall,ordered,10,140.3404
+2680v4 short,wall,ordered,11,130.8513
+2680v4 short,wall,ordered,12,153.3663
+2680v4 short,wall,ordered,13,201.2967
+2680v4 short,wall,clamped,1,128.2798
+2680v4 short,wall,clamped,2,153.6196
+2680v4 short,wall,clamped,3,220.664
+2680v4 short,wall,clamped,4,128.7927
+2680v4 short,wall,clamped,5,121.6722
+2680v4 short,wall,clamped,6,188.0405
+2680v4 short,wall,clamped,7,119.6492
+2680v4 short,wall,clamped,8,125.6554
+2680v4 short,wall,clamped,9,135.0552
+2680v4 short,wall,clamped,10,123.6329
+2680v4 short,wall,clamped,11,120.5399
+2680v4 short,wall,clamped,12,119.4183
+2680v4 short,wall,clamped,13,148.282
+2680v4 small,wall,parallel,1,37.5421
+2680v4 small,wall,parallel,2,56.8216
+2680v4 small,wall,parallel,3,32.8063
+2680v4 small,wall,parallel,4,32.6434
+2680v4 small,wall,parallel,5,32.1235
+2680v4 small,wall,parallel,6,32.7078
+2680v4 small,wall,parallel,7,33.4962
+2680v4 small,wall,parallel,8,32.0037
+2680v4 small,wall,parallel,9,45.5859
+2680v4 small,wall,parallel,10,32.9806
+2680v4 small,wall,parallel,11,34.0069
+2680v4 small,wall,parallel,12,32.5546
+2680v4 small,wall,parallel,13,57.2692
+2680v4 small,wall,unsigned,1,29.8909
+2680v4 small,wall,unsigned,2,60.8023
+2680v4 small,wall,unsigned,3,31.8251
+2680v4 small,wall,unsigned,4,30.7909
+2680v4 small,wall,unsigned,5,30.8484
+2680v4 small,wall,unsigned,6,31.2412
+2680v4 small,wall,unsigned,7,31.3286
+2680v4 small,wall,unsigned,8,30.3555
+2680v4 small,wall,unsigned,9,44.4519
+2680v4 small,wall,unsigned,10,31.1266
+2680v4 small,wall,unsigned,11,31.1079
+2680v4 small,wall,unsigned,12,30.969
+2680v4 small,wall,unsigned,13,47.7788
+2680v4 small,wall,split,1,31.3108
+2680v4 small,wall,split,2,32.3379
+2680v4 small,wall,split,3,32.6833
+2680v4 small,wall,split,4,32.905
+2680v4 small,wall,split,5,43.3085
+2680v4 small,wall,split,6,47.3272
+2680v4 small,wall,split,7,59.3116
+2680v4 small,wall,split,8,31.5706
+2680v4 small,wall,split,9,32.3123
+2680v4 small,wall,split,10,32.1419
+2680v4 small,wall,split,11,49.0174
+2680v4 small,wall,split,12,31.598
+2680v4 small,wall,split,13,33.3671
+2680v4 small,wall,ordered,1,30.8208
+2680v4 small,wall,ordered,2,32.688
+2680v4 small,wall,ordered,3,31.4081
+2680v4 small,wall,ordered,4,42.6529
+2680v4 small,wall,ordered,5,31.3053
+2680v4 small,wall,ordered,6,31.8311
+2680v4 small,wall,ordered,7,54.8913
+2680v4 small,wall,ordered,8,54.1383
+2680v4 small,wall,ordered,9,32.6816
+2680v4 small,wall,ordered,10,31.8346
+2680v4 small,wall,ordered,11,31.74
+2680v4 small,wall,ordered,12,32.1657
+2680v4 small,wall,ordered,13,54.9074
+2680v4 small,wall,clamped,1,32.2971
+2680v4 small,wall,clamped,2,55.6508
+2680v4 small,wall,clamped,3,32.3956
+2680v4 small,wall,clamped,4,45.4855
+2680v4 small,wall,clamped,5,32.5816
+2680v4 small,wall,clamped,6,32.5547
+2680v4 small,wall,clamped,7,36.942
+2680v4 small,wall,clamped,8,32.3617
+2680v4 small,wall,clamped,9,33.1252
+2680v4 small,wall,clamped,10,45.6307
+2680v4 small,wall,clamped,11,33.7296
+2680v4 small,wall,clamped,12,46.2784
+2680v4 small,wall,clamped,13,32.1347
+2650v4 wide,wall,parallel,1,249.0053
+2650v4 wide,wall,parallel,2,171.2738
+2650v4 wide,wall,parallel,3,204.3678
+2650v4 wide,wall,parallel,4,176.1418
+2650v4 wide,wall,parallel,5,196.9117
+2650v4 wide,wall,parallel,6,189.6915
+2650v4 wide,wall,parallel,7,180.3715
+2650v4 wide,wall,parallel,8,170.498
+2650v4 wide,wall,parallel,9,234.9049
+2650v4 wide,wall,parallel,10,169.327
+2650v4 wide,wall,parallel,11,173.4351
+2650v4 wide,wall,parallel,12,201.4409
+2650v4 wide,wall,parallel,13,197.1779
+2650v4 wide,wall,unsigned,1,188.5759
+2650v4 wide,wall,unsigned,2,200.1345
+2650v4 wide,wall,unsigned,3,164.6882
+2650v4 wide,wall,unsigned,4,160.7544
+2650v4 wide,wall,unsigned,5,221.3311
+2650v4 wide,wall,unsigned,6,170.8576
+2650v4 wide,wall,unsigned,7,177.3272
+2650v4 wide,wall,unsigned,8,228.3306
+2650v4 wide,wall,unsigned,9,163.685
+2650v4 wide,wall,unsigned,10,245.119
+2650v4 wide,wall,unsigned,11,180.5242
+2650v4 wide,wall,unsigned,12,265.3274
+2650v4 wide,wall,unsigned,13,175.983
+2650v4 wide,wall,split,1,167.3001
+2650v4 wide,wall,split,2,177.9684
+2650v4 wide,wall,split,3,161.7671
+2650v4 wide,wall,split,4,192.0366
+2650v4 wide,wall,split,5,193.4378
+2650v4 wide,wall,split,6,238.9634
+2650v4 wide,wall,split,7,166.7874
+2650v4 wide,wall,split,8,168.4315
+2650v4 wide,wall,split,9,164.9251
+2650v4 wide,wall,split,10,178.0516
+2650v4 wide,wall,split,11,170.063
+2650v4 wide,wall,split,12,178.5509
+2650v4 wide,wall,split,13,238.7126
+2650v4 wide,wall,ordered,1,179.2251
+2650v4 wide,wall,ordered,2,199.4818
+2650v4 wide,wall,ordered,3,242.3886
+2650v4 wide,wall,ordered,4,215.0582
+2650v4 wide,wall,ordered,5,170.3287
+2650v4 wide,wall,ordered,6,183.2625
+2650v4 wide,wall,ordered,7,186.8103
+2650v4 wide,wall,ordered,8,185.4189
+2650v4 wide,wall,ordered,9,185.3135
+2650v4 wide,wall,ordered,10,172.0551
+2650v4 wide,wall,ordered,11,215.9893
+2650v4 wide,wall,ordered,12,172.9522
+2650v4 wide,wall,ordered,13,170.5526
+2650v4 wide,wall,clamped,1,172.9122
+2650v4 wide,wall,clamped,2,167.19
+2650v4 wide,wall,clamped,3,195.8873
+2650v4 wide,wall,clamped,4,172.9215
+2650v4 wide,wall,clamped,5,168.3379
+2650v4 wide,wall,clamped,6,167.7864
+2650v4 wide,wall,clamped,7,237.9582
+2650v4 wide,wall,clamped,8,198.2495
+2650v4 wide,wall,clamped,9,200.1452
+2650v4 wide,wall,clamped,10,173.1812
+2650v4 wide,wall,clamped,11,240.9151
+2650v4 wide,wall,clamped,12,169.5031
+2650v4 wide,wall,clamped,13,172.3823
+2650v4 short,wall,parallel,1,139.0818
+2650v4 short,wall,parallel,2,138.6767
+2650v4 short,wall,parallel,3,145.9854
+2650v4 short,wall,parallel,4,206.825
+2650v4 short,wall,parallel,5,149.1244
+2650v4 short,wall,parallel,6,165.7956
+2650v4 short,wall,parallel,7,139.9423
+2650v4 short,wall,parallel,8,154.7176
+2650v4 short,wall,parallel,9,160.9395
+2650v4 short,wall,parallel,10,237.5907
+2650v4 short,wall,parallel,11,155.4971
+2650v4 short,wall,parallel,12,147.608
+2650v4 short,wall,parallel,13,141.2517
+2650v4 short,wall,unsigned,1,132.6456
+2650v4 short,wall,unsigned,2,144.7024
+2650v4 short,wall,unsigned,3,144.6582
+2650v4 short,wall,unsigned,4,132.708
+2650v4 short,wall,unsigned,5,135.8164
+2650v4 short,wall,unsigned,6,132.9894
+2650v4 short,wall,unsigned,7,133.0611
+2650v4 short,wall,unsigned,8,132.2354
+2650v4 short,wall,unsigned,9,145.295
+2650v4 short,wall,unsigned,10,130.9792
+2650v4 short,wall,unsigned,11,136.4609
+2650v4 short,wall,unsigned,12,134.1078
+2650v4 short,wall,unsigned,13,153.3104
+2650v4 short,wall,split,1,208.4161
+2650v4 short,wall,split,2,157.6262
+2650v4 short,wall,split,3,133.67
+2650v4 short,wall,split,4,147.5273
+2650v4 short,wall,split,5,134.0271
+2650v4 short,wall,split,6,202.795
+2650v4 short,wall,split,7,208.0088
+2650v4 short,wall,split,8,148.0212
+2650v4 short,wall,split,9,133.7598
+2650v4 short,wall,split,10,136.6006
+2650v4 short,wall,split,11,131.7752
+2650v4 short,wall,split,12,147.9983
+2650v4 short,wall,split,13,135.461
+2650v4 short,wall,ordered,1,142.3052
+2650v4 short,wall,ordered,2,197.5696
+2650v4 short,wall,ordered,3,151.6165
+2650v4 short,wall,ordered,4,158.1373
+2650v4 short,wall,ordered,5,158.0511
+2650v4 short,wall,ordered,6,141.2268
+2650v4 short,wall,ordered,7,151.3987
+2650v4 short,wall,ordered,8,176.2266
+2650v4 short,wall,ordered,9,145.4265
+2650v4 short,wall,ordered,10,146.8237
+2650v4 short,wall,ordered,11,154.5028
+2650v4 short,wall,ordered,12,176.412
+2650v4 short,wall,ordered,13,146.7692
+2650v4 short,wall,clamped,1,169.3405
+2650v4 short,wall,clamped,2,153.3189
+2650v4 short,wall,clamped,3,208.6364
+2650v4 short,wall,clamped,4,149.7807
+2650v4 short,wall,clamped,5,152.2663
+2650v4 short,wall,clamped,6,139.871
+2650v4 short,wall,clamped,7,154.0799
+2650v4 short,wall,clamped,8,191.1246
+2650v4 short,wall,clamped,9,137.3406
+2650v4 short,wall,clamped,10,159.5191
+2650v4 short,wall,clamped,11,203.267
+2650v4 short,wall,clamped,12,173.4062
+2650v4 short,wall,clamped,13,156.4212
+2650v4 small,wall,parallel,1,36.7918
+2650v4 small,wall,parallel,2,40.4272
+2650v4 small,wall,parallel,3,63.4967
+2650v4 small,wall,parallel,4,37.3752
+2650v4 small,wall,parallel,5,41.9639
+2650v4 small,wall,parallel,6,37.7027
+2650v4 small,wall,parallel,7,38.1246
+2650v4 small,wall,parallel,8,65.4647
+2650v4 small,wall,parallel,9,37.2196
+2650v4 small,wall,parallel,10,37.2388
+2650v4 small,wall,parallel,11,39.6806
+2650v4 small,wall,parallel,12,38.1156
+2650v4 small,wall,parallel,13,38.5769
+2650v4 small,wall,unsigned,1,36.688
+2650v4 small,wall,unsigned,2,36.097
+2650v4 small,wall,unsigned,3,35.5284
+2650v4 small,wall,unsigned,4,35.8862
+2650v4 small,wall,unsigned,5,36.2968
+2650v4 small,wall,unsigned,6,49.3612
+2650v4 small,wall,unsigned,7,35.8168
+2650v4 small,wall,unsigned,8,37.0485
+2650v4 small,wall,unsigned,9,39.3594
+2650v4 small,wall,unsigned,10,35.8977
+2650v4 small,wall,unsigned,11,44.349
+2650v4 small,wall,unsigned,12,53.2079
+2650v4 small,wall,unsigned,13,35.8607
+2650v4 small,wall,split,1,54.0972
+2650v4 small,wall,split,2,45.9902
+2650v4 small,wall,split,3,37.2798
+2650v4 small,wall,split,4,36.4638
+2650v4 small,wall,split,5,36.9563
+2650v4 small,wall,split,6,36.5358
+2650v4 small,wall,split,7,36.8841
+2650v4 small,wall,split,8,40.1087
+2650v4 small,wall,split,9,64.8032
+2650v4 small,wall,split,10,54.7144
+2650v4 small,wall,split,11,38.1453
+2650v4 small,wall,split,12,39.2797
+2650v4 small,wall,split,13,41.2251
+2650v4 small,wall,ordered,1,37.1781
+2650v4 small,wall,ordered,2,38.2503
+2650v4 small,wall,ordered,3,36.6298
+2650v4 small,wall,ordered,4,36.7872
+2650v4 small,wall,ordered,5,35.848
+2650v4 small,wall,ordered,6,35.9952
+2650v4 small,wall,ordered,7,36.1404
+2650v4 small,wall,ordered,8,36.9723
+2650v4 small,wall,ordered,9,37.4778
+2650v4 small,wall,ordered,10,36.994
+2650v4 small,wall,ordered,11,39.0456
+2650v4 small,wall,ordered,12,36.6911
+2650v4 small,wall,ordered,13,50.1354
+2650v4 small,wall,clamped,1,45.8092
+2650v4 small,wall,clamped,2,39.8408
+2650v4 small,wall,clamped,3,41.6124
+2650v4 small,wall,clamped,4,76.0614
+2650v4 small,wall,clamped,5,50.2656
+2650v4 small,wall,clamped,6,45.2234
+2650v4 small,wall,clamped,7,37.4566
+2650v4 small,wall,clamped,8,37.4211
+2650v4 small,wall,clamped,9,36.4164
+2650v4 small,wall,clamped,10,37.8857
+2650v4 small,wall,clamped,11,37.7881
+2650v4 small,wall,clamped,12,56.9848
+2650v4 small,wall,clamped,13,63.0816
+2630v4 wide,wall,parallel,1,240.1549
+2630v4 wide,wall,parallel,2,237.2663
+2630v4 wide,wall,parallel,3,255.7782
+2630v4 wide,wall,parallel,4,256.9591
+2630v4 wide,wall,parallel,5,263.7524
+2630v4 wide,wall,parallel,6,228.7606
+2630v4 wide,wall,parallel,7,240.3131
+2630v4 wide,wall,parallel,8,214.6236
+2630v4 wide,wall,parallel,9,224.4863
+2630v4 wide,wall,parallel,10,249.5539
+2630v4 wide,wall,parallel,11,237.9238
+2630v4 wide,wall,parallel,12,258.7844
+2630v4 wide,wall,parallel,13,257.6697
+2630v4 wide,wall,unsigned,1,199.5634
+2630v4 wide,wall,unsigned,2,205.0557
+2630v4 wide,wall,unsigned,3,192.6923
+2630v4 wide,wall,unsigned,4,217.801
+2630v4 wide,wall,unsigned,5,211.1959
+2630v4 wide,wall,unsigned,6,250.6247
+2630v4 wide,wall,unsigned,7,249.5138
+2630v4 wide,wall,unsigned,8,264.1442
+2630v4 wide,wall,unsigned,9,237.3417
+2630v4 wide,wall,unsigned,10,263.9085
+2630v4 wide,wall,unsigned,11,243.3917
+2630v4 wide,wall,unsigned,12,233.5259
+2630v4 wide,wall,unsigned,13,256.1132
+2630v4 wide,wall,split,1,205.5883
+2630v4 wide,wall,split,2,206.0486
+2630v4 wide,wall,split,3,236.1176
+2630v4 wide,wall,split,4,198.6618
+2630v4 wide,wall,split,5,210.7765
+2630v4 wide,wall,split,6,218.7089
+2630v4 wide,wall,split,7,242.7748
+2630v4 wide,wall,split,8,219.9965
+2630v4 wide,wall,split,9,240.3073
+2630v4 wide,wall,split,10,218.4676
+2630v4 wide,wall,split,11,250.4723
+2630v4 wide,wall,split,12,229.0532
+2630v4 wide,wall,split,13,209.3469
+2630v4 wide,wall,ordered,1,293.3559
+2630v4 wide,wall,ordered,2,211.811
+2630v4 wide,wall,ordered,3,269.123
+2630v4 wide,wall,ordered,4,226.6338
+2630v4 wide,wall,ordered,5,242.3562
+2630v4 wide,wall,ordered,6,264.7994
+2630v4 wide,wall,ordered,7,228.0095
+2630v4 wide,wall,ordered,8,213.9969
+2630v4 wide,wall,ordered,9,241.7993
+2630v4 wide,wall,ordered,10,266.2928
+2630v4 wide,wall,ordered,11,211.7812
+2630v4 wide,wall,ordered,12,250.0814
+2630v4 wide,wall,ordered,13,240.5639
+2630v4 wide,wall,clamped,1,261.6254
+2630v4 wide,wall,clamped,2,250.1819
+2630v4 wide,wall,clamped,3,221.2259
+2630v4 wide,wall,clamped,4,222.8553
+2630v4 wide,wall,clamped,5,209.7021
+2630v4 wide,wall,clamped,6,218.5355
+2630v4 wide,wall,clamped,7,226.2101
+2630v4 wide,wall,clamped,8,253.3133
+2630v4 wide,wall,clamped,9,222.6739
+2630v4 wide,wall,clamped,10,204.2109
+2630v4 wide,wall,clamped,11,253.9422
+2630v4 wide,wall,clamped,12,253.0234
+2630v4 wide,wall,clamped,13,264.5379
+2630v4 short,wall,parallel,1,193.5214
+2630v4 short,wall,parallel,2,182.1374
+2630v4 short,wall,parallel,3,206.8567
+2630v4 short,wall,parallel,4,215.3214
+2630v4 short,wall,parallel,5,169.0929
+2630v4 short,wall,parallel,6,217.8577
+2630v4 short,wall,parallel,7,195.4955
+2630v4 short,wall,parallel,8,164.3837
+2630v4 short,wall,parallel,9,168.8382
+2630v4 short,wall,parallel,10,224.1696
+2630v4 short,wall,parallel,11,182.2094
+2630v4 short,wall,parallel,12,207.152
+2630v4 short,wall,parallel,13,233.5619
+2630v4 short,wall,unsigned,1,166.486
+2630v4 short,wall,unsigned,2,228.5625
+2630v4 short,wall,unsigned,3,195.0733
+2630v4 short,wall,unsigned,4,180.5044
+2630v4 short,wall,unsigned,5,210.3954
+2630v4 short,wall,unsigned,6,185.3302
+2630v4 short,wall,unsigned,7,210.3422
+2630v4 short,wall,unsigned,8,185.8606
+2630v4 short,wall,unsigned,9,156.2474
+2630v4 short,wall,unsigned,10,159.8582
+2630v4 short,wall,unsigned,11,184.4824
+2630v4 short,wall,unsigned,12,173.5614
+2630v4 short,wall,unsigned,13,212.1779
+2630v4 short,wall,split,1,217.6689
+2630v4 short,wall,split,2,221.9004
+2630v4 short,wall,split,3,196.6089
+2630v4 short,wall,split,4,258.1978
+2630v4 short,wall,split,5,179.7303
+2630v4 short,wall,split,6,158.9391
+2630v4 short,wall,split,7,165.1088
+2630v4 short,wall,split,8,188.9437
+2630v4 short,wall,split,9,219.7857
+2630v4 short,wall,split,10,200.7507
+2630v4 short,wall,split,11,154.9312
+2630v4 short,wall,split,12,207.6545
+2630v4 short,wall,split,13,167.5387
+2630v4 short,wall,ordered,1,211.0228
+2630v4 short,wall,ordered,2,225.7491
+2630v4 short,wall,ordered,3,221.4633
+2630v4 short,wall,ordered,4,245.2821
+2630v4 short,wall,ordered,5,210.6054
+2630v4 short,wall,ordered,6,220.0341
+2630v4 short,wall,ordered,7,209.2156
+2630v4 short,wall,ordered,8,242.148
+2630v4 short,wall,ordered,9,207.6553
+2630v4 short,wall,ordered,10,218.0107
+2630v4 short,wall,ordered,11,213.4393
+2630v4 short,wall,ordered,12,167.6562
+2630v4 short,wall,ordered,13,202.2417
+2630v4 short,wall,clamped,1,202.0383
+2630v4 short,wall,clamped,2,214.0255
+2630v4 short,wall,clamped,3,190.3822
+2630v4 short,wall,clamped,4,191.9335
+2630v4 short,wall,clamped,5,229.2953
+2630v4 short,wall,clamped,6,182.1885
+2630v4 short,wall,clamped,7,194.0972
+2630v4 short,wall,clamped,8,213.5218
+2630v4 short,wall,clamped,9,216.2864
+2630v4 short,wall,clamped,10,175.5554
+2630v4 short,wall,clamped,11,176.5875
+2630v4 short,wall,clamped,12,180.4012
+2630v4 short,wall,clamped,13,179.0077
+2630v4 small,wall,parallel,1,43.4666
+2630v4 small,wall,parallel,2,45.9863
+2630v4 small,wall,parallel,3,46.4079
+2630v4 small,wall,parallel,4,60.2329
+2630v4 small,wall,parallel,5,53.4905
+2630v4 small,wall,parallel,6,41.252
+2630v4 small,wall,parallel,7,71.6503
+2630v4 small,wall,parallel,8,42.1239
+2630v4 small,wall,parallel,9,52.0911
+2630v4 small,wall,parallel,10,48.4675
+2630v4 small,wall,parallel,11,63.525
+2630v4 small,wall,parallel,12,41.9114
+2630v4 small,wall,parallel,13,46.2169
+2630v4 small,wall,unsigned,1,52.84
+2630v4 small,wall,unsigned,2,40.7156
+2630v4 small,wall,unsigned,3,53.4519
+2630v4 small,wall,unsigned,4,61.1714
+2630v4 small,wall,unsigned,5,47.9755
+2630v4 small,wall,unsigned,6,40.5789
+2630v4 small,wall,unsigned,7,87.4183
+2630v4 small,wall,unsigned,8,47.7666
+2630v4 small,wall,unsigned,9,65.2327
+2630v4 small,wall,unsigned,10,49.2652
+2630v4 small,wall,unsigned,11,45.6198
+2630v4 small,wall,unsigned,12,66.9831
+2630v4 small,wall,unsigned,13,46.6246
+2630v4 small,wall,split,1,51.2473
+2630v4 small,wall,split,2,66.3553
+2630v4 small,wall,split,3,36.4123
+2630v4 small,wall,split,4,61.2275
+2630v4 small,wall,split,5,46.3838
+2630v4 small,wall,split,6,52.5281
+2630v4 small,wall,split,7,42.773
+2630v4 small,wall,split,8,58.2563
+2630v4 small,wall,split,9,44.0868
+2630v4 small,wall,split,10,56.8308
+2630v4 small,wall,split,11,76.3244
+2630v4 small,wall,split,12,78.5183
+2630v4 small,wall,split,13,45.4615
+2630v4 small,wall,ordered,1,45.1765
+2630v4 small,wall,ordered,2,42.084
+2630v4 small,wall,ordered,3,40.7635
+2630v4 small,wall,ordered,4,79.4063
+2630v4 small,wall,ordered,5,51.2963
+2630v4 small,wall,ordered,6,40.6469
+2630v4 small,wall,ordered,7,37.2129
+2630v4 small,wall,ordered,8,62.5677
+2630v4 small,wall,ordered,9,40.9979
+2630v4 small,wall,ordered,10,57.8415
+2630v4 small,wall,ordered,11,52.17
+2630v4 small,wall,ordered,12,42.1834
+2630v4 small,wall,ordered,13,64.1049
+2630v4 small,wall,clamped,1,39.9371
+2630v4 small,wall,clamped,2,42.459
+2630v4 small,wall,clamped,3,52.6252
+2630v4 small,wall,clamped,4,64.7925
+2630v4 small,wall,clamped,5,45.9456
+2630v4 small,wall,clamped,6,45.6831
+2630v4 small,wall,clamped,7,40.0298
+2630v4 small,wall,clamped,8,71.9973
+2630v4 small,wall,clamped,9,46.8477
+2630v4 small,wall,clamped,10,50.6815
+2630v4 small,wall,clamped,11,45.3714
+2630v4 small,wall,clamped,12,43.3723
+2630v4 small,wall,clamped,13,65.5657
+2666v3 A wide,wall,parallel,1,268.6262
+2666v3 A wide,wall,parallel,2,259.7394
+2666v3 A wide,wall,parallel,3,210.8831
+2666v3 A wide,wall,parallel,4,246.537
+2666v3 A wide,wall,parallel,5,233.5875
+2666v3 A wide,wall,parallel,6,209.8996
+2666v3 A wide,wall,parallel,7,221.4537
+2666v3 A wide,wall,parallel,8,256.7755
+2666v3 A wide,wall,parallel,9,205.1041
+2666v3 A wide,wall,parallel,10,239.4906
+2666v3 A wide,wall,parallel,11,220.2279
+2666v3 A wide,wall,parallel,12,224.3325
+2666v3 A wide,wall,parallel,13,245.5631
+2666v3 A wide,wall,unsigned,1,232.5786
+2666v3 A wide,wall,unsigned,2,199.1613
+2666v3 A wide,wall,unsigned,3,209.9514
+2666v3 A wide,wall,unsigned,4,253.5273
+2666v3 A wide,wall,unsigned,5,203.6992
+2666v3 A wide,wall,unsigned,6,225.3995
+2666v3 A wide,wall,unsigned,7,252.1048
+2666v3 A wide,wall,unsigned,8,227.5782
+2666v3 A wide,wall,unsigned,9,262.4578
+2666v3 A wide,wall,unsigned,10,248.4327
+2666v3 A wide,wall,unsigned,11,262.0591
+2666v3 A wide,wall,unsigned,12,201.7388
+2666v3 A wide,wall,unsigned,13,210.9083
+2666v3 A wide,wall,split,1,252.9922
+2666v3 A wide,wall,split,2,216.6221
+2666v3 A wide,wall,split,3,223.8892
+2666v3 A wide,wall,split,4,206.4937
+2666v3 A wide,wall,split,5,228.9295
+2666v3 A wide,wall,split,6,245.2435
+2666v3 A wide,wall,split,7,226.384
+2666v3 A wide,wall,split,8,243.2561
+2666v3 A wide,wall,split,9,237.8982
+2666v3 A wide,wall,split,10,240.0491
+2666v3 A wide,wall,split,11,231.5067
+2666v3 A wide,wall,split,12,268.5608
+2666v3 A wide,wall,split,13,232.0027
+2666v3 A wide,wall,ordered,1,227.8714
+2666v3 A wide,wall,ordered,2,226.1407
+2666v3 A wide,wall,ordered,3,231.4523
+2666v3 A wide,wall,ordered,4,243.2049
+2666v3 A wide,wall,ordered,5,260.5925
+2666v3 A wide,wall,ordered,6,217.2791
+2666v3 A wide,wall,ordered,7,233.7129
+2666v3 A wide,wall,ordered,8,248.2966
+2666v3 A wide,wall,ordered,9,236.7095
+2666v3 A wide,wall,ordered,10,246.0008
+2666v3 A wide,wall,ordered,11,233.1305
+2666v3 A wide,wall,ordered,12,253.5378
+2666v3 A wide,wall,ordered,13,237.7544
+2666v3 A wide,wall,clamped,1,219.0751
+2666v3 A wide,wall,clamped,2,230.8988
+2666v3 A wide,wall,clamped,3,258.1181
+2666v3 A wide,wall,clamped,4,214.5618
+2666v3 A wide,wall,clamped,5,233.8602
+2666v3 A wide,wall,clamped,6,227.8788
+2666v3 A wide,wall,clamped,7,220.9514
+2666v3 A wide,wall,clamped,8,218.0595
+2666v3 A wide,wall,clamped,9,207.5449
+2666v3 A wide,wall,clamped,10,218.0797
+2666v3 A wide,wall,clamped,11,215.8197
+2666v3 A wide,wall,clamped,12,226.0923
+2666v3 A wide,wall,clamped,13,236.1957
+2666v3 A short,wall,parallel,1,192.3642
+2666v3 A short,wall,parallel,2,211.563
+2666v3 A short,wall,parallel,3,175.5063
+2666v3 A short,wall,parallel,4,171.5629
+2666v3 A short,wall,parallel,5,201.3156
+2666v3 A short,wall,parallel,6,188.0584
+2666v3 A short,wall,parallel,7,167.9323
+2666v3 A short,wall,parallel,8,186.3985
+2666v3 A short,wall,parallel,9,193.6328
+2666v3 A short,wall,parallel,10,168.7538
+2666v3 A short,wall,parallel,11,194.9008
+2666v3 A short,wall,parallel,12,198.4786
+2666v3 A short,wall,parallel,13,203.4483
+2666v3 A short,wall,unsigned,1,191.2836
+2666v3 A short,wall,unsigned,2,236.7753
+2666v3 A short,wall,unsigned,3,184.092
+2666v3 A short,wall,unsigned,4,203.9658
+2666v3 A short,wall,unsigned,5,212.4802
+2666v3 A short,wall,unsigned,6,206.8878
+2666v3 A short,wall,unsigned,7,166.8942
+2666v3 A short,wall,unsigned,8,211.8971
+2666v3 A short,wall,unsigned,9,170.3661
+2666v3 A short,wall,unsigned,10,174.9082
+2666v3 A short,wall,unsigned,11,175.7279
+2666v3 A short,wall,unsigned,12,205.3599
+2666v3 A short,wall,unsigned,13,165.0295
+2666v3 A short,wall,split,1,208.0811
+2666v3 A short,wall,split,2,223.4265
+2666v3 A short,wall,split,3,201.6664
+2666v3 A short,wall,split,4,178.6844
+2666v3 A short,wall,split,5,175.8104
+2666v3 A short,wall,split,6,191.0792
+2666v3 A short,wall,split,7,177.082
+2666v3 A short,wall,split,8,176.6513
+2666v3 A short,wall,split,9,166.2186
+2666v3 A short,wall,split,10,206.733
+2666v3 A short,wall,split,11,169.3816
+2666v3 A short,wall,split,12,165.0784
+2666v3 A short,wall,split,13,176.3582
+2666v3 A short,wall,ordered,1,169.5213
+2666v3 A short,wall,ordered,2,190.9124
+2666v3 A short,wall,ordered,3,206.8987
+2666v3 A short,wall,ordered,4,220.738
+2666v3 A short,wall,ordered,5,185.5488
+2666v3 A short,wall,ordered,6,204.2913
+2666v3 A short,wall,ordered,7,228.3259
+2666v3 A short,wall,ordered,8,170.5907
+2666v3 A short,wall,ordered,9,203.5915
+2666v3 A short,wall,ordered,10,210.1002
+2666v3 A short,wall,ordered,11,188.6073
+2666v3 A short,wall,ordered,12,177.6581
+2666v3 A short,wall,ordered,13,241.3942
+2666v3 A short,wall,clamped,1,229.7804
+2666v3 A short,wall,clamped,2,182.5262
+2666v3 A short,wall,clamped,3,182.2478
+2666v3 A short,wall,clamped,4,171.167
+2666v3 A short,wall,clamped,5,179.0111
+2666v3 A short,wall,clamped,6,169.5816
+2666v3 A short,wall,clamped,7,202.0951
+2666v3 A short,wall,clamped,8,218.0213
+2666v3 A short,wall,clamped,9,228.8168
+2666v3 A short,wall,clamped,10,190.2621
+2666v3 A short,wall,clamped,11,210.6628
+2666v3 A short,wall,clamped,12,184.0349
+2666v3 A short,wall,clamped,13,186.5547
+2666v3 A small,wall,parallel,1,44.8407
+2666v3 A small,wall,parallel,2,56.1756
+2666v3 A small,wall,parallel,3,46.2706
+2666v3 A small,wall,parallel,4,45.4801
+2666v3 A small,wall,parallel,5,45.6597
+2666v3 A small,wall,parallel,6,43.7556
+2666v3 A small,wall,parallel,7,48.2539
+2666v3 A small,wall,parallel,8,47.0572
+2666v3 A small,wall,parallel,9,47.2308
+2666v3 A small,wall,parallel,10,45.5281
+2666v3 A small,wall,parallel,11,42.9295
+2666v3 A small,wall,parallel,12,45.6376
+2666v3 A small,wall,parallel,13,115.2379
+2666v3 A small,wall,unsigned,1,43.6141
+2666v3 A small,wall,unsigned,2,42.81
+2666v3 A small,wall,unsigned,3,43.2339
+2666v3 A small,wall,unsigned,4,43.6157
+2666v3 A small,wall,unsigned,5,106.845
+2666v3 A small,wall,unsigned,6,54.3095
+2666v3 A small,wall,unsigned,7,42.2855
+2666v3 A small,wall,unsigned,8,43.6365
+2666v3 A small,wall,unsigned,9,44.0182
+2666v3 A small,wall,unsigned,10,45.9165
+2666v3 A small,wall,unsigned,11,47.92
+2666v3 A small,wall,unsigned,12,45.0325
+2666v3 A small,wall,unsigned,13,47.6056
+2666v3 A small,wall,split,1,100.7315
+2666v3 A small,wall,split,2,67.5529
+2666v3 A small,wall,split,3,46.6683
+2666v3 A small,wall,split,4,43.973
+2666v3 A small,wall,split,5,55.1179
+2666v3 A small,wall,split,6,46.0276
+2666v3 A small,wall,split,7,47.2338
+2666v3 A small,wall,split,8,42.8475
+2666v3 A small,wall,split,9,113.3453
+2666v3 A small,wall,split,10,48.0901
+2666v3 A small,wall,split,11,52.9304
+2666v3 A small,wall,split,12,43.057
+2666v3 A small,wall,split,13,43.8487
+2666v3 A small,wall,ordered,1,52.4795
+2666v3 A small,wall,ordered,2,45.6517
+2666v3 A small,wall,ordered,3,50.2344
+2666v3 A small,wall,ordered,4,44.3256
+2666v3 A small,wall,ordered,5,45.5798
+2666v3 A small,wall,ordered,6,46.6984
+2666v3 A small,wall,ordered,7,54.7158
+2666v3 A small,wall,ordered,8,44.5984
+2666v3 A small,wall,ordered,9,43.3756
+2666v3 A small,wall,ordered,10,45.1003
+2666v3 A small,wall,ordered,11,54.2334
+2666v3 A small,wall,ordered,12,43.5997
+2666v3 A small,wall,ordered,13,44.4917
+2666v3 A small,wall,clamped,1,43.8755
+2666v3 A small,wall,clamped,2,46.6438
+2666v3 A small,wall,clamped,3,57.2042
+2666v3 A small,wall,clamped,4,42.8082
+2666v3 A small,wall,clamped,5,46.4714
+2666v3 A small,wall,clamped,6,43.9762
+2666v3 A small,wall,clamped,7,62.3866
+2666v3 A small,wall,clamped,8,47.0588
+2666v3 A small,wall,clamped,9,45.3408
+2666v3 A small,wall,clamped,10,59.7205
+2666v3 A small,wall,clamped,11,46.3109
+2666v3 A small,wall,clamped,12,46.9366
+2666v3 A small,wall,clamped,13,44.8279
+2666v3 B wide,wall,parallel,1,430.3712
+2666v3 B wide,wall,parallel,2,373.1065
+2666v3 B wide,wall,parallel,3,377.3667
+2666v3 B wide,wall,parallel,4,426.7024
+2666v3 B wide,wall,parallel,5,489.9307
+2666v3 B wide,wall,parallel,6,491.8532
+2666v3 B wide,wall,parallel,7,442.7826
+2666v3 B wide,wall,parallel,8,438.488
+2666v3 B wide,wall,parallel,9,401.9512
+2666v3 B wide,wall,parallel,10,368.8721
+2666v3 B wide,wall,parallel,11,407.0891
+2666v3 B wide,wall,parallel,12,371.6353
+2666v3 B wide,wall,parallel,13,469.6377
+2666v3 B wide,wall,unsigned,1,380.7443
+2666v3 B wide,wall,unsigned,2,463.2366
+2666v3 B wide,wall,unsigned,3,393.747
+2666v3 B wide,wall,unsigned,4,435.4711
+2666v3 B wide,wall,unsigned,5,364.4582
+2666v3 B wide,wall,unsigned,6,345.7421
+2666v3 B wide,wall,unsigned,7,325.1381
+2666v3 B wide,wall,unsigned,8,346.5866
+2666v3 B wide,wall,unsigned,9,289.9359
+2666v3 B wide,wall,unsigned,10,482.0362
+2666v3 B wide,wall,unsigned,11,378.8573
+2666v3 B wide,wall,unsigned,12,387.566
+2666v3 B wide,wall,unsigned,13,368.2505
+2666v3 B wide,wall,split,1,324.4286
+2666v3 B wide,wall,split,2,570.8682
+2666v3 B wide,wall,split,3,306.2097
+2666v3 B wide,wall,split,4,451.4263
+2666v3 B wide,wall,split,5,534.0799
+2666v3 B wide,wall,split,6,447.9572
+2666v3 B wide,wall,split,7,391.5999
+2666v3 B wide,wall,split,8,444.7207
+2666v3 B wide,wall,split,9,389.002
+2666v3 B wide,wall,split,10,405.7646
+2666v3 B wide,wall,split,11,321.7261
+2666v3 B wide,wall,split,12,379.4069
+2666v3 B wide,wall,split,13,348.2397
+2666v3 B wide,wall,ordered,1,352.4798
+2666v3 B wide,wall,ordered,2,430.8263
+2666v3 B wide,wall,ordered,3,578.113
+2666v3 B wide,wall,ordered,4,346.2643
+2666v3 B wide,wall,ordered,5,347.4601
+2666v3 B wide,wall,ordered,6,354.2993
+2666v3 B wide,wall,ordered,7,378.9655
+2666v3 B wide,wall,ordered,8,364.8082
+2666v3 B wide,wall,ordered,9,351.7753
+2666v3 B wide,wall,ordered,10,435.9235
+2666v3 B wide,wall,ordered,11,369.3749
+2666v3 B wide,wall,ordered,12,360.7892
+2666v3 B wide,wall,ordered,13,319.8106
+2666v3 B wide,wall,clamped,1,354.8264
+2666v3 B wide,wall,clamped,2,428.1392
+2666v3 B wide,wall,clamped,3,452.5221
+2666v3 B wide,wall,clamped,4,556.2114
+2666v3 B wide,wall,clamped,5,416.6168
+2666v3 B wide,wall,clamped,6,320.7723
+2666v3 B wide,wall,clamped,7,471.9624
+2666v3 B wide,wall,clamped,8,507.6829
+2666v3 B wide,wall,clamped,9,434.6339
+2666v3 B wide,wall,clamped,10,362.5849
+2666v3 B wide,wall,clamped,11,397.8305
+2666v3 B wide,wall,clamped,12,376.2543
+2666v3 B wide,wall,clamped,13,302.1974
+2666v3 B short,wall,parallel,1,312.5753
+2666v3 B short,wall,parallel,2,392.9265
+2666v3 B short,wall,parallel,3,335.5332
+2666v3 B short,wall,parallel,4,284.555
+2666v3 B short,wall,parallel,5,304.0157
+2666v3 B short,wall,parallel,6,262.4319
+2666v3 B short,wall,parallel,7,281.2686
+2666v3 B short,wall,parallel,8,274.9841
+2666v3 B short,wall,parallel,9,282.3618
+2666v3 B short,wall,parallel,10,253.4217
+2666v3 B short,wall,parallel,11,293.771
+2666v3 B short,wall,parallel,12,308.7825
+2666v3 B short,wall,parallel,13,306.4401
+2666v3 B short,wall,unsigned,1,405.125
+2666v3 B short,wall,unsigned,2,398.6549
+2666v3 B short,wall,unsigned,3,242.4707
+2666v3 B short,wall,unsigned,4,315.805
+2666v3 B short,wall,unsigned,5,378.3214
+2666v3 B short,wall,unsigned,6,340.7962
+2666v3 B short,wall,unsigned,7,423.9439
+2666v3 B short,wall,unsigned,8,282.2076
+2666v3 B short,wall,unsigned,9,245.8249
+2666v3 B short,wall,unsigned,10,315.2475
+2666v3 B short,wall,unsigned,11,289.4554
+2666v3 B short,wall,unsigned,12,294.4796
+2666v3 B short,wall,unsigned,13,326.5069
+2666v3 B short,wall,split,1,299.554
+2666v3 B short,wall,split,2,394.9959
+2666v3 B short,wall,split,3,229.7047
+2666v3 B short,wall,split,4,353.357
+2666v3 B short,wall,split,5,402.6773
+2666v3 B short,wall,split,6,306.9525
+2666v3 B short,wall,split,7,250.953
+2666v3 B short,wall,split,8,243.6261
+2666v3 B short,wall,split,9,322.5503
+2666v3 B short,wall,split,10,282.3379
+2666v3 B short,wall,split,11,235.8853
+2666v3 B short,wall,split,12,247.1466
+2666v3 B short,wall,split,13,251.2046
+2666v3 B short,wall,ordered,1,315.5519
+2666v3 B short,wall,ordered,2,335.1002
+2666v3 B short,wall,ordered,3,294.6451
+2666v3 B short,wall,ordered,4,233.3566
+2666v3 B short,wall,ordered,5,269.1822
+2666v3 B short,wall,ordered,6,298.1609
+2666v3 B short,wall,ordered,7,277.4023
+2666v3 B short,wall,ordered,8,359.1936
+2666v3 B short,wall,ordered,9,350.9792
+2666v3 B short,wall,ordered,10,290.5399
+2666v3 B short,wall,ordered,11,314.3908
+2666v3 B short,wall,ordered,12,304.0557
+2666v3 B short,wall,ordered,13,365.2111
+2666v3 B short,wall,clamped,1,347.7595
+2666v3 B short,wall,clamped,2,366.3936
+2666v3 B short,wall,clamped,3,275.6715
+2666v3 B short,wall,clamped,4,246.4225
+2666v3 B short,wall,clamped,5,328.6388
+2666v3 B short,wall,clamped,6,296.7445
+2666v3 B short,wall,clamped,7,375.8328
+2666v3 B short,wall,clamped,8,300.5796
+2666v3 B short,wall,clamped,9,285.3725
+2666v3 B short,wall,clamped,10,298.4015
+2666v3 B short,wall,clamped,11,271.9317
+2666v3 B short,wall,clamped,12,283.2566
+2666v3 B short,wall,clamped,13,340.4618
+2666v3 B small,wall,parallel,1,74.521
+2666v3 B small,wall,parallel,2,77.9624
+2666v3 B small,wall,parallel,3,68.0707
+2666v3 B small,wall,parallel,4,74.2671
+2666v3 B small,wall,parallel,5,62.2975
+2666v3 B small,wall,parallel,6,78.5415
+2666v3 B small,wall,parallel,7,115.8185
+2666v3 B small,wall,parallel,8,66.3608
+2666v3 B small,wall,parallel,9,118.2865
+2666v3 B small,wall,parallel,10,80.3958
+2666v3 B small,wall,parallel,11,64.3212
+2666v3 B small,wall,parallel,12,108.3046
+2666v3 B small,wall,parallel,13,62.2995
+2666v3 B small,wall,unsigned,1,114.2672
+2666v3 B small,wall,unsigned,2,78.7019
+2666v3 B small,wall,unsigned,3,59.2958
+2666v3 B small,wall,unsigned,4,99.6803
+2666v3 B small,wall,unsigned,5,80.0764
+2666v3 B small,wall,unsigned,6,86.7482
+2666v3 B small,wall,unsigned,7,81.5929
+2666v3 B small,wall,unsigned,8,81.8053
+2666v3 B small,wall,unsigned,9,103.8239
+2666v3 B small,wall,unsigned,10,88.3921
+2666v3 B small,wall,unsigned,11,58.7807
+2666v3 B small,wall,unsigned,12,56.7746
+2666v3 B small,wall,unsigned,13,77.7047
+2666v3 B small,wall,split,1,68.0881
+2666v3 B small,wall,split,2,74.6083
+2666v3 B small,wall,split,3,53.912
+2666v3 B small,wall,split,4,79.812
+2666v3 B small,wall,split,5,98.4881
+2666v3 B small,wall,split,6,50.8081
+2666v3 B small,wall,split,7,54.1299
+2666v3 B small,wall,split,8,58.7847
+2666v3 B small,wall,split,9,61.7182
+2666v3 B small,wall,split,10,98.9029
+2666v3 B small,wall,split,11,70.7342
+2666v3 B small,wall,split,12,63.8916
+2666v3 B small,wall,split,13,118.5124
+2666v3 B small,wall,ordered,1,71.1241
+2666v3 B small,wall,ordered,2,123.2329
+2666v3 B small,wall,ordered,3,59.1768
+2666v3 B small,wall,ordered,4,93.4965
+2666v3 B small,wall,ordered,5,54.9846
+2666v3 B small,wall,ordered,6,48.7622
+2666v3 B small,wall,ordered,7,58.6027
+2666v3 B small,wall,ordered,8,95.781
+2666v3 B small,wall,ordered,9,64.911
+2666v3 B small,wall,ordered,10,69.9955
+2666v3 B small,wall,ordered,11,61.168
+2666v3 B small,wall,ordered,12,49.2134
+2666v3 B small,wall,ordered,13,59.6296
+2666v3 B small,wall,clamped,1,90.0458
+2666v3 B small,wall,clamped,2,66.3595
+2666v3 B small,wall,clamped,3,83.123
+2666v3 B small,wall,clamped,4,61.8575
+2666v3 B small,wall,clamped,5,60.9162
+2666v3 B small,wall,clamped,6,55.5153
+2666v3 B small,wall,clamped,7,55.1919
+2666v3 B small,wall,clamped,8,56.0611
+2666v3 B small,wall,clamped,9,80.4153
+2666v3 B small,wall,clamped,10,101.0876
+2666v3 B small,wall,clamped,11,59.4538
+2666v3 B small,wall,clamped,12,53.4613
+2666v3 B small,wall,clamped,13,86.4852
+cluster 2680v4 wide,wall,official,1,269.8172
+cluster 2680v4 wide,wall,official,2,179.2672
+cluster 2680v4 wide,wall,official,3,182.9673
+cluster 2680v4 wide,wall,official,4,187.0168
+cluster 2680v4 wide,wall,official,5,181.9246
+cluster 2680v4 wide,wall,official,6,179.7179
+cluster 2680v4 wide,wall,official,7,182.2748
+cluster 2680v4 wide,wall,official,8,242.9131
+cluster 2680v4 wide,wall,official,9,214.5117
+cluster 2680v4 wide,wall,official,10,246.5674
+cluster 2680v4 wide,wall,official,11,185.7256
+cluster 2680v4 wide,wall,official,12,183.2282
+cluster 2680v4 wide,wall,official,13,239.1613
+cluster 2680v4 wide,wall,official,14,184.6896
+cluster 2680v4 wide,wall,official,15,221.5974
+cluster 2680v4 wide,wall,fork1,1,148.712
+cluster 2680v4 wide,wall,fork1,2,148.7256
+cluster 2680v4 wide,wall,fork1,3,235.5708
+cluster 2680v4 wide,wall,fork1,4,165.8338
+cluster 2680v4 wide,wall,fork1,5,206.777
+cluster 2680v4 wide,wall,fork1,6,183.448
+cluster 2680v4 wide,wall,fork1,7,152.1756
+cluster 2680v4 wide,wall,fork1,8,149.2544
+cluster 2680v4 wide,wall,fork1,9,148.2827
+cluster 2680v4 wide,wall,fork1,10,214.5282
+cluster 2680v4 wide,wall,fork1,11,152.6413
+cluster 2680v4 wide,wall,fork1,12,240.9377
+cluster 2680v4 wide,wall,fork1,13,208.3789
+cluster 2680v4 wide,wall,fork1,14,150.092
+cluster 2680v4 wide,wall,fork1,15,213.4379
+cluster 2680v4 wide,wall,combined,1,216.1876
+cluster 2680v4 wide,wall,combined,2,167.4839
+cluster 2680v4 wide,wall,combined,3,206.7055
+cluster 2680v4 wide,wall,combined,4,216.6075
+cluster 2680v4 wide,wall,combined,5,150.6598
+cluster 2680v4 wide,wall,combined,6,218.7843
+cluster 2680v4 wide,wall,combined,7,197.5278
+cluster 2680v4 wide,wall,combined,8,241.0076
+cluster 2680v4 wide,wall,combined,9,149.0952
+cluster 2680v4 wide,wall,combined,10,152.5013
+cluster 2680v4 wide,wall,combined,11,176.0828
+cluster 2680v4 wide,wall,combined,12,193.3691
+cluster 2680v4 wide,wall,combined,13,186.3346
+cluster 2680v4 wide,wall,combined,14,168.1415
+cluster 2680v4 wide,wall,combined,15,196.8767
+cluster 2680v4 short,wall,official,1,171.8083
+cluster 2680v4 short,wall,official,2,236.5696
+cluster 2680v4 short,wall,official,3,157.6408
+cluster 2680v4 short,wall,official,4,192.1858
+cluster 2680v4 short,wall,official,5,157.7714
+cluster 2680v4 short,wall,official,6,156.9495
+cluster 2680v4 short,wall,official,7,157.4708
+cluster 2680v4 short,wall,official,8,241.3161
+cluster 2680v4 short,wall,official,9,155.0406
+cluster 2680v4 short,wall,official,10,154.3387
+cluster 2680v4 short,wall,official,11,230.8717
+cluster 2680v4 short,wall,official,12,177.9304
+cluster 2680v4 short,wall,official,13,213.2187
+cluster 2680v4 short,wall,official,14,162.9308
+cluster 2680v4 short,wall,official,15,189.7906
+cluster 2680v4 short,wall,fork1,1,119.54
+cluster 2680v4 short,wall,fork1,2,196.4034
+cluster 2680v4 short,wall,fork1,3,133.2195
+cluster 2680v4 short,wall,fork1,4,164.8691
+cluster 2680v4 short,wall,fork1,5,123.5467
+cluster 2680v4 short,wall,fork1,6,211.7557
+cluster 2680v4 short,wall,fork1,7,120.3104
+cluster 2680v4 short,wall,fork1,8,122.5175
+cluster 2680v4 short,wall,fork1,9,177.7845
+cluster 2680v4 short,wall,fork1,10,121.7466
+cluster 2680v4 short,wall,fork1,11,118.6406
+cluster 2680v4 short,wall,fork1,12,122.2323
+cluster 2680v4 short,wall,fork1,13,180.3044
+cluster 2680v4 short,wall,fork1,14,134.7552
+cluster 2680v4 short,wall,fork1,15,186.3426
+cluster 2680v4 short,wall,combined,1,122.6946
+cluster 2680v4 short,wall,combined,2,139.5313
+cluster 2680v4 short,wall,combined,3,139.3799
+cluster 2680v4 short,wall,combined,4,184.7195
+cluster 2680v4 short,wall,combined,5,123.2639
+cluster 2680v4 short,wall,combined,6,178.9969
+cluster 2680v4 short,wall,combined,7,123.5021
+cluster 2680v4 short,wall,combined,8,126.0093
+cluster 2680v4 short,wall,combined,9,119.5418
+cluster 2680v4 short,wall,combined,10,206.2438
+cluster 2680v4 short,wall,combined,11,122.7993
+cluster 2680v4 short,wall,combined,12,141.6253
+cluster 2680v4 short,wall,combined,13,127.1635
+cluster 2680v4 short,wall,combined,14,122.083
+cluster 2680v4 short,wall,combined,15,145.7843
+cluster 2680v4 small,wall,official,1,35.1026
+cluster 2680v4 small,wall,official,2,63.8585
+cluster 2680v4 small,wall,official,3,73.6203
+cluster 2680v4 small,wall,official,4,55.1086
+cluster 2680v4 small,wall,official,5,37.1306
+cluster 2680v4 small,wall,official,6,36.621
+cluster 2680v4 small,wall,official,7,41.072
+cluster 2680v4 small,wall,official,8,34.7882
+cluster 2680v4 small,wall,official,9,41.1752
+cluster 2680v4 small,wall,official,10,53.4316
+cluster 2680v4 small,wall,official,11,78.5861
+cluster 2680v4 small,wall,official,12,68.1206
+cluster 2680v4 small,wall,official,13,34.3447
+cluster 2680v4 small,wall,official,14,35.2657
+cluster 2680v4 small,wall,official,15,34.6088
+cluster 2680v4 small,wall,fork1,1,45.2949
+cluster 2680v4 small,wall,fork1,2,54.1646
+cluster 2680v4 small,wall,fork1,3,32.5812
+cluster 2680v4 small,wall,fork1,4,32.5112
+cluster 2680v4 small,wall,fork1,5,32.2786
+cluster 2680v4 small,wall,fork1,6,39.5085
+cluster 2680v4 small,wall,fork1,7,32.3866
+cluster 2680v4 small,wall,fork1,8,32.4872
+cluster 2680v4 small,wall,fork1,9,32.6048
+cluster 2680v4 small,wall,fork1,10,38.2057
+cluster 2680v4 small,wall,fork1,11,33.9248
+cluster 2680v4 small,wall,fork1,12,48.8598
+cluster 2680v4 small,wall,fork1,13,32.2023
+cluster 2680v4 small,wall,fork1,14,33.2134
+cluster 2680v4 small,wall,fork1,15,33.0576
+cluster 2680v4 small,wall,combined,1,43.4463
+cluster 2680v4 small,wall,combined,2,33.1902
+cluster 2680v4 small,wall,combined,3,33.8794
+cluster 2680v4 small,wall,combined,4,33.4225
+cluster 2680v4 small,wall,combined,5,44.2814
+cluster 2680v4 small,wall,combined,6,32.8537
+cluster 2680v4 small,wall,combined,7,32.7036
+cluster 2680v4 small,wall,combined,8,32.4322
+cluster 2680v4 small,wall,combined,9,33.8937
+cluster 2680v4 small,wall,combined,10,36.4289
+cluster 2680v4 small,wall,combined,11,32.5579
+cluster 2680v4 small,wall,combined,12,39.0332
+cluster 2680v4 small,wall,combined,13,47.0636
+cluster 2680v4 small,wall,combined,14,33.3395
+cluster 2680v4 small,wall,combined,15,33.0187
+cluster 2650v4 wide,wall,official,1,224.9218
+cluster 2650v4 wide,wall,official,2,241.4889
+cluster 2650v4 wide,wall,official,3,285.8218
+cluster 2650v4 wide,wall,official,4,241.6067
+cluster 2650v4 wide,wall,official,5,252.1513
+cluster 2650v4 wide,wall,official,6,221.1917
+cluster 2650v4 wide,wall,official,7,223.24
+cluster 2650v4 wide,wall,official,8,278.4912
+cluster 2650v4 wide,wall,official,9,218.9564
+cluster 2650v4 wide,wall,official,10,241.337
+cluster 2650v4 wide,wall,official,11,205.6303
+cluster 2650v4 wide,wall,official,12,226.8196
+cluster 2650v4 wide,wall,official,13,219.5687
+cluster 2650v4 wide,wall,official,14,247.0836
+cluster 2650v4 wide,wall,official,15,232.6706
+cluster 2650v4 wide,wall,fork1,1,184.0419
+cluster 2650v4 wide,wall,fork1,2,216.4648
+cluster 2650v4 wide,wall,fork1,3,184.1984
+cluster 2650v4 wide,wall,fork1,4,185.3021
+cluster 2650v4 wide,wall,fork1,5,195.4478
+cluster 2650v4 wide,wall,fork1,6,170.8047
+cluster 2650v4 wide,wall,fork1,7,185.2969
+cluster 2650v4 wide,wall,fork1,8,169.7996
+cluster 2650v4 wide,wall,fork1,9,187.1481
+cluster 2650v4 wide,wall,fork1,10,201.1925
+cluster 2650v4 wide,wall,fork1,11,202.8035
+cluster 2650v4 wide,wall,fork1,12,217.4322
+cluster 2650v4 wide,wall,fork1,13,224.8188
+cluster 2650v4 wide,wall,fork1,14,183.3556
+cluster 2650v4 wide,wall,fork1,15,192.1316
+cluster 2650v4 wide,wall,combined,1,185.7717
+cluster 2650v4 wide,wall,combined,2,170.9779
+cluster 2650v4 wide,wall,combined,3,182.1256
+cluster 2650v4 wide,wall,combined,4,170.496
+cluster 2650v4 wide,wall,combined,5,221.4948
+cluster 2650v4 wide,wall,combined,6,188.4688
+cluster 2650v4 wide,wall,combined,7,224.1093
+cluster 2650v4 wide,wall,combined,8,187.0169
+cluster 2650v4 wide,wall,combined,9,186.5066
+cluster 2650v4 wide,wall,combined,10,200.1847
+cluster 2650v4 wide,wall,combined,11,183.1053
+cluster 2650v4 wide,wall,combined,12,190.5635
+cluster 2650v4 wide,wall,combined,13,202.0423
+cluster 2650v4 wide,wall,combined,14,181.0989
+cluster 2650v4 wide,wall,combined,15,194.1706
+cluster 2650v4 short,wall,official,1,189.4523
+cluster 2650v4 short,wall,official,2,195.9808
+cluster 2650v4 short,wall,official,3,232.8417
+cluster 2650v4 short,wall,official,4,225.3782
+cluster 2650v4 short,wall,official,5,208.1983
+cluster 2650v4 short,wall,official,6,230.3646
+cluster 2650v4 short,wall,official,7,204.5929
+cluster 2650v4 short,wall,official,8,176.734
+cluster 2650v4 short,wall,official,9,194.3159
+cluster 2650v4 short,wall,official,10,233.3323
+cluster 2650v4 short,wall,official,11,191.0246
+cluster 2650v4 short,wall,official,12,190.8572
+cluster 2650v4 short,wall,official,13,181.6211
+cluster 2650v4 short,wall,official,14,187.8005
+cluster 2650v4 short,wall,official,15,205.9928
+cluster 2650v4 short,wall,fork1,1,182.7497
+cluster 2650v4 short,wall,fork1,2,153.3109
+cluster 2650v4 short,wall,fork1,3,140.9693
+cluster 2650v4 short,wall,fork1,4,153.9194
+cluster 2650v4 short,wall,fork1,5,151.0354
+cluster 2650v4 short,wall,fork1,6,178.5057
+cluster 2650v4 short,wall,fork1,7,143.5445
+cluster 2650v4 short,wall,fork1,8,149.5582
+cluster 2650v4 short,wall,fork1,9,152.1674
+cluster 2650v4 short,wall,fork1,10,136.8583
+cluster 2650v4 short,wall,fork1,11,153.5157
+cluster 2650v4 short,wall,fork1,12,137.2903
+cluster 2650v4 short,wall,fork1,13,165.2141
+cluster 2650v4 short,wall,fork1,14,165.2408
+cluster 2650v4 short,wall,fork1,15,136.1171
+cluster 2650v4 short,wall,combined,1,148.6289
+cluster 2650v4 short,wall,combined,2,155.3572
+cluster 2650v4 short,wall,combined,3,150.9955
+cluster 2650v4 short,wall,combined,4,138.0854
+cluster 2650v4 short,wall,combined,5,140.0014
+cluster 2650v4 short,wall,combined,6,138.6931
+cluster 2650v4 short,wall,combined,7,156.2494
+cluster 2650v4 short,wall,combined,8,189.8193
+cluster 2650v4 short,wall,combined,9,165.6439
+cluster 2650v4 short,wall,combined,10,139.4151
+cluster 2650v4 short,wall,combined,11,171.1199
+cluster 2650v4 short,wall,combined,12,185.6033
+cluster 2650v4 short,wall,combined,13,155.9351
+cluster 2650v4 short,wall,combined,14,160.4512
+cluster 2650v4 short,wall,combined,15,169.3654
+cluster 2650v4 small,wall,official,1,38.735
+cluster 2650v4 small,wall,official,2,49.9207
+cluster 2650v4 small,wall,official,3,40.3092
+cluster 2650v4 small,wall,official,4,39.9979
+cluster 2650v4 small,wall,official,5,39.5665
+cluster 2650v4 small,wall,official,6,41.1408
+cluster 2650v4 small,wall,official,7,59.627
+cluster 2650v4 small,wall,official,8,39.6365
+cluster 2650v4 small,wall,official,9,64.4122
+cluster 2650v4 small,wall,official,10,39.8168
+cluster 2650v4 small,wall,official,11,40.1835
+cluster 2650v4 small,wall,official,12,38.8273
+cluster 2650v4 small,wall,official,13,39.7365
+cluster 2650v4 small,wall,official,14,38.4342
+cluster 2650v4 small,wall,official,15,55.211
+cluster 2650v4 small,wall,fork1,1,37.5372
+cluster 2650v4 small,wall,fork1,2,36.9261
+cluster 2650v4 small,wall,fork1,3,37.9624
+cluster 2650v4 small,wall,fork1,4,63.2961
+cluster 2650v4 small,wall,fork1,5,40.8793
+cluster 2650v4 small,wall,fork1,6,50.6393
+cluster 2650v4 small,wall,fork1,7,38.7638
+cluster 2650v4 small,wall,fork1,8,52.3431
+cluster 2650v4 small,wall,fork1,9,37.5069
+cluster 2650v4 small,wall,fork1,10,38.6508
+cluster 2650v4 small,wall,fork1,11,46.5877
+cluster 2650v4 small,wall,fork1,12,36.8379
+cluster 2650v4 small,wall,fork1,13,37.3583
+cluster 2650v4 small,wall,fork1,14,37.8058
+cluster 2650v4 small,wall,fork1,15,50.5078
+cluster 2650v4 small,wall,combined,1,37.537
+cluster 2650v4 small,wall,combined,2,37.3048
+cluster 2650v4 small,wall,combined,3,37.4733
+cluster 2650v4 small,wall,combined,4,41.2894
+cluster 2650v4 small,wall,combined,5,49.0985
+cluster 2650v4 small,wall,combined,6,37.8966
+cluster 2650v4 small,wall,combined,7,37.1126
+cluster 2650v4 small,wall,combined,8,37.1817
+cluster 2650v4 small,wall,combined,9,58.8678
+cluster 2650v4 small,wall,combined,10,36.5466
+cluster 2650v4 small,wall,combined,11,38.441
+cluster 2650v4 small,wall,combined,12,41.8084
+cluster 2650v4 small,wall,combined,13,37.6064
+cluster 2650v4 small,wall,combined,14,52.5049
+cluster 2650v4 small,wall,combined,15,37.4345
+cluster 2630v4 wide,wall,official,1,285.7125
+cluster 2630v4 wide,wall,official,2,254.2831
+cluster 2630v4 wide,wall,official,3,285.4725
+cluster 2630v4 wide,wall,official,4,250.4417
+cluster 2630v4 wide,wall,official,5,297.7238
+cluster 2630v4 wide,wall,official,6,273.4913
+cluster 2630v4 wide,wall,official,7,283.8949
+cluster 2630v4 wide,wall,official,8,307.3897
+cluster 2630v4 wide,wall,official,9,297.6158
+cluster 2630v4 wide,wall,official,10,283.1545
+cluster 2630v4 wide,wall,official,11,330.7462
+cluster 2630v4 wide,wall,official,12,293.9243
+cluster 2630v4 wide,wall,official,13,313.5939
+cluster 2630v4 wide,wall,official,14,284.2975
+cluster 2630v4 wide,wall,official,15,282.1703
+cluster 2630v4 wide,wall,fork1,1,261.4331
+cluster 2630v4 wide,wall,fork1,2,248.4285
+cluster 2630v4 wide,wall,fork1,3,242.7583
+cluster 2630v4 wide,wall,fork1,4,232.6448
+cluster 2630v4 wide,wall,fork1,5,207.0139
+cluster 2630v4 wide,wall,fork1,6,249.2299
+cluster 2630v4 wide,wall,fork1,7,275.1121
+cluster 2630v4 wide,wall,fork1,8,219.8666
+cluster 2630v4 wide,wall,fork1,9,234.8846
+cluster 2630v4 wide,wall,fork1,10,227.4521
+cluster 2630v4 wide,wall,fork1,11,252.494
+cluster 2630v4 wide,wall,fork1,12,207.4355
+cluster 2630v4 wide,wall,fork1,13,251.0254
+cluster 2630v4 wide,wall,fork1,14,228.4645
+cluster 2630v4 wide,wall,fork1,15,266.0488
+cluster 2630v4 wide,wall,combined,1,250.5608
+cluster 2630v4 wide,wall,combined,2,208.2795
+cluster 2630v4 wide,wall,combined,3,232.1615
+cluster 2630v4 wide,wall,combined,4,218.3862
+cluster 2630v4 wide,wall,combined,5,275.8858
+cluster 2630v4 wide,wall,combined,6,223.0133
+cluster 2630v4 wide,wall,combined,7,250.1374
+cluster 2630v4 wide,wall,combined,8,223.4965
+cluster 2630v4 wide,wall,combined,9,206.5582
+cluster 2630v4 wide,wall,combined,10,216.4417
+cluster 2630v4 wide,wall,combined,11,209.372
+cluster 2630v4 wide,wall,combined,12,274.1126
+cluster 2630v4 wide,wall,combined,13,247.6931
+cluster 2630v4 wide,wall,combined,14,211.4743
+cluster 2630v4 wide,wall,combined,15,182.417
+cluster 2630v4 short,wall,official,1,270.3579
+cluster 2630v4 short,wall,official,2,243.2023
+cluster 2630v4 short,wall,official,3,254.8016
+cluster 2630v4 short,wall,official,4,269.9239
+cluster 2630v4 short,wall,official,5,297.4742
+cluster 2630v4 short,wall,official,6,216.8995
+cluster 2630v4 short,wall,official,7,274.7697
+cluster 2630v4 short,wall,official,8,199.7569
+cluster 2630v4 short,wall,official,9,254.6283
+cluster 2630v4 short,wall,official,10,252.6068
+cluster 2630v4 short,wall,official,11,249.2411
+cluster 2630v4 short,wall,official,12,241.968
+cluster 2630v4 short,wall,official,13,208.1041
+cluster 2630v4 short,wall,official,14,212.4029
+cluster 2630v4 short,wall,official,15,233.0467
+cluster 2630v4 short,wall,fork1,1,200.4072
+cluster 2630v4 short,wall,fork1,2,200.8781
+cluster 2630v4 short,wall,fork1,3,169.957
+cluster 2630v4 short,wall,fork1,4,162.5878
+cluster 2630v4 short,wall,fork1,5,184.9095
+cluster 2630v4 short,wall,fork1,6,218.3594
+cluster 2630v4 short,wall,fork1,7,170.9843
+cluster 2630v4 short,wall,fork1,8,218.4713
+cluster 2630v4 short,wall,fork1,9,242.8267
+cluster 2630v4 short,wall,fork1,10,192.9922
+cluster 2630v4 short,wall,fork1,11,221.1791
+cluster 2630v4 short,wall,fork1,12,208.1046
+cluster 2630v4 short,wall,fork1,13,192.7112
+cluster 2630v4 short,wall,fork1,14,227.0931
+cluster 2630v4 short,wall,fork1,15,216.1651
+cluster 2630v4 short,wall,combined,1,180.2564
+cluster 2630v4 short,wall,combined,2,200.6522
+cluster 2630v4 short,wall,combined,3,227.6087
+cluster 2630v4 short,wall,combined,4,183.6175
+cluster 2630v4 short,wall,combined,5,180.7912
+cluster 2630v4 short,wall,combined,6,191.0188
+cluster 2630v4 short,wall,combined,7,152.9487
+cluster 2630v4 short,wall,combined,8,180.9128
+cluster 2630v4 short,wall,combined,9,163.2154
+cluster 2630v4 short,wall,combined,10,209.2799
+cluster 2630v4 short,wall,combined,11,172.6028
+cluster 2630v4 short,wall,combined,12,164.0188
+cluster 2630v4 short,wall,combined,13,231.6304
+cluster 2630v4 short,wall,combined,14,169.3494
+cluster 2630v4 short,wall,combined,15,187.0504
+cluster 2630v4 small,wall,official,1,71.5284
+cluster 2630v4 small,wall,official,2,72.04
+cluster 2630v4 small,wall,official,3,44.5605
+cluster 2630v4 small,wall,official,4,47.0358
+cluster 2630v4 small,wall,official,5,56.5611
+cluster 2630v4 small,wall,official,6,57.1878
+cluster 2630v4 small,wall,official,7,64.4482
+cluster 2630v4 small,wall,official,8,45.4092
+cluster 2630v4 small,wall,official,9,54.0745
+cluster 2630v4 small,wall,official,10,47.6293
+cluster 2630v4 small,wall,official,11,42.6016
+cluster 2630v4 small,wall,official,12,41.8871
+cluster 2630v4 small,wall,official,13,43.6142
+cluster 2630v4 small,wall,official,14,67.8792
+cluster 2630v4 small,wall,official,15,59.8989
+cluster 2630v4 small,wall,fork1,1,44.4856
+cluster 2630v4 small,wall,fork1,2,48.6414
+cluster 2630v4 small,wall,fork1,3,74.2057
+cluster 2630v4 small,wall,fork1,4,60.3685
+cluster 2630v4 small,wall,fork1,5,46.4897
+cluster 2630v4 small,wall,fork1,6,54.9824
+cluster 2630v4 small,wall,fork1,7,42.898
+cluster 2630v4 small,wall,fork1,8,48.0742
+cluster 2630v4 small,wall,fork1,9,42.454
+cluster 2630v4 small,wall,fork1,10,65.79
+cluster 2630v4 small,wall,fork1,11,75.3257
+cluster 2630v4 small,wall,fork1,12,53.9406
+cluster 2630v4 small,wall,fork1,13,48.4447
+cluster 2630v4 small,wall,fork1,14,52.5573
+cluster 2630v4 small,wall,fork1,15,48.7339
+cluster 2630v4 small,wall,combined,1,64.8007
+cluster 2630v4 small,wall,combined,2,44.6429
+cluster 2630v4 small,wall,combined,3,76.9351
+cluster 2630v4 small,wall,combined,4,43.062
+cluster 2630v4 small,wall,combined,5,65.8742
+cluster 2630v4 small,wall,combined,6,47.2457
+cluster 2630v4 small,wall,combined,7,54.3441
+cluster 2630v4 small,wall,combined,8,69.6331
+cluster 2630v4 small,wall,combined,9,53.7012
+cluster 2630v4 small,wall,combined,10,39.9107
+cluster 2630v4 small,wall,combined,11,39.3106
+cluster 2630v4 small,wall,combined,12,38.0433
+cluster 2630v4 small,wall,combined,13,47.096
+cluster 2630v4 small,wall,combined,14,70.168
+cluster 2630v4 small,wall,combined,15,49.454
+cluster 2666v3 A wide,wall,official,1,295.5785
+cluster 2666v3 A wide,wall,official,2,273.8833
+cluster 2666v3 A wide,wall,official,3,279.4913
+cluster 2666v3 A wide,wall,official,4,247.8943
+cluster 2666v3 A wide,wall,official,5,280.7667
+cluster 2666v3 A wide,wall,official,6,259.2238
+cluster 2666v3 A wide,wall,official,7,235.2815
+cluster 2666v3 A wide,wall,official,8,262.8832
+cluster 2666v3 A wide,wall,official,9,281.1613
+cluster 2666v3 A wide,wall,official,10,269.6509
+cluster 2666v3 A wide,wall,official,11,286.3137
+cluster 2666v3 A wide,wall,official,12,263.8001
+cluster 2666v3 A wide,wall,official,13,297.2042
+cluster 2666v3 A wide,wall,official,14,256.0039
+cluster 2666v3 A wide,wall,official,15,261.7799
+cluster 2666v3 A wide,wall,fork1,1,244.1818
+cluster 2666v3 A wide,wall,fork1,2,230.6031
+cluster 2666v3 A wide,wall,fork1,3,245.0798
+cluster 2666v3 A wide,wall,fork1,4,244.4666
+cluster 2666v3 A wide,wall,fork1,5,236.0342
+cluster 2666v3 A wide,wall,fork1,6,221.7547
+cluster 2666v3 A wide,wall,fork1,7,255.1009
+cluster 2666v3 A wide,wall,fork1,8,221.8787
+cluster 2666v3 A wide,wall,fork1,9,242.9011
+cluster 2666v3 A wide,wall,fork1,10,230.6927
+cluster 2666v3 A wide,wall,fork1,11,266.7598
+cluster 2666v3 A wide,wall,fork1,12,232.1965
+cluster 2666v3 A wide,wall,fork1,13,210.6453
+cluster 2666v3 A wide,wall,fork1,14,255.4074
+cluster 2666v3 A wide,wall,fork1,15,247.328
+cluster 2666v3 A wide,wall,combined,1,233.0343
+cluster 2666v3 A wide,wall,combined,2,228.1601
+cluster 2666v3 A wide,wall,combined,3,241.2026
+cluster 2666v3 A wide,wall,combined,4,242.3036
+cluster 2666v3 A wide,wall,combined,5,221.0745
+cluster 2666v3 A wide,wall,combined,6,245.4625
+cluster 2666v3 A wide,wall,combined,7,280.5506
+cluster 2666v3 A wide,wall,combined,8,240.9821
+cluster 2666v3 A wide,wall,combined,9,227.2594
+cluster 2666v3 A wide,wall,combined,10,241.8266
+cluster 2666v3 A wide,wall,combined,11,218.968
+cluster 2666v3 A wide,wall,combined,12,221.4227
+cluster 2666v3 A wide,wall,combined,13,250.8697
+cluster 2666v3 A wide,wall,combined,14,244.876
+cluster 2666v3 A wide,wall,combined,15,241.3782
+cluster 2666v3 A short,wall,official,1,231.0722
+cluster 2666v3 A short,wall,official,2,200.6499
+cluster 2666v3 A short,wall,official,3,239.4492
+cluster 2666v3 A short,wall,official,4,199.3241
+cluster 2666v3 A short,wall,official,5,200.5793
+cluster 2666v3 A short,wall,official,6,257.9239
+cluster 2666v3 A short,wall,official,7,235.3168
+cluster 2666v3 A short,wall,official,8,237.1668
+cluster 2666v3 A short,wall,official,9,206.3345
+cluster 2666v3 A short,wall,official,10,222.9604
+cluster 2666v3 A short,wall,official,11,233.8755
+cluster 2666v3 A short,wall,official,12,229.5694
+cluster 2666v3 A short,wall,official,13,240.9671
+cluster 2666v3 A short,wall,official,14,225.9174
+cluster 2666v3 A short,wall,official,15,217.5521
+cluster 2666v3 A short,wall,fork1,1,183.7995
+cluster 2666v3 A short,wall,fork1,2,215.2324
+cluster 2666v3 A short,wall,fork1,3,198.5714
+cluster 2666v3 A short,wall,fork1,4,228.9379
+cluster 2666v3 A short,wall,fork1,5,200.202
+cluster 2666v3 A short,wall,fork1,6,170.9642
+cluster 2666v3 A short,wall,fork1,7,225.2287
+cluster 2666v3 A short,wall,fork1,8,174.0108
+cluster 2666v3 A short,wall,fork1,9,203.8759
+cluster 2666v3 A short,wall,fork1,10,222.9086
+cluster 2666v3 A short,wall,fork1,11,212.6253
+cluster 2666v3 A short,wall,fork1,12,202.9439
+cluster 2666v3 A short,wall,fork1,13,203.627
+cluster 2666v3 A short,wall,fork1,14,183.8846
+cluster 2666v3 A short,wall,fork1,15,181.3177
+cluster 2666v3 A short,wall,combined,1,203.8479
+cluster 2666v3 A short,wall,combined,2,207.9124
+cluster 2666v3 A short,wall,combined,3,185.0127
+cluster 2666v3 A short,wall,combined,4,176.5457
+cluster 2666v3 A short,wall,combined,5,202.0541
+cluster 2666v3 A short,wall,combined,6,206.3731
+cluster 2666v3 A short,wall,combined,7,209.6482
+cluster 2666v3 A short,wall,combined,8,197.5508
+cluster 2666v3 A short,wall,combined,9,204.3704
+cluster 2666v3 A short,wall,combined,10,196.998
+cluster 2666v3 A short,wall,combined,11,181.8584
+cluster 2666v3 A short,wall,combined,12,187.9904
+cluster 2666v3 A short,wall,combined,13,203.7716
+cluster 2666v3 A short,wall,combined,14,201.3389
+cluster 2666v3 A short,wall,combined,15,203.7025
+cluster 2666v3 A small,wall,official,1,45.8831
+cluster 2666v3 A small,wall,official,2,48.5709
+cluster 2666v3 A small,wall,official,3,56.28
+cluster 2666v3 A small,wall,official,4,46.6318
+cluster 2666v3 A small,wall,official,5,47.1801
+cluster 2666v3 A small,wall,official,6,47.5759
+cluster 2666v3 A small,wall,official,7,49.482
+cluster 2666v3 A small,wall,official,8,45.5572
+cluster 2666v3 A small,wall,official,9,57.2619
+cluster 2666v3 A small,wall,official,10,52.5343
+cluster 2666v3 A small,wall,official,11,66.9075
+cluster 2666v3 A small,wall,official,12,45.2727
+cluster 2666v3 A small,wall,official,13,58.0178
+cluster 2666v3 A small,wall,official,14,58.3145
+cluster 2666v3 A small,wall,official,15,47.4789
+cluster 2666v3 A small,wall,fork1,1,44.8017
+cluster 2666v3 A small,wall,fork1,2,45.3002
+cluster 2666v3 A small,wall,fork1,3,50.9819
+cluster 2666v3 A small,wall,fork1,4,58.5902
+cluster 2666v3 A small,wall,fork1,5,55.8716
+cluster 2666v3 A small,wall,fork1,6,55.9533
+cluster 2666v3 A small,wall,fork1,7,45.5217
+cluster 2666v3 A small,wall,fork1,8,81.5126
+cluster 2666v3 A small,wall,fork1,9,47.5738
+cluster 2666v3 A small,wall,fork1,10,59.9506
+cluster 2666v3 A small,wall,fork1,11,59.677
+cluster 2666v3 A small,wall,fork1,12,44.9016
+cluster 2666v3 A small,wall,fork1,13,45.3956
+cluster 2666v3 A small,wall,fork1,14,65.773
+cluster 2666v3 A small,wall,fork1,15,43.7637
+cluster 2666v3 A small,wall,combined,1,79.7617
+cluster 2666v3 A small,wall,combined,2,44.8232
+cluster 2666v3 A small,wall,combined,3,70.6847
+cluster 2666v3 A small,wall,combined,4,45.5327
+cluster 2666v3 A small,wall,combined,5,44.2288
+cluster 2666v3 A small,wall,combined,6,47.8692
+cluster 2666v3 A small,wall,combined,7,44.2985
+cluster 2666v3 A small,wall,combined,8,45.4955
+cluster 2666v3 A small,wall,combined,9,45.3063
+cluster 2666v3 A small,wall,combined,10,44.0114
+cluster 2666v3 A small,wall,combined,11,56.8216
+cluster 2666v3 A small,wall,combined,12,44.0799
+cluster 2666v3 A small,wall,combined,13,44.5581
+cluster 2666v3 A small,wall,combined,14,48.0332
+cluster 2666v3 A small,wall,combined,15,45.3721
+cluster 2666v3 B wide,wall,official,1,305.0514
+cluster 2666v3 B wide,wall,official,2,282.6685
+cluster 2666v3 B wide,wall,official,3,423.5738
+cluster 2666v3 B wide,wall,official,4,327.8087
+cluster 2666v3 B wide,wall,official,5,350.9487
+cluster 2666v3 B wide,wall,official,6,353.726
+cluster 2666v3 B wide,wall,official,7,333.4322
+cluster 2666v3 B wide,wall,official,8,391.7409
+cluster 2666v3 B wide,wall,official,9,357.5939
+cluster 2666v3 B wide,wall,official,10,364.679
+cluster 2666v3 B wide,wall,official,11,405.6543
+cluster 2666v3 B wide,wall,official,12,458.5243
+cluster 2666v3 B wide,wall,official,13,442.4389
+cluster 2666v3 B wide,wall,official,14,397.6462
+cluster 2666v3 B wide,wall,official,15,406.9893
+cluster 2666v3 B wide,wall,fork1,1,282.8213
+cluster 2666v3 B wide,wall,fork1,2,281.5814
+cluster 2666v3 B wide,wall,fork1,3,296.7804
+cluster 2666v3 B wide,wall,fork1,4,301.7916
+cluster 2666v3 B wide,wall,fork1,5,437.0799
+cluster 2666v3 B wide,wall,fork1,6,287.4108
+cluster 2666v3 B wide,wall,fork1,7,323.981
+cluster 2666v3 B wide,wall,fork1,8,306.2418
+cluster 2666v3 B wide,wall,fork1,9,338.093
+cluster 2666v3 B wide,wall,fork1,10,309.9271
+cluster 2666v3 B wide,wall,fork1,11,325.8898
+cluster 2666v3 B wide,wall,fork1,12,275.4582
+cluster 2666v3 B wide,wall,fork1,13,440.286
+cluster 2666v3 B wide,wall,fork1,14,332.3748
+cluster 2666v3 B wide,wall,fork1,15,336.5548
+cluster 2666v3 B wide,wall,combined,1,319.7352
+cluster 2666v3 B wide,wall,combined,2,325.9487
+cluster 2666v3 B wide,wall,combined,3,255.4455
+cluster 2666v3 B wide,wall,combined,4,312.2888
+cluster 2666v3 B wide,wall,combined,5,345.2599
+cluster 2666v3 B wide,wall,combined,6,279.4223
+cluster 2666v3 B wide,wall,combined,7,326.669
+cluster 2666v3 B wide,wall,combined,8,411.8731
+cluster 2666v3 B wide,wall,combined,9,319.4745
+cluster 2666v3 B wide,wall,combined,10,382.1327
+cluster 2666v3 B wide,wall,combined,11,338.6091
+cluster 2666v3 B wide,wall,combined,12,406.6226
+cluster 2666v3 B wide,wall,combined,13,328.9601
+cluster 2666v3 B wide,wall,combined,14,322.5245
+cluster 2666v3 B wide,wall,combined,15,368.6025
+cluster 2666v3 B short,wall,official,1,397.5533
+cluster 2666v3 B short,wall,official,2,384.6622
+cluster 2666v3 B short,wall,official,3,299.5816
+cluster 2666v3 B short,wall,official,4,334.8521
+cluster 2666v3 B short,wall,official,5,345.1306
+cluster 2666v3 B short,wall,official,6,315.9692
+cluster 2666v3 B short,wall,official,7,298.2603
+cluster 2666v3 B short,wall,official,8,374.7827
+cluster 2666v3 B short,wall,official,9,275.1789
+cluster 2666v3 B short,wall,official,10,431.149
+cluster 2666v3 B short,wall,official,11,334.5307
+cluster 2666v3 B short,wall,official,12,433.5223
+cluster 2666v3 B short,wall,official,13,356.6405
+cluster 2666v3 B short,wall,official,14,393.3979
+cluster 2666v3 B short,wall,official,15,400.7734
+cluster 2666v3 B short,wall,fork1,1,313.1023
+cluster 2666v3 B short,wall,fork1,2,303.4075
+cluster 2666v3 B short,wall,fork1,3,301.0991
+cluster 2666v3 B short,wall,fork1,4,250.4806
+cluster 2666v3 B short,wall,fork1,5,296.1747
+cluster 2666v3 B short,wall,fork1,6,294.4719
+cluster 2666v3 B short,wall,fork1,7,281.8434
+cluster 2666v3 B short,wall,fork1,8,289.1732
+cluster 2666v3 B short,wall,fork1,9,253.1346
+cluster 2666v3 B short,wall,fork1,10,281.0217
+cluster 2666v3 B short,wall,fork1,11,367.1994
+cluster 2666v3 B short,wall,fork1,12,304.6391
+cluster 2666v3 B short,wall,fork1,13,342.2263
+cluster 2666v3 B short,wall,fork1,14,212.4796
+cluster 2666v3 B short,wall,fork1,15,266.7094
+cluster 2666v3 B short,wall,combined,1,321.0158
+cluster 2666v3 B short,wall,combined,2,400.4967
+cluster 2666v3 B short,wall,combined,3,277.6819
+cluster 2666v3 B short,wall,combined,4,240.6253
+cluster 2666v3 B short,wall,combined,5,345.4005
+cluster 2666v3 B short,wall,combined,6,260.0729
+cluster 2666v3 B short,wall,combined,7,239.268
+cluster 2666v3 B short,wall,combined,8,325.9291
+cluster 2666v3 B short,wall,combined,9,284.3302
+cluster 2666v3 B short,wall,combined,10,291.8103
+cluster 2666v3 B short,wall,combined,11,313.9371
+cluster 2666v3 B short,wall,combined,12,301.313
+cluster 2666v3 B short,wall,combined,13,302.8889
+cluster 2666v3 B short,wall,combined,14,281.4827
+cluster 2666v3 B short,wall,combined,15,282.6213
+cluster 2666v3 B small,wall,official,1,54.0936
+cluster 2666v3 B small,wall,official,2,59.6337
+cluster 2666v3 B small,wall,official,3,77.3072
+cluster 2666v3 B small,wall,official,4,108.1004
+cluster 2666v3 B small,wall,official,5,69.5846
+cluster 2666v3 B small,wall,official,6,58.0346
+cluster 2666v3 B small,wall,official,7,62.8396
+cluster 2666v3 B small,wall,official,8,117.608
+cluster 2666v3 B small,wall,official,9,63.5587
+cluster 2666v3 B small,wall,official,10,74.0599
+cluster 2666v3 B small,wall,official,11,61.7512
+cluster 2666v3 B small,wall,official,12,70.5448
+cluster 2666v3 B small,wall,official,13,102.2978
+cluster 2666v3 B small,wall,official,14,93.8337
+cluster 2666v3 B small,wall,official,15,69.7453
+cluster 2666v3 B small,wall,fork1,1,61.0875
+cluster 2666v3 B small,wall,fork1,2,51.6233
+cluster 2666v3 B small,wall,fork1,3,108.344
+cluster 2666v3 B small,wall,fork1,4,58.6342
+cluster 2666v3 B small,wall,fork1,5,94.9925
+cluster 2666v3 B small,wall,fork1,6,65.7278
+cluster 2666v3 B small,wall,fork1,7,64.2553
+cluster 2666v3 B small,wall,fork1,8,65.1521
+cluster 2666v3 B small,wall,fork1,9,95.2873
+cluster 2666v3 B small,wall,fork1,10,58.223
+cluster 2666v3 B small,wall,fork1,11,131.159
+cluster 2666v3 B small,wall,fork1,12,73.7417
+cluster 2666v3 B small,wall,fork1,13,124.4985
+cluster 2666v3 B small,wall,fork1,14,58.4263
+cluster 2666v3 B small,wall,fork1,15,76.1396
+cluster 2666v3 B small,wall,combined,1,59.7109
+cluster 2666v3 B small,wall,combined,2,123.2931
+cluster 2666v3 B small,wall,combined,3,73.9479
+cluster 2666v3 B small,wall,combined,4,70.0296
+cluster 2666v3 B small,wall,combined,5,56.7737
+cluster 2666v3 B small,wall,combined,6,67.7079
+cluster 2666v3 B small,wall,combined,7,98.1118
+cluster 2666v3 B small,wall,combined,8,63.3692
+cluster 2666v3 B small,wall,combined,9,73.4693
+cluster 2666v3 B small,wall,combined,10,63.7831
+cluster 2666v3 B small,wall,combined,11,58.6754
+cluster 2666v3 B small,wall,combined,12,79.4132
+cluster 2666v3 B small,wall,combined,13,85.2365
+cluster 2666v3 B small,wall,combined,14,62.1353
+cluster 2666v3 B small,wall,combined,15,77.1499
+cluster 2650v2 generic wide,wall,official,1,514.0493
+cluster 2650v2 generic wide,wall,official,2,572.5052
+cluster 2650v2 generic wide,wall,official,3,616.0259
+cluster 2650v2 generic wide,wall,official,4,478.7228
+cluster 2650v2 generic wide,wall,official,5,639.9297
+cluster 2650v2 generic wide,wall,official,6,540.1097
+cluster 2650v2 generic wide,wall,official,7,588.3271
+cluster 2650v2 generic wide,wall,official,8,752.6173
+cluster 2650v2 generic wide,wall,official,9,570.7875
+cluster 2650v2 generic wide,wall,official,10,590.6501
+cluster 2650v2 generic wide,wall,official,11,557.2676
+cluster 2650v2 generic wide,wall,official,12,530.4719
+cluster 2650v2 generic wide,wall,fork1,1,521.7971
+cluster 2650v2 generic wide,wall,fork1,2,506.2681
+cluster 2650v2 generic wide,wall,fork1,3,475.7939
+cluster 2650v2 generic wide,wall,fork1,4,633.6586
+cluster 2650v2 generic wide,wall,fork1,5,639.8597
+cluster 2650v2 generic wide,wall,fork1,6,548.8842
+cluster 2650v2 generic wide,wall,fork1,7,487.6551
+cluster 2650v2 generic wide,wall,fork1,8,553.3985
+cluster 2650v2 generic wide,wall,fork1,9,503.4123
+cluster 2650v2 generic wide,wall,fork1,10,504.6399
+cluster 2650v2 generic wide,wall,fork1,11,518.1499
+cluster 2650v2 generic wide,wall,fork1,12,530.3331
+cluster 2650v2 generic wide,wall,combined,1,552.9362
+cluster 2650v2 generic wide,wall,combined,2,486.7516
+cluster 2650v2 generic wide,wall,combined,3,526.9521
+cluster 2650v2 generic wide,wall,combined,4,432.6784
+cluster 2650v2 generic wide,wall,combined,5,427.7422
+cluster 2650v2 generic wide,wall,combined,6,532.4819
+cluster 2650v2 generic wide,wall,combined,7,511.7303
+cluster 2650v2 generic wide,wall,combined,8,474.2356
+cluster 2650v2 generic wide,wall,combined,9,562.9469
+cluster 2650v2 generic wide,wall,combined,10,516.4592
+cluster 2650v2 generic wide,wall,combined,11,524.6784
+cluster 2650v2 generic wide,wall,combined,12,540.2956
+cluster 2650v2 generic short,wall,official,1,600.5149
+cluster 2650v2 generic short,wall,official,2,615.2953
+cluster 2650v2 generic short,wall,official,3,553.7604
+cluster 2650v2 generic short,wall,official,4,614.608
+cluster 2650v2 generic short,wall,official,5,491.6954
+cluster 2650v2 generic short,wall,official,6,540.0799
+cluster 2650v2 generic short,wall,official,7,505.1863
+cluster 2650v2 generic short,wall,official,8,566.9599
+cluster 2650v2 generic short,wall,official,9,627.7722
+cluster 2650v2 generic short,wall,official,10,494.077
+cluster 2650v2 generic short,wall,official,11,516.841
+cluster 2650v2 generic short,wall,official,12,515.961
+cluster 2650v2 generic short,wall,fork1,1,505.462
+cluster 2650v2 generic short,wall,fork1,2,514.1542
+cluster 2650v2 generic short,wall,fork1,3,432.8182
+cluster 2650v2 generic short,wall,fork1,4,537.7979
+cluster 2650v2 generic short,wall,fork1,5,536.667
+cluster 2650v2 generic short,wall,fork1,6,430.3568
+cluster 2650v2 generic short,wall,fork1,7,578.6452
+cluster 2650v2 generic short,wall,fork1,8,394.0043
+cluster 2650v2 generic short,wall,fork1,9,397.5346
+cluster 2650v2 generic short,wall,fork1,10,397.1628
+cluster 2650v2 generic short,wall,fork1,11,447.1501
+cluster 2650v2 generic short,wall,fork1,12,459.2096
+cluster 2650v2 generic short,wall,combined,1,386.158
+cluster 2650v2 generic short,wall,combined,2,440.7276
+cluster 2650v2 generic short,wall,combined,3,442.1597
+cluster 2650v2 generic short,wall,combined,4,493.5768
+cluster 2650v2 generic short,wall,combined,5,439.6201
+cluster 2650v2 generic short,wall,combined,6,441.3722
+cluster 2650v2 generic short,wall,combined,7,488.6089
+cluster 2650v2 generic short,wall,combined,8,387.0564
+cluster 2650v2 generic short,wall,combined,9,480.3534
+cluster 2650v2 generic short,wall,combined,10,442.9067
+cluster 2650v2 generic short,wall,combined,11,465.5111
+cluster 2650v2 generic short,wall,combined,12,464.5591
+cluster 2650v2 generic small,wall,official,1,68.1151
+cluster 2650v2 generic small,wall,official,2,98.5041
+cluster 2650v2 generic small,wall,official,3,155.8504
+cluster 2650v2 generic small,wall,official,4,101.1037
+cluster 2650v2 generic small,wall,official,5,108.4061
+cluster 2650v2 generic small,wall,official,6,68.6245
+cluster 2650v2 generic small,wall,official,7,75.3221
+cluster 2650v2 generic small,wall,official,8,69.9522
+cluster 2650v2 generic small,wall,official,9,78.7865
+cluster 2650v2 generic small,wall,official,10,138.7603
+cluster 2650v2 generic small,wall,official,11,70.8044
+cluster 2650v2 generic small,wall,official,12,98.3706
+cluster 2650v2 generic small,wall,fork1,1,118.1783
+cluster 2650v2 generic small,wall,fork1,2,110.285
+cluster 2650v2 generic small,wall,fork1,3,80.4052
+cluster 2650v2 generic small,wall,fork1,4,102.3168
+cluster 2650v2 generic small,wall,fork1,5,117.7132
+cluster 2650v2 generic small,wall,fork1,6,90.2517
+cluster 2650v2 generic small,wall,fork1,7,126.4413
+cluster 2650v2 generic small,wall,fork1,8,81.9029
+cluster 2650v2 generic small,wall,fork1,9,119.6016
+cluster 2650v2 generic small,wall,fork1,10,70.8692
+cluster 2650v2 generic small,wall,fork1,11,138.9
+cluster 2650v2 generic small,wall,fork1,12,99.2133
+cluster 2650v2 generic small,wall,combined,1,104.5351
+cluster 2650v2 generic small,wall,combined,2,78.1176
+cluster 2650v2 generic small,wall,combined,3,95.5808
+cluster 2650v2 generic small,wall,combined,4,78.6718
+cluster 2650v2 generic small,wall,combined,5,110.0527
+cluster 2650v2 generic small,wall,combined,6,97.7816
+cluster 2650v2 generic small,wall,combined,7,171.6705
+cluster 2650v2 generic small,wall,combined,8,118.4208
+cluster 2650v2 generic small,wall,combined,9,75.9787
+cluster 2650v2 generic small,wall,combined,10,104.8708
+cluster 2650v2 generic small,wall,combined,11,117.4024
+cluster 2650v2 generic small,wall,combined,12,78.2135
+code,wall,combined,1,865.8461
+code,wall,combined,2,992.3384
+code,wall,combined,3,785.9921
+code,wall,combined,4,781.8315
+code,wall,combined,5,778.8416
+code,wall,combined,6,830.5922
+code,wall,combined,7,831.148
+code,wall,combined,8,969.7463
+code,wall,combined,9,861.2634
+code,wall,combined,10,940.3012
+code,wall,combined,11,1044.7777
+code,wall,combined,12,2390.9567
+code,wall,snap,1,824.6829
+code,wall,snap,2,897.7076
+code,wall,snap,3,922.6646
+code,wall,snap,4,800.5058
+code,wall,snap,5,797.1598
+code,wall,snap,6,827.2527
+code,wall,snap,7,1010.3921
+code,wall,snap,8,895.6756
+code,wall,snap,9,693.7717
+code,wall,snap,10,962.522
+code,wall,snap,11,944.3558
+code,wall,snap,12,651.3108
+code,emit,combined,1,103.711
+code,emit,combined,2,116.959
+code,emit,combined,3,90.646
+code,emit,combined,4,98.707
+code,emit,combined,5,91.41
+code,emit,combined,6,120.111
+code,emit,combined,7,103.852
+code,emit,combined,8,111.122
+code,emit,combined,9,96.78
+code,emit,combined,10,98.01
+code,emit,combined,11,111.07
+code,emit,combined,12,177.132
+code,emit,snap,1,115.8
+code,emit,snap,2,127.296
+code,emit,snap,3,112.949
+code,emit,snap,4,97.681
+code,emit,snap,5,95.109
+code,emit,snap,6,94.783
+code,emit,snap,7,139.162
+code,emit,snap,8,100.576
+code,emit,snap,9,68.346
+code,emit,snap,10,141.159
+code,emit,snap,11,114.974
+code,emit,snap,12,79.329
+code,link,combined,1,120.692
+code,link,combined,2,130.771
+code,link,combined,3,86.078
+code,link,combined,4,93.413
+code,link,combined,5,83.909
+code,link,combined,6,91.59
+code,link,combined,7,87.911
+code,link,combined,8,99.909
+code,link,combined,9,122.783
+code,link,combined,10,106.174
+code,link,combined,11,147.388
+code,link,combined,12,296.845
+code,link,snap,1,98.808
+code,link,snap,2,101.213
+code,link,snap,3,95.873
+code,link,snap,4,110.736
+code,link,snap,5,105.903
+code,link,snap,6,94.919
+code,link,snap,7,107.714
+code,link,snap,8,99.09
+code,link,snap,9,98.927
+code,link,snap,10,142.969
+code,link,snap,11,93.764
+code,link,snap,12,68.411
+code,ask,combined,1,4.92
+code,ask,combined,2,5.729
+code,ask,combined,3,5.316
+code,ask,combined,4,4.645
+code,ask,combined,5,3.729
+code,ask,combined,6,5.628
+code,ask,combined,7,4.443
+code,ask,combined,8,5.652
+code,ask,combined,9,5.015
+code,ask,combined,10,5.233
+code,ask,combined,11,4.433
+code,ask,combined,12,12.964
+code,ask,snap,1,4.855
+code,ask,snap,2,5.772
+code,ask,snap,3,5.671
+code,ask,snap,4,4.359
+code,ask,snap,5,7.595
+code,ask,snap,6,4.595
+code,ask,snap,7,5.474
+code,ask,snap,8,5.31
+code,ask,snap,9,3.499
+code,ask,snap,10,5.321
+code,ask,snap,11,4.457
+code,ask,snap,12,3.582
+code,glue,combined,1,3.483
+code,glue,combined,2,4.443
+code,glue,combined,3,3.778
+code,glue,combined,4,5.012
+code,glue,combined,5,3.458
+code,glue,combined,6,4.828
+code,glue,combined,7,4.978
+code,glue,combined,8,5.002
+code,glue,combined,9,5.179
+code,glue,combined,10,4.468
+code,glue,combined,11,5.586
+code,glue,combined,12,6.286
+code,glue,snap,1,18.409
+code,glue,snap,2,4.714
+code,glue,snap,3,4.361
+code,glue,snap,4,3.693
+code,glue,snap,5,4.494
+code,glue,snap,6,3.972
+code,glue,snap,7,4.849
+code,glue,snap,8,4.552
+code,glue,snap,9,3.054
+code,glue,snap,10,3.464
+code,glue,snap,11,3.751
+code,glue,snap,12,3.318
+code,probe,combined,1,15.46
+code,probe,combined,2,17.833
+code,probe,combined,3,15.342
+code,probe,combined,4,14.795
+code,probe,combined,5,17.587
+code,probe,combined,6,21.001
+code,probe,combined,7,30.186
+code,probe,combined,8,21.259
+code,probe,combined,9,16.328
+code,probe,combined,10,18.041
+code,probe,combined,11,20.873
+code,probe,combined,12,62.916
+code,probe,snap,1,17.119
+code,probe,snap,2,25.785
+code,probe,snap,3,23.08
+code,probe,snap,4,16.955
+code,probe,snap,5,15.506
+code,probe,snap,6,17.672
+code,probe,snap,7,46.508
+code,probe,snap,8,17.015
+code,probe,snap,9,12.364
+code,probe,snap,10,21.418
+code,probe,snap,11,15.68
+code,probe,snap,12,11.386
+code,scan,combined,1,5.14
+code,scan,combined,2,7.477
+code,scan,combined,3,8.379
+code,scan,combined,4,5.244
+code,scan,combined,5,5.672
+code,scan,combined,6,7.286
+code,scan,combined,7,6.971
+code,scan,combined,8,7.856
+code,scan,combined,9,6.559
+code,scan,combined,10,6.902
+code,scan,combined,11,6.113
+code,scan,combined,12,8.251
+code,scan,snap,1,7.215
+code,scan,snap,2,7.824
+code,scan,snap,3,8.278
+code,scan,snap,4,14.194
+code,scan,snap,5,5.222
+code,scan,snap,6,6.438
+code,scan,snap,7,6.495
+code,scan,snap,8,6.434
+code,scan,snap,9,4.115
+code,scan,snap,10,10.689
+code,scan,snap,11,16.016
+code,scan,snap,12,4.359
+code,plan,combined,1,19.176
+code,plan,combined,2,13.356
+code,plan,combined,3,6.893
+code,plan,combined,4,5.993
+code,plan,combined,5,7.573
+code,plan,combined,6,8.786
+code,plan,combined,7,6.266
+code,plan,combined,8,9.177
+code,plan,combined,9,7.46
+code,plan,combined,10,7.372
+code,plan,combined,11,7.485
+code,plan,combined,12,9.628
+code,plan,snap,1,8.244
+code,plan,snap,2,7.203
+code,plan,snap,3,9.863
+code,plan,snap,4,9.749
+code,plan,snap,5,6.136
+code,plan,snap,6,8.297
+code,plan,snap,7,8.148
+code,plan,snap,8,7.248
+code,plan,snap,9,5.122
+code,plan,snap,10,11.171
+code,plan,snap,11,8.959
+code,plan,snap,12,4.622
+code,leaves,combined,1,18.571
+code,leaves,combined,2,29.297
+code,leaves,combined,3,18.366
+code,leaves,combined,4,18.491
+code,leaves,combined,5,18.829
+code,leaves,combined,6,35.65
+code,leaves,combined,7,16.021
+code,leaves,combined,8,22.183
+code,leaves,combined,9,20.941
+code,leaves,combined,10,18.178
+code,leaves,combined,11,17.085
+code,leaves,combined,12,32.289
+code,leaves,snap,1,15.804
+code,leaves,snap,2,18.249
+code,leaves,snap,3,21.781
+code,leaves,snap,4,16.455
+code,leaves,snap,5,23.752
+code,leaves,snap,6,19.668
+code,leaves,snap,7,22.851
+code,leaves,snap,8,19.454
+code,leaves,snap,9,12.31
+code,leaves,snap,10,26.385
+code,leaves,snap,11,23.178
+code,leaves,snap,12,12.152
+code,rss,combined,1,79.921875
+code,rss,combined,2,80.078125
+code,rss,combined,3,80.5546875
+code,rss,combined,4,80.1484375
+code,rss,combined,5,80.7109375
+code,rss,combined,6,80.62890625
+code,rss,combined,7,80.8125
+code,rss,combined,8,79.26953125
+code,rss,combined,9,79.734375
+code,rss,combined,10,78.83984375
+code,rss,combined,11,78.53125
+code,rss,combined,12,78.97265625
+code,rss,snap,1,90.1953125
+code,rss,snap,2,87.84765625
+code,rss,snap,3,89.08984375
+code,rss,snap,4,88.59765625
+code,rss,snap,5,88.484375
+code,rss,snap,6,90.27734375
+code,rss,snap,7,91.78125
+code,rss,snap,8,90.984375
+code,rss,snap,9,94.06640625
+code,rss,snap,10,92.8828125
+code,rss,snap,11,93.22265625
+code,rss,snap,12,95.4296875
+code,compiled,combined,1,1
+code,compiled,combined,2,1
+code,compiled,combined,3,1
+code,compiled,combined,4,1
+code,compiled,combined,5,1
+code,compiled,combined,6,1
+code,compiled,combined,7,1
+code,compiled,combined,8,1
+code,compiled,combined,9,1
+code,compiled,combined,10,1
+code,compiled,combined,11,1
+code,compiled,combined,12,1
+code,compiled,snap,1,1
+code,compiled,snap,2,1
+code,compiled,snap,3,1
+code,compiled,snap,4,1
+code,compiled,snap,5,1
+code,compiled,snap,6,1
+code,compiled,snap,7,1
+code,compiled,snap,8,1
+code,compiled,snap,9,1
+code,compiled,snap,10,1
+code,compiled,snap,11,1
+code,compiled,snap,12,1
+code,hits,combined,1,30
+code,hits,combined,2,30
+code,hits,combined,3,30
+code,hits,combined,4,30
+code,hits,combined,5,30
+code,hits,combined,6,30
+code,hits,combined,7,30
+code,hits,combined,8,30
+code,hits,combined,9,30
+code,hits,combined,10,30
+code,hits,combined,11,30
+code,hits,combined,12,30
+code,hits,snap,1,30
+code,hits,snap,2,30
+code,hits,snap,3,30
+code,hits,snap,4,30
+code,hits,snap,5,30
+code,hits,snap,6,30
+code,hits,snap,7,30
+code,hits,snap,8,30
+code,hits,snap,9,30
+code,hits,snap,10,30
+code,hits,snap,11,30
+code,hits,snap,12,30
+code,misses,combined,1,1
+code,misses,combined,2,1
+code,misses,combined,3,1
+code,misses,combined,4,1
+code,misses,combined,5,1
+code,misses,combined,6,1
+code,misses,combined,7,1
+code,misses,combined,8,1
+code,misses,combined,9,1
+code,misses,combined,10,1
+code,misses,combined,11,1
+code,misses,combined,12,1
+code,misses,snap,1,1
+code,misses,snap,2,1
+code,misses,snap,3,1
+code,misses,snap,4,1
+code,misses,snap,5,1
+code,misses,snap,6,1
+code,misses,snap,7,1
+code,misses,snap,8,1
+code,misses,snap,9,1
+code,misses,snap,10,1
+code,misses,snap,11,1
+code,misses,snap,12,1
+comment,wall,combined,1,539.517
+comment,wall,combined,2,551.0856
+comment,wall,combined,3,565.2365
+comment,wall,combined,4,499.8206
+comment,wall,combined,5,524.9775
+comment,wall,combined,6,597.1637
+comment,wall,combined,7,580.3648
+comment,wall,combined,8,663.599
+comment,wall,combined,9,480.246
+comment,wall,combined,10,573.0498
+comment,wall,combined,11,694.3409
+comment,wall,combined,12,1287.2238
+comment,wall,snap,1,500.9277
+comment,wall,snap,2,588.1158
+comment,wall,snap,3,610.4966
+comment,wall,snap,4,490.2599
+comment,wall,snap,5,501.613
+comment,wall,snap,6,537.1776
+comment,wall,snap,7,604.7593
+comment,wall,snap,8,594.6266
+comment,wall,snap,9,524.7862
+comment,wall,snap,10,508.2202
+comment,wall,snap,11,543.6927
+comment,wall,snap,12,439.93
+comment,emit,combined,1,46.423
+comment,emit,combined,2,54.895
+comment,emit,combined,3,46.364
+comment,emit,combined,4,41.502
+comment,emit,combined,5,46.962
+comment,emit,combined,6,49.128
+comment,emit,combined,7,53.926
+comment,emit,combined,8,58.04
+comment,emit,combined,9,44.82
+comment,emit,combined,10,55.768
+comment,emit,combined,11,48.974
+comment,emit,combined,12,73.132
+comment,emit,snap,1,45.533
+comment,emit,snap,2,73.779
+comment,emit,snap,3,69.382
+comment,emit,snap,4,43.49
+comment,emit,snap,5,44.19
+comment,emit,snap,6,59.838
+comment,emit,snap,7,69.067
+comment,emit,snap,8,49.073
+comment,emit,snap,9,47.383
+comment,emit,snap,10,63.943
+comment,emit,snap,11,58.874
+comment,emit,snap,12,45.275
+comment,link,combined,1,89.978
+comment,link,combined,2,99.896
+comment,link,combined,3,87.243
+comment,link,combined,4,79.995
+comment,link,combined,5,83.309
+comment,link,combined,6,102.026
+comment,link,combined,7,95.583
+comment,link,combined,8,102.274
+comment,link,combined,9,86.649
+comment,link,combined,10,86.101
+comment,link,combined,11,151.068
+comment,link,combined,12,125.618
+comment,link,snap,1,80.788
+comment,link,snap,2,109.55
+comment,link,snap,3,112.68
+comment,link,snap,4,90.908
+comment,link,snap,5,79.708
+comment,link,snap,6,89.673
+comment,link,snap,7,95.784
+comment,link,snap,8,112.179
+comment,link,snap,9,89.946
+comment,link,snap,10,81.906
+comment,link,snap,11,95.109
+comment,link,snap,12,76.945
+comment,ask,combined,1,4.898
+comment,ask,combined,2,7.485
+comment,ask,combined,3,4.281
+comment,ask,combined,4,3.976
+comment,ask,combined,5,4.099
+comment,ask,combined,6,5.147
+comment,ask,combined,7,4.24
+comment,ask,combined,8,5.89
+comment,ask,combined,9,3.735
+comment,ask,combined,10,5.203
+comment,ask,combined,11,4.841
+comment,ask,combined,12,5.206
+comment,ask,snap,1,3.643
+comment,ask,snap,2,16.232
+comment,ask,snap,3,5.092
+comment,ask,snap,4,4.842
+comment,ask,snap,5,3.824
+comment,ask,snap,6,4.325
+comment,ask,snap,7,4.114
+comment,ask,snap,8,4.614
+comment,ask,snap,9,5.369
+comment,ask,snap,10,5.884
+comment,ask,snap,11,8.766
+comment,ask,snap,12,3.848
+comment,glue,combined,1,4.009
+comment,glue,combined,2,8.587
+comment,glue,combined,3,3.309
+comment,glue,combined,4,3.15
+comment,glue,combined,5,3.796
+comment,glue,combined,6,4.291
+comment,glue,combined,7,3.808
+comment,glue,combined,8,4.847
+comment,glue,combined,9,4.215
+comment,glue,combined,10,3.973
+comment,glue,combined,11,4.523
+comment,glue,combined,12,4.395
+comment,glue,snap,1,3.291
+comment,glue,snap,2,4.616
+comment,glue,snap,3,4.522
+comment,glue,snap,4,3.09
+comment,glue,snap,5,3.369
+comment,glue,snap,6,5.956
+comment,glue,snap,7,4.257
+comment,glue,snap,8,3.584
+comment,glue,snap,9,3.305
+comment,glue,snap,10,4.013
+comment,glue,snap,11,10.84
+comment,glue,snap,12,3.089
+comment,probe,combined,1,15.522
+comment,probe,combined,2,16.045
+comment,probe,combined,3,18.863
+comment,probe,combined,4,15.413
+comment,probe,combined,5,15.585
+comment,probe,combined,6,16.021
+comment,probe,combined,7,19.835
+comment,probe,combined,8,18.952
+comment,probe,combined,9,15.908
+comment,probe,combined,10,18.685
+comment,probe,combined,11,17.339
+comment,probe,combined,12,33.205
+comment,probe,snap,1,18.443
+comment,probe,snap,2,19.871
+comment,probe,snap,3,29.819
+comment,probe,snap,4,16.267
+comment,probe,snap,5,16.328
+comment,probe,snap,6,16.611
+comment,probe,snap,7,21.002
+comment,probe,snap,8,17.928
+comment,probe,snap,9,16.118
+comment,probe,snap,10,17.144
+comment,probe,snap,11,15.76
+comment,probe,snap,12,12.253
+comment,scan,combined,1,5.602
+comment,scan,combined,2,5.256
+comment,scan,combined,3,4.828
+comment,scan,combined,4,4.357
+comment,scan,combined,5,5.374
+comment,scan,combined,6,4.397
+comment,scan,combined,7,6.235
+comment,scan,combined,8,7.123
+comment,scan,combined,9,5.765
+comment,scan,combined,10,8.116
+comment,scan,combined,11,4.892
+comment,scan,combined,12,6.302
+comment,scan,snap,1,3.908
+comment,scan,snap,2,9.028
+comment,scan,snap,3,7.392
+comment,scan,snap,4,4.697
+comment,scan,snap,5,4.523
+comment,scan,snap,6,4.682
+comment,scan,snap,7,20.756
+comment,scan,snap,8,4.996
+comment,scan,snap,9,4.805
+comment,scan,snap,10,7.706
+comment,scan,snap,11,4.945
+comment,scan,snap,12,4.585
+comment,plan,combined,1,5.383
+comment,plan,combined,2,5.599
+comment,plan,combined,3,6.046
+comment,plan,combined,4,5.752
+comment,plan,combined,5,7.273
+comment,plan,combined,6,6.987
+comment,plan,combined,7,7.908
+comment,plan,combined,8,7.587
+comment,plan,combined,9,5.675
+comment,plan,combined,10,8.718
+comment,plan,combined,11,5.981
+comment,plan,combined,12,8.535
+comment,plan,snap,1,6.342
+comment,plan,snap,2,7.728
+comment,plan,snap,3,9.634
+comment,plan,snap,4,5.308
+comment,plan,snap,5,6.258
+comment,plan,snap,6,5.224
+comment,plan,snap,7,6.784
+comment,plan,snap,8,7.116
+comment,plan,snap,9,6.214
+comment,plan,snap,10,17.868
+comment,plan,snap,11,5.96
+comment,plan,snap,12,9.73
+comment,leaves,combined,1,4.334
+comment,leaves,combined,2,4.567
+comment,leaves,combined,3,3.898
+comment,leaves,combined,4,3.767
+comment,leaves,combined,5,5.135
+comment,leaves,combined,6,5.561
+comment,leaves,combined,7,5.259
+comment,leaves,combined,8,5.184
+comment,leaves,combined,9,3.893
+comment,leaves,combined,10,4.294
+comment,leaves,combined,11,4.81
+comment,leaves,combined,12,7.346
+comment,leaves,snap,1,4.709
+comment,leaves,snap,2,8.185
+comment,leaves,snap,3,5.432
+comment,leaves,snap,4,4.401
+comment,leaves,snap,5,4.313
+comment,leaves,snap,6,4.778
+comment,leaves,snap,7,4.674
+comment,leaves,snap,8,4.513
+comment,leaves,snap,9,4.79
+comment,leaves,snap,10,6.033
+comment,leaves,snap,11,4.628
+comment,leaves,snap,12,6.089
+comment,rss,combined,1,70.0078125
+comment,rss,combined,2,71.47265625
+comment,rss,combined,3,70.9453125
+comment,rss,combined,4,69.98046875
+comment,rss,combined,5,70.87890625
+comment,rss,combined,6,71.03515625
+comment,rss,combined,7,69.31640625
+comment,rss,combined,8,70.51171875
+comment,rss,combined,9,70.58984375
+comment,rss,combined,10,72.0234375
+comment,rss,combined,11,68.44140625
+comment,rss,combined,12,65.51953125
+comment,rss,snap,1,85.64453125
+comment,rss,snap,2,85.4609375
+comment,rss,snap,3,85.15625
+comment,rss,snap,4,85.4765625
+comment,rss,snap,5,85.6328125
+comment,rss,snap,6,85.5078125
+comment,rss,snap,7,87.76171875
+comment,rss,snap,8,89.76953125
+comment,rss,snap,9,89.6328125
+comment,rss,snap,10,89.0703125
+comment,rss,snap,11,90.33984375
+comment,rss,snap,12,90.9296875
+comment,compiled,combined,1,0
+comment,compiled,combined,2,0
+comment,compiled,combined,3,0
+comment,compiled,combined,4,0
+comment,compiled,combined,5,0
+comment,compiled,combined,6,0
+comment,compiled,combined,7,0
+comment,compiled,combined,8,0
+comment,compiled,combined,9,0
+comment,compiled,combined,10,0
+comment,compiled,combined,11,0
+comment,compiled,combined,12,0
+comment,compiled,snap,1,0
+comment,compiled,snap,2,0
+comment,compiled,snap,3,0
+comment,compiled,snap,4,0
+comment,compiled,snap,5,0
+comment,compiled,snap,6,0
+comment,compiled,snap,7,0
+comment,compiled,snap,8,0
+comment,compiled,snap,9,0
+comment,compiled,snap,10,0
+comment,compiled,snap,11,0
+comment,compiled,snap,12,0
+comment,hits,combined,1,31
+comment,hits,combined,2,31
+comment,hits,combined,3,31
+comment,hits,combined,4,31
+comment,hits,combined,5,31
+comment,hits,combined,6,31
+comment,hits,combined,7,31
+comment,hits,combined,8,31
+comment,hits,combined,9,31
+comment,hits,combined,10,31
+comment,hits,combined,11,31
+comment,hits,combined,12,31
+comment,hits,snap,1,31
+comment,hits,snap,2,31
+comment,hits,snap,3,31
+comment,hits,snap,4,31
+comment,hits,snap,5,31
+comment,hits,snap,6,31
+comment,hits,snap,7,31
+comment,hits,snap,8,31
+comment,hits,snap,9,31
+comment,hits,snap,10,31
+comment,hits,snap,11,31
+comment,hits,snap,12,31
+comment,misses,combined,1,0
+comment,misses,combined,2,0
+comment,misses,combined,3,0
+comment,misses,combined,4,0
+comment,misses,combined,5,0
+comment,misses,combined,6,0
+comment,misses,combined,7,0
+comment,misses,combined,8,0
+comment,misses,combined,9,0
+comment,misses,combined,10,0
+comment,misses,combined,11,0
+comment,misses,combined,12,0
+comment,misses,snap,1,0
+comment,misses,snap,2,0
+comment,misses,snap,3,0
+comment,misses,snap,4,0
+comment,misses,snap,5,0
+comment,misses,snap,6,0
+comment,misses,snap,7,0
+comment,misses,snap,8,0
+comment,misses,snap,9,0
+comment,misses,snap,10,0
+comment,misses,snap,11,0
+comment,misses,snap,12,0
+host,wall,combined,1,697.4055
+host,wall,combined,2,744.568
+host,wall,combined,3,690.1908
+host,wall,combined,4,631.141
+host,wall,combined,5,660.7409
+host,wall,combined,6,684.9475
+host,wall,combined,7,701.3472
+host,wall,combined,8,786.2051
+host,wall,combined,9,693.1579
+host,wall,combined,10,887.339
+host,wall,combined,11,854.3794
+host,wall,combined,12,1224.9544
+host,wall,snap,1,636.2068
+host,wall,snap,2,689.4891
+host,wall,snap,3,796.5933
+host,wall,snap,4,674.4301
+host,wall,snap,5,628.8893
+host,wall,snap,6,637.0138
+host,wall,snap,7,725.2183
+host,wall,snap,8,716.8628
+host,wall,snap,9,741.4853
+host,wall,snap,10,581.0296
+host,wall,snap,11,969.2938
+host,wall,snap,12,619.8662
+host,emit,combined,1,145.415
+host,emit,combined,2,182.028
+host,emit,combined,3,165.285
+host,emit,combined,4,153.965
+host,emit,combined,5,151.532
+host,emit,combined,6,160.381
+host,emit,combined,7,149.34
+host,emit,combined,8,193.848
+host,emit,combined,9,141.059
+host,emit,combined,10,185.516
+host,emit,combined,11,224.847
+host,emit,combined,12,270.228
+host,emit,snap,1,151.12
+host,emit,snap,2,152.17
+host,emit,snap,3,196.115
+host,emit,snap,4,134.127
+host,emit,snap,5,159.404
+host,emit,snap,6,137.944
+host,emit,snap,7,186.811
+host,emit,snap,8,174.856
+host,emit,snap,9,183.695
+host,emit,snap,10,125.14
+host,emit,snap,11,150.936
+host,emit,snap,12,145.334
+host,link,combined,1,119.522
+host,link,combined,2,114.716
+host,link,combined,3,93.247
+host,link,combined,4,85.67
+host,link,combined,5,83.207
+host,link,combined,6,92.255
+host,link,combined,7,102.236
+host,link,combined,8,104.16
+host,link,combined,9,96.665
+host,link,combined,10,110.616
+host,link,combined,11,97.295
+host,link,combined,12,356.325
+host,link,snap,1,86.082
+host,link,snap,2,102.973
+host,link,snap,3,143.998
+host,link,snap,4,109.413
+host,link,snap,5,94.18
+host,link,snap,6,98.127
+host,link,snap,7,112.088
+host,link,snap,8,96.17
+host,link,snap,9,110.958
+host,link,snap,10,94.967
+host,link,snap,11,247.751
+host,link,snap,12,89.581
+host,ask,combined,1,44.364
+host,ask,combined,2,48.508
+host,ask,combined,3,53.65
+host,ask,combined,4,40.469
+host,ask,combined,5,54.423
+host,ask,combined,6,45.84
+host,ask,combined,7,44.985
+host,ask,combined,8,76.188
+host,ask,combined,9,40.986
+host,ask,combined,10,51.275
+host,ask,combined,11,65.524
+host,ask,combined,12,56.028
+host,ask,snap,1,39.313
+host,ask,snap,2,44.416
+host,ask,snap,3,56.668
+host,ask,snap,4,38.208
+host,ask,snap,5,42.934
+host,ask,snap,6,41.654
+host,ask,snap,7,45.509
+host,ask,snap,8,46.232
+host,ask,snap,9,51.989
+host,ask,snap,10,35.505
+host,ask,snap,11,39.805
+host,ask,snap,12,47.113
+host,glue,combined,1,29.741
+host,glue,combined,2,33.744
+host,glue,combined,3,36.903
+host,glue,combined,4,26.041
+host,glue,combined,5,30.63
+host,glue,combined,6,43.224
+host,glue,combined,7,30.146
+host,glue,combined,8,32.268
+host,glue,combined,9,26.512
+host,glue,combined,10,32.698
+host,glue,combined,11,35.583
+host,glue,combined,12,63.623
+host,glue,snap,1,27.964
+host,glue,snap,2,29.723
+host,glue,snap,3,34.064
+host,glue,snap,4,26.27
+host,glue,snap,5,30.9
+host,glue,snap,6,25.791
+host,glue,snap,7,40.362
+host,glue,snap,8,48.064
+host,glue,snap,9,47.617
+host,glue,snap,10,23.622
+host,glue,snap,11,28.944
+host,glue,snap,12,30.118
+host,probe,combined,1,16.46
+host,probe,combined,2,35.725
+host,probe,combined,3,18.129
+host,probe,combined,4,29.772
+host,probe,combined,5,15.496
+host,probe,combined,6,15.292
+host,probe,combined,7,15.923
+host,probe,combined,8,17.514
+host,probe,combined,9,16.791
+host,probe,combined,10,23.737
+host,probe,combined,11,41.445
+host,probe,combined,12,24.729
+host,probe,snap,1,16.804
+host,probe,snap,2,21.331
+host,probe,snap,3,33.204
+host,probe,snap,4,14.778
+host,probe,snap,5,14.701
+host,probe,snap,6,16.001
+host,probe,snap,7,20.385
+host,probe,snap,8,17.78
+host,probe,snap,9,19.74
+host,probe,snap,10,14.44
+host,probe,snap,11,18.549
+host,probe,snap,12,15.916
+host,scan,combined,1,15.895
+host,scan,combined,2,20.446
+host,scan,combined,3,15.633
+host,scan,combined,4,17.688
+host,scan,combined,5,14.686
+host,scan,combined,6,16.691
+host,scan,combined,7,16.394
+host,scan,combined,8,19.332
+host,scan,combined,9,16.876
+host,scan,combined,10,18.24
+host,scan,combined,11,18.985
+host,scan,combined,12,18.867
+host,scan,snap,1,14.101
+host,scan,snap,2,17.207
+host,scan,snap,3,18.373
+host,scan,snap,4,16.618
+host,scan,snap,5,16.774
+host,scan,snap,6,17.078
+host,scan,snap,7,19.211
+host,scan,snap,8,18.012
+host,scan,snap,9,17.946
+host,scan,snap,10,15.123
+host,scan,snap,11,18.305
+host,scan,snap,12,14.339
+host,plan,combined,1,10.474
+host,plan,combined,2,10.664
+host,plan,combined,3,9.386
+host,plan,combined,4,9.411
+host,plan,combined,5,8.98
+host,plan,combined,6,9.29
+host,plan,combined,7,10.695
+host,plan,combined,8,11.869
+host,plan,combined,9,10.744
+host,plan,combined,10,17.265
+host,plan,combined,11,26.708
+host,plan,combined,12,31.443
+host,plan,snap,1,22.003
+host,plan,snap,2,8.23
+host,plan,snap,3,12.74
+host,plan,snap,4,8.708
+host,plan,snap,5,9.839
+host,plan,snap,6,8.388
+host,plan,snap,7,12.425
+host,plan,snap,8,9.907
+host,plan,snap,9,11.405
+host,plan,snap,10,7.418
+host,plan,snap,11,12.07
+host,plan,snap,12,14.058
+host,leaves,combined,1,17.112
+host,leaves,combined,2,19.941
+host,leaves,combined,3,17.398
+host,leaves,combined,4,16.651
+host,leaves,combined,5,16.842
+host,leaves,combined,6,17.466
+host,leaves,combined,7,18.912
+host,leaves,combined,8,22.141
+host,leaves,combined,9,17.844
+host,leaves,combined,10,28.134
+host,leaves,combined,11,24.235
+host,leaves,combined,12,36.69
+host,leaves,snap,1,17.786
+host,leaves,snap,2,17.166
+host,leaves,snap,3,23.879
+host,leaves,snap,4,16.487
+host,leaves,snap,5,30.364
+host,leaves,snap,6,15.636
+host,leaves,snap,7,21.881
+host,leaves,snap,8,21.085
+host,leaves,snap,9,19.013
+host,leaves,snap,10,16.595
+host,leaves,snap,11,20.024
+host,leaves,snap,12,13.512
+host,rss,combined,1,107.6875
+host,rss,combined,2,105.453125
+host,rss,combined,3,107.3203125
+host,rss,combined,4,107.83984375
+host,rss,combined,5,107.31640625
+host,rss,combined,6,107.16015625
+host,rss,combined,7,105.39453125
+host,rss,combined,8,105.328125
+host,rss,combined,9,106.98828125
+host,rss,combined,10,106.5859375
+host,rss,combined,11,106.58984375
+host,rss,combined,12,105.03515625
+host,rss,snap,1,115.5859375
+host,rss,snap,2,116.078125
+host,rss,snap,3,115.21875
+host,rss,snap,4,116.41015625
+host,rss,snap,5,115.1171875
+host,rss,snap,6,114.0078125
+host,rss,snap,7,117.08203125
+host,rss,snap,8,120.1328125
+host,rss,snap,9,120.05078125
+host,rss,snap,10,119.8515625
+host,rss,snap,11,119.54296875
+host,rss,snap,12,121.18359375
+host,compiled,combined,1,0
+host,compiled,combined,2,0
+host,compiled,combined,3,0
+host,compiled,combined,4,0
+host,compiled,combined,5,0
+host,compiled,combined,6,0
+host,compiled,combined,7,0
+host,compiled,combined,8,0
+host,compiled,combined,9,0
+host,compiled,combined,10,0
+host,compiled,combined,11,0
+host,compiled,combined,12,0
+host,compiled,snap,1,0
+host,compiled,snap,2,0
+host,compiled,snap,3,0
+host,compiled,snap,4,0
+host,compiled,snap,5,0
+host,compiled,snap,6,0
+host,compiled,snap,7,0
+host,compiled,snap,8,0
+host,compiled,snap,9,0
+host,compiled,snap,10,0
+host,compiled,snap,11,0
+host,compiled,snap,12,0
+host,hits,combined,1,31
+host,hits,combined,2,31
+host,hits,combined,3,31
+host,hits,combined,4,31
+host,hits,combined,5,31
+host,hits,combined,6,31
+host,hits,combined,7,31
+host,hits,combined,8,31
+host,hits,combined,9,31
+host,hits,combined,10,31
+host,hits,combined,11,31
+host,hits,combined,12,31
+host,hits,snap,1,31
+host,hits,snap,2,31
+host,hits,snap,3,31
+host,hits,snap,4,31
+host,hits,snap,5,31
+host,hits,snap,6,31
+host,hits,snap,7,31
+host,hits,snap,8,31
+host,hits,snap,9,31
+host,hits,snap,10,31
+host,hits,snap,11,31
+host,hits,snap,12,31
+host,misses,combined,1,0
+host,misses,combined,2,0
+host,misses,combined,3,0
+host,misses,combined,4,0
+host,misses,combined,5,0
+host,misses,combined,6,0
+host,misses,combined,7,0
+host,misses,combined,8,0
+host,misses,combined,9,0
+host,misses,combined,10,0
+host,misses,combined,11,0
+host,misses,combined,12,0
+host,misses,snap,1,0
+host,misses,snap,2,0
+host,misses,snap,3,0
+host,misses,snap,4,0
+host,misses,snap,5,0
+host,misses,snap,6,0
+host,misses,snap,7,0
+host,misses,snap,8,0
+host,misses,snap,9,0
+host,misses,snap,10,0
+host,misses,snap,11,0
+host,misses,snap,12,0
+local,wall,combined,1,563.2607
+local,wall,combined,2,536.1033
+local,wall,combined,3,465.8805
+local,wall,combined,4,506.8391
+local,wall,combined,5,460.646
+local,wall,combined,6,510.2619
+local,wall,combined,7,584.2276
+local,wall,combined,8,585.2424
+local,wall,combined,9,508.5168
+local,wall,combined,10,690.0042
+local,wall,combined,11,679.4788
+local,wall,combined,12,953.6704
+local,wall,snap,1,512.8392
+local,wall,snap,2,538.0814
+local,wall,snap,3,609.1652
+local,wall,snap,4,487.13
+local,wall,snap,5,522.1081
+local,wall,snap,6,513.3075
+local,wall,snap,7,635.1042
+local,wall,snap,8,555.8925
+local,wall,snap,9,534.9086
+local,wall,snap,10,526.7274
+local,wall,snap,11,882.7956
+local,wall,snap,12,412.0011
+local,emit,combined,1,76.172
+local,emit,combined,2,50.528
+local,emit,combined,3,58.625
+local,emit,combined,4,43.323
+local,emit,combined,5,58.74
+local,emit,combined,6,60.912
+local,emit,combined,7,61.505
+local,emit,combined,8,57.087
+local,emit,combined,9,47.485
+local,emit,combined,10,74.872
+local,emit,combined,11,83.124
+local,emit,combined,12,64.063
+local,emit,snap,1,44.885
+local,emit,snap,2,53.78
+local,emit,snap,3,56.145
+local,emit,snap,4,46.63
+local,emit,snap,5,41.241
+local,emit,snap,6,51.185
+local,emit,snap,7,62.309
+local,emit,snap,8,51.315
+local,emit,snap,9,52.833
+local,emit,snap,10,57.76
+local,emit,snap,11,71.235
+local,emit,snap,12,37.651
+local,link,combined,1,97.903
+local,link,combined,2,116.715
+local,link,combined,3,85.934
+local,link,combined,4,88.465
+local,link,combined,5,79.094
+local,link,combined,6,85.125
+local,link,combined,7,104.795
+local,link,combined,8,109.89
+local,link,combined,9,83.999
+local,link,combined,10,113.52
+local,link,combined,11,115.803
+local,link,combined,12,100.981
+local,link,snap,1,90.008
+local,link,snap,2,115.49
+local,link,snap,3,102.098
+local,link,snap,4,98.672
+local,link,snap,5,87.945
+local,link,snap,6,104.911
+local,link,snap,7,117.572
+local,link,snap,8,99.373
+local,link,snap,9,95.359
+local,link,snap,10,99.611
+local,link,snap,11,124.081
+local,link,snap,12,68.902
+local,ask,combined,1,5.166
+local,ask,combined,2,4.527
+local,ask,combined,3,3.885
+local,ask,combined,4,3.937
+local,ask,combined,5,4.048
+local,ask,combined,6,4.565
+local,ask,combined,7,4.376
+local,ask,combined,8,5.331
+local,ask,combined,9,3.992
+local,ask,combined,10,6.41
+local,ask,combined,11,5.215
+local,ask,combined,12,6.647
+local,ask,snap,1,4.018
+local,ask,snap,2,5.43
+local,ask,snap,3,5.115
+local,ask,snap,4,5.211
+local,ask,snap,5,4.192
+local,ask,snap,6,4.953
+local,ask,snap,7,5.78
+local,ask,snap,8,4.976
+local,ask,snap,9,4.682
+local,ask,snap,10,4.763
+local,ask,snap,11,9.04
+local,ask,snap,12,3.901
+local,glue,combined,1,4.34
+local,glue,combined,2,4.299
+local,glue,combined,3,3.167
+local,glue,combined,4,3.454
+local,glue,combined,5,3.84
+local,glue,combined,6,3.62
+local,glue,combined,7,3.632
+local,glue,combined,8,4.234
+local,glue,combined,9,3.823
+local,glue,combined,10,4.933
+local,glue,combined,11,26.485
+local,glue,combined,12,4.606
+local,glue,snap,1,3.183
+local,glue,snap,2,4.414
+local,glue,snap,3,4.796
+local,glue,snap,4,3.798
+local,glue,snap,5,3.443
+local,glue,snap,6,4.567
+local,glue,snap,7,4.185
+local,glue,snap,8,4.309
+local,glue,snap,9,3.787
+local,glue,snap,10,8.902
+local,glue,snap,11,11.831
+local,glue,snap,12,3.575
+local,probe,combined,1,42.148
+local,probe,combined,2,15.605
+local,probe,combined,3,15.36
+local,probe,combined,4,16.102
+local,probe,combined,5,30.116
+local,probe,combined,6,31.233
+local,probe,combined,7,18.565
+local,probe,combined,8,20.73
+local,probe,combined,9,17.985
+local,probe,combined,10,18.119
+local,probe,combined,11,21.13
+local,probe,combined,12,27.636
+local,probe,snap,1,15.433
+local,probe,snap,2,19.715
+local,probe,snap,3,20.16
+local,probe,snap,4,14.928
+local,probe,snap,5,13.369
+local,probe,snap,6,16.998
+local,probe,snap,7,22.55
+local,probe,snap,8,17.357
+local,probe,snap,9,16.876
+local,probe,snap,10,17.785
+local,probe,snap,11,15.63
+local,probe,snap,12,13.176
+local,scan,combined,1,5.088
+local,scan,combined,2,4.346
+local,scan,combined,3,3.905
+local,scan,combined,4,4.406
+local,scan,combined,5,5.458
+local,scan,combined,6,5.34
+local,scan,combined,7,6.385
+local,scan,combined,8,5.629
+local,scan,combined,9,4.273
+local,scan,combined,10,15.186
+local,scan,combined,11,6.803
+local,scan,combined,12,6.507
+local,scan,snap,1,5.32
+local,scan,snap,2,6.1
+local,scan,snap,3,5.098
+local,scan,snap,4,5.039
+local,scan,snap,5,3.916
+local,scan,snap,6,5.677
+local,scan,snap,7,6.014
+local,scan,snap,8,5.327
+local,scan,snap,9,6.507
+local,scan,snap,10,4.156
+local,scan,snap,11,4.478
+local,scan,snap,12,4.537
+local,plan,combined,1,8.829
+local,plan,combined,2,8.184
+local,plan,combined,3,21.356
+local,plan,combined,4,6.175
+local,plan,combined,5,5.941
+local,plan,combined,6,6.002
+local,plan,combined,7,17.764
+local,plan,combined,8,7.536
+local,plan,combined,9,5.857
+local,plan,combined,10,12.846
+local,plan,combined,11,8.385
+local,plan,combined,12,7.558
+local,plan,snap,1,5.769
+local,plan,snap,2,6.88
+local,plan,snap,3,7.574
+local,plan,snap,4,6.208
+local,plan,snap,5,5.787
+local,plan,snap,6,6.861
+local,plan,snap,7,8.169
+local,plan,snap,8,8.043
+local,plan,snap,9,8.972
+local,plan,snap,10,5.189
+local,plan,snap,11,7.184
+local,plan,snap,12,4.385
+local,leaves,combined,1,4.794
+local,leaves,combined,2,5.611
+local,leaves,combined,3,5.895
+local,leaves,combined,4,4.29
+local,leaves,combined,5,3.967
+local,leaves,combined,6,4.666
+local,leaves,combined,7,5.065
+local,leaves,combined,8,5.907
+local,leaves,combined,9,4.084
+local,leaves,combined,10,10.23
+local,leaves,combined,11,5.137
+local,leaves,combined,12,5.064
+local,leaves,snap,1,4.848
+local,leaves,snap,2,5.487
+local,leaves,snap,3,5.177
+local,leaves,snap,4,4.311
+local,leaves,snap,5,4.257
+local,leaves,snap,6,4.356
+local,leaves,snap,7,8.036
+local,leaves,snap,8,4.741
+local,leaves,snap,9,5.406
+local,leaves,snap,10,4.632
+local,leaves,snap,11,4.15
+local,leaves,snap,12,3.342
+local,rss,combined,1,68.3046875
+local,rss,combined,2,67.67578125
+local,rss,combined,3,68.75
+local,rss,combined,4,69.30859375
+local,rss,combined,5,68.83203125
+local,rss,combined,6,68.765625
+local,rss,combined,7,68.9609375
+local,rss,combined,8,68.2890625
+local,rss,combined,9,68.56640625
+local,rss,combined,10,68.26171875
+local,rss,combined,11,67.75390625
+local,rss,combined,12,66.5625
+local,rss,snap,1,87.578125
+local,rss,snap,2,85.71875
+local,rss,snap,3,85.21484375
+local,rss,snap,4,87.1171875
+local,rss,snap,5,85.22265625
+local,rss,snap,6,85.2734375
+local,rss,snap,7,87.89453125
+local,rss,snap,8,90.01953125
+local,rss,snap,9,88.09375
+local,rss,snap,10,91.29296875
+local,rss,snap,11,88.37890625
+local,rss,snap,12,92.7421875
+local,compiled,combined,1,0
+local,compiled,combined,2,0
+local,compiled,combined,3,0
+local,compiled,combined,4,0
+local,compiled,combined,5,0
+local,compiled,combined,6,0
+local,compiled,combined,7,0
+local,compiled,combined,8,0
+local,compiled,combined,9,0
+local,compiled,combined,10,0
+local,compiled,combined,11,0
+local,compiled,combined,12,0
+local,compiled,snap,1,0
+local,compiled,snap,2,0
+local,compiled,snap,3,0
+local,compiled,snap,4,0
+local,compiled,snap,5,0
+local,compiled,snap,6,0
+local,compiled,snap,7,0
+local,compiled,snap,8,0
+local,compiled,snap,9,0
+local,compiled,snap,10,0
+local,compiled,snap,11,0
+local,compiled,snap,12,0
+local,hits,combined,1,31
+local,hits,combined,2,31
+local,hits,combined,3,31
+local,hits,combined,4,31
+local,hits,combined,5,31
+local,hits,combined,6,31
+local,hits,combined,7,31
+local,hits,combined,8,31
+local,hits,combined,9,31
+local,hits,combined,10,31
+local,hits,combined,11,31
+local,hits,combined,12,31
+local,hits,snap,1,31
+local,hits,snap,2,31
+local,hits,snap,3,31
+local,hits,snap,4,31
+local,hits,snap,5,31
+local,hits,snap,6,31
+local,hits,snap,7,31
+local,hits,snap,8,31
+local,hits,snap,9,31
+local,hits,snap,10,31
+local,hits,snap,11,31
+local,hits,snap,12,31
+local,misses,combined,1,0
+local,misses,combined,2,0
+local,misses,combined,3,0
+local,misses,combined,4,0
+local,misses,combined,5,0
+local,misses,combined,6,0
+local,misses,combined,7,0
+local,misses,combined,8,0
+local,misses,combined,9,0
+local,misses,combined,10,0
+local,misses,combined,11,0
+local,misses,combined,12,0
+local,misses,snap,1,0
+local,misses,snap,2,0
+local,misses,snap,3,0
+local,misses,snap,4,0
+local,misses,snap,5,0
+local,misses,snap,6,0
+local,misses,snap,7,0
+local,misses,snap,8,0
+local,misses,snap,9,0
+local,misses,snap,10,0
+local,misses,snap,11,0
+local,misses,snap,12,0
+restore,wall,combined,1,684.4986
+restore,wall,combined,2,713.3983
+restore,wall,combined,3,602.7113
+restore,wall,combined,4,622.3555
+restore,wall,combined,5,633.358
+restore,wall,combined,6,610.9292
+restore,wall,combined,7,632.4379
+restore,wall,combined,8,705.5104
+restore,wall,combined,9,610.7127
+restore,wall,combined,10,859.8836
+restore,wall,combined,11,853.9278
+restore,wall,combined,12,1507.1553
+restore,wall,snap,1,603.8367
+restore,wall,snap,2,708.9339
+restore,wall,snap,3,740.2672
+restore,wall,snap,4,630.7311
+restore,wall,snap,5,656.3034
+restore,wall,snap,6,632.0936
+restore,wall,snap,7,751.0071
+restore,wall,snap,8,746.0858
+restore,wall,snap,9,1113.8487
+restore,wall,snap,10,763.5614
+restore,wall,snap,11,623.8223
+restore,wall,snap,12,490.3576
+restore,emit,combined,1,72.449
+restore,emit,combined,2,64.737
+restore,emit,combined,3,55.29
+restore,emit,combined,4,71.928
+restore,emit,combined,5,61.437
+restore,emit,combined,6,76.949
+restore,emit,combined,7,63.747
+restore,emit,combined,8,91.668
+restore,emit,combined,9,63.953
+restore,emit,combined,10,67.379
+restore,emit,combined,11,97.477
+restore,emit,combined,12,150.283
+restore,emit,snap,1,76.499
+restore,emit,snap,2,69.596
+restore,emit,snap,3,95.973
+restore,emit,snap,4,65.028
+restore,emit,snap,5,83.461
+restore,emit,snap,6,64.019
+restore,emit,snap,7,87.553
+restore,emit,snap,8,89.33
+restore,emit,snap,9,69.751
+restore,emit,snap,10,86.157
+restore,emit,snap,11,53.548
+restore,emit,snap,12,59.336
+restore,link,combined,1,100.527
+restore,link,combined,2,111.123
+restore,link,combined,3,92.935
+restore,link,combined,4,88.531
+restore,link,combined,5,103.829
+restore,link,combined,6,94.912
+restore,link,combined,7,84.18
+restore,link,combined,8,98.412
+restore,link,combined,9,79.453
+restore,link,combined,10,105.941
+restore,link,combined,11,105.604
+restore,link,combined,12,125.165
+restore,link,snap,1,89.821
+restore,link,snap,2,105.165
+restore,link,snap,3,100.591
+restore,link,snap,4,94.689
+restore,link,snap,5,89.105
+restore,link,snap,6,120.786
+restore,link,snap,7,96.922
+restore,link,snap,8,116.124
+restore,link,snap,9,99.124
+restore,link,snap,10,105.093
+restore,link,snap,11,76.068
+restore,link,snap,12,62.692
+restore,ask,combined,1,4.337
+restore,ask,combined,2,4.629
+restore,ask,combined,3,3.543
+restore,ask,combined,4,3.758
+restore,ask,combined,5,3.638
+restore,ask,combined,6,5.254
+restore,ask,combined,7,4.926
+restore,ask,combined,8,8.784
+restore,ask,combined,9,4.805
+restore,ask,combined,10,5.216
+restore,ask,combined,11,5.533
+restore,ask,combined,12,5.779
+restore,ask,snap,1,5.2
+restore,ask,snap,2,5.43
+restore,ask,snap,3,5.113
+restore,ask,snap,4,4.489
+restore,ask,snap,5,5.814
+restore,ask,snap,6,4.342
+restore,ask,snap,7,4.709
+restore,ask,snap,8,5.948
+restore,ask,snap,9,4.989
+restore,ask,snap,10,5.663
+restore,ask,snap,11,3.861
+restore,ask,snap,12,3.924
+restore,glue,combined,1,3.683
+restore,glue,combined,2,3.424
+restore,glue,combined,3,3.057
+restore,glue,combined,4,3.121
+restore,glue,combined,5,3.401
+restore,glue,combined,6,4.712
+restore,glue,combined,7,3.155
+restore,glue,combined,8,5.725
+restore,glue,combined,9,3.824
+restore,glue,combined,10,4.026
+restore,glue,combined,11,5.001
+restore,glue,combined,12,27.405
+restore,glue,snap,1,3.326
+restore,glue,snap,2,3.969
+restore,glue,snap,3,3.507
+restore,glue,snap,4,4.162
+restore,glue,snap,5,4.158
+restore,glue,snap,6,4.229
+restore,glue,snap,7,3.427
+restore,glue,snap,8,4.664
+restore,glue,snap,9,3.795
+restore,glue,snap,10,4.077
+restore,glue,snap,11,3.426
+restore,glue,snap,12,10.714
+restore,probe,combined,1,19.423
+restore,probe,combined,2,14.989
+restore,probe,combined,3,15.97
+restore,probe,combined,4,13.867
+restore,probe,combined,5,15.465
+restore,probe,combined,6,14.716
+restore,probe,combined,7,17.935
+restore,probe,combined,8,19.048
+restore,probe,combined,9,16.453
+restore,probe,combined,10,15.304
+restore,probe,combined,11,16.068
+restore,probe,combined,12,36.987
+restore,probe,snap,1,18.138
+restore,probe,snap,2,18.033
+restore,probe,snap,3,40.902
+restore,probe,snap,4,16.073
+restore,probe,snap,5,27.732
+restore,probe,snap,6,14.583
+restore,probe,snap,7,20.855
+restore,probe,snap,8,17.06
+restore,probe,snap,9,15.078
+restore,probe,snap,10,25.007
+restore,probe,snap,11,13.094
+restore,probe,snap,12,11.339
+restore,scan,combined,1,6.029
+restore,scan,combined,2,6.087
+restore,scan,combined,3,4.501
+restore,scan,combined,4,6.066
+restore,scan,combined,5,7.574
+restore,scan,combined,6,5.555
+restore,scan,combined,7,5.886
+restore,scan,combined,8,7.52
+restore,scan,combined,9,6.85
+restore,scan,combined,10,6.312
+restore,scan,combined,11,11.443
+restore,scan,combined,12,10.376
+restore,scan,snap,1,5.765
+restore,scan,snap,2,6.802
+restore,scan,snap,3,6.813
+restore,scan,snap,4,6.183
+restore,scan,snap,5,7.71
+restore,scan,snap,6,5.75
+restore,scan,snap,7,7.034
+restore,scan,snap,8,6.902
+restore,scan,snap,9,5.759
+restore,scan,snap,10,8.527
+restore,scan,snap,11,5.253
+restore,scan,snap,12,3.901
+restore,plan,combined,1,7.941
+restore,plan,combined,2,6.585
+restore,plan,combined,3,6.232
+restore,plan,combined,4,7.283
+restore,plan,combined,5,5.869
+restore,plan,combined,6,6.513
+restore,plan,combined,7,6.267
+restore,plan,combined,8,8.103
+restore,plan,combined,9,6.666
+restore,plan,combined,10,7.507
+restore,plan,combined,11,21.738
+restore,plan,combined,12,25.274
+restore,plan,snap,1,16.511
+restore,plan,snap,2,7.495
+restore,plan,snap,3,7.046
+restore,plan,snap,4,6.495
+restore,plan,snap,5,8.12
+restore,plan,snap,6,7.017
+restore,plan,snap,7,19.634
+restore,plan,snap,8,19.144
+restore,plan,snap,9,6.876
+restore,plan,snap,10,8.911
+restore,plan,snap,11,5.391
+restore,plan,snap,12,4.148
+restore,leaves,combined,1,19.137
+restore,leaves,combined,2,17.911
+restore,leaves,combined,3,13.996
+restore,leaves,combined,4,27.989
+restore,leaves,combined,5,16.26
+restore,leaves,combined,6,23.959
+restore,leaves,combined,7,16.644
+restore,leaves,combined,8,18.926
+restore,leaves,combined,9,16.344
+restore,leaves,combined,10,18.943
+restore,leaves,combined,11,22.299
+restore,leaves,combined,12,26.851
+restore,leaves,snap,1,18.101
+restore,leaves,snap,2,18.271
+restore,leaves,snap,3,20.563
+restore,leaves,snap,4,17.16
+restore,leaves,snap,5,18.601
+restore,leaves,snap,6,17.26
+restore,leaves,snap,7,20.009
+restore,leaves,snap,8,22.736
+restore,leaves,snap,9,22.135
+restore,leaves,snap,10,21.091
+restore,leaves,snap,11,12.736
+restore,leaves,snap,12,13.133
+restore,rss,combined,1,80.42578125
+restore,rss,combined,2,81.0703125
+restore,rss,combined,3,80.20703125
+restore,rss,combined,4,80.45703125
+restore,rss,combined,5,82.1328125
+restore,rss,combined,6,80.52734375
+restore,rss,combined,7,80.52734375
+restore,rss,combined,8,79.73828125
+restore,rss,combined,9,80.21875
+restore,rss,combined,10,79.44921875
+restore,rss,combined,11,78.69140625
+restore,rss,combined,12,79.0
+restore,rss,snap,1,90.35546875
+restore,rss,snap,2,89.69921875
+restore,rss,snap,3,90.8984375
+restore,rss,snap,4,89.69140625
+restore,rss,snap,5,88.77734375
+restore,rss,snap,6,89.3125
+restore,rss,snap,7,91.75
+restore,rss,snap,8,92.40234375
+restore,rss,snap,9,93.7734375
+restore,rss,snap,10,92.96875
+restore,rss,snap,11,94.35546875
+restore,rss,snap,12,94.9375
+restore,compiled,combined,1,0
+restore,compiled,combined,2,0
+restore,compiled,combined,3,0
+restore,compiled,combined,4,0
+restore,compiled,combined,5,0
+restore,compiled,combined,6,0
+restore,compiled,combined,7,0
+restore,compiled,combined,8,0
+restore,compiled,combined,9,0
+restore,compiled,combined,10,0
+restore,compiled,combined,11,0
+restore,compiled,combined,12,0
+restore,compiled,snap,1,0
+restore,compiled,snap,2,0
+restore,compiled,snap,3,0
+restore,compiled,snap,4,0
+restore,compiled,snap,5,0
+restore,compiled,snap,6,0
+restore,compiled,snap,7,0
+restore,compiled,snap,8,0
+restore,compiled,snap,9,0
+restore,compiled,snap,10,0
+restore,compiled,snap,11,0
+restore,compiled,snap,12,0
+restore,hits,combined,1,31
+restore,hits,combined,2,31
+restore,hits,combined,3,31
+restore,hits,combined,4,31
+restore,hits,combined,5,31
+restore,hits,combined,6,31
+restore,hits,combined,7,31
+restore,hits,combined,8,31
+restore,hits,combined,9,31
+restore,hits,combined,10,31
+restore,hits,combined,11,31
+restore,hits,combined,12,31
+restore,hits,snap,1,31
+restore,hits,snap,2,31
+restore,hits,snap,3,31
+restore,hits,snap,4,31
+restore,hits,snap,5,31
+restore,hits,snap,6,31
+restore,hits,snap,7,31
+restore,hits,snap,8,31
+restore,hits,snap,9,31
+restore,hits,snap,10,31
+restore,hits,snap,11,31
+restore,hits,snap,12,31
+restore,misses,combined,1,0
+restore,misses,combined,2,0
+restore,misses,combined,3,0
+restore,misses,combined,4,0
+restore,misses,combined,5,0
+restore,misses,combined,6,0
+restore,misses,combined,7,0
+restore,misses,combined,8,0
+restore,misses,combined,9,0
+restore,misses,combined,10,0
+restore,misses,combined,11,0
+restore,misses,combined,12,0
+restore,misses,snap,1,0
+restore,misses,snap,2,0
+restore,misses,snap,3,0
+restore,misses,snap,4,0
+restore,misses,snap,5,0
+restore,misses,snap,6,0
+restore,misses,snap,7,0
+restore,misses,snap,8,0
+restore,misses,snap,9,0
+restore,misses,snap,10,0
+restore,misses,snap,11,0
+restore,misses,snap,12,0
+cold,wall,1,1,3720.0727
+cold,wall,1,2,4218.3449
+cold,wall,1,3,3544.4049
+cold,wall,1,4,4401.3807
+cold,wall,1,5,5155.7388
+cold,wall,1,6,5030.4226
+cold,wall,1,7,4298.5485
+cold,wall,1,8,3825.5399
+cold,wall,1,9,3837.2042
+cold,wall,1,10,3837.4952
+cold,wall,3,1,2038.465
+cold,wall,3,2,2093.9599
+cold,wall,3,3,1677.2403
+cold,wall,3,4,2874.7801
+cold,wall,3,5,2390.5969
+cold,wall,3,6,2562.7057
+cold,wall,3,7,2265.4108
+cold,wall,3,8,2053.1257
+cold,wall,3,9,1994.9295
+cold,wall,3,10,1960.4049
+cold,wall,6,1,1653.2855
+cold,wall,6,2,1384.8207
+cold,wall,6,3,1650.4971
+cold,wall,6,4,2168.3699
+cold,wall,6,5,2218.3273
+cold,wall,6,6,2244.1982
+cold,wall,6,7,2132.6585
+cold,wall,6,8,1579.6934
+cold,wall,6,9,1529.744
+cold,wall,6,10,1541.2713
+cold,emit,1,1,339.427
+cold,emit,1,2,370.801
+cold,emit,1,3,392.935
+cold,emit,1,4,441.167
+cold,emit,1,5,500.533
+cold,emit,1,6,512.056
+cold,emit,1,7,427.122
+cold,emit,1,8,375.696
+cold,emit,1,9,374.33
+cold,emit,1,10,357.402
+cold,emit,3,1,232.081
+cold,emit,3,2,268.765
+cold,emit,3,3,204.373
+cold,emit,3,4,319.21
+cold,emit,3,5,275.96
+cold,emit,3,6,301.272
+cold,emit,3,7,288.71
+cold,emit,3,8,282.825
+cold,emit,3,9,272.487
+cold,emit,3,10,248.958
+cold,emit,6,1,239.041
+cold,emit,6,2,223.272
+cold,emit,6,3,270.87
+cold,emit,6,4,359.966
+cold,emit,6,5,342.551
+cold,emit,6,6,437.138
+cold,emit,6,7,274.418
+cold,emit,6,8,251.943
+cold,emit,6,9,252.241
+cold,emit,6,10,246.376
+cold,link,1,1,65.542
+cold,link,1,2,69.87
+cold,link,1,3,72.055
+cold,link,1,4,82.838
+cold,link,1,5,114.556
+cold,link,1,6,112.035
+cold,link,1,7,97.215
+cold,link,1,8,97.997
+cold,link,1,9,76.327
+cold,link,1,10,82.689
+cold,link,3,1,71.191
+cold,link,3,2,97.467
+cold,link,3,3,65.633
+cold,link,3,4,136.264
+cold,link,3,5,89.496
+cold,link,3,6,125.269
+cold,link,3,7,110.599
+cold,link,3,8,75.402
+cold,link,3,9,94.944
+cold,link,3,10,120.416
+cold,link,6,1,67.292
+cold,link,6,2,80.581
+cold,link,6,3,100.882
+cold,link,6,4,131.658
+cold,link,6,5,130.595
+cold,link,6,6,177.046
+cold,link,6,7,114.087
+cold,link,6,8,96.171
+cold,link,6,9,92.918
+cold,link,6,10,118.749
+cold,ask,1,1,0.459
+cold,ask,1,2,0.707
+cold,ask,1,3,0.716
+cold,ask,1,4,0.59
+cold,ask,1,5,0.749
+cold,ask,1,6,1.078
+cold,ask,1,7,0.51
+cold,ask,1,8,0.618
+cold,ask,1,9,0.476
+cold,ask,1,10,0.499
+cold,ask,3,1,0.448
+cold,ask,3,2,0.439
+cold,ask,3,3,0.411
+cold,ask,3,4,0.473
+cold,ask,3,5,0.717
+cold,ask,3,6,0.904
+cold,ask,3,7,0.767
+cold,ask,3,8,0.483
+cold,ask,3,9,0.636
+cold,ask,3,10,0.479
+cold,ask,6,1,0.485
+cold,ask,6,2,0.436
+cold,ask,6,3,0.444
+cold,ask,6,4,0.524
+cold,ask,6,5,0.794
+cold,ask,6,6,0.511
+cold,ask,6,7,0.507
+cold,ask,6,8,0.689
+cold,ask,6,9,0.516
+cold,ask,6,10,0.467
+cold,glue,1,1,0.0
+cold,glue,1,2,0.0
+cold,glue,1,3,0.0
+cold,glue,1,4,0.0
+cold,glue,1,5,0.0
+cold,glue,1,6,0.0
+cold,glue,1,7,0.0
+cold,glue,1,8,0.0
+cold,glue,1,9,0.0
+cold,glue,1,10,0.0
+cold,glue,3,1,0.0
+cold,glue,3,2,0.0
+cold,glue,3,3,0.0
+cold,glue,3,4,0.0
+cold,glue,3,5,0.0
+cold,glue,3,6,0.0
+cold,glue,3,7,0.0
+cold,glue,3,8,0.0
+cold,glue,3,9,0.0
+cold,glue,3,10,0.0
+cold,glue,6,1,0.0
+cold,glue,6,2,0.0
+cold,glue,6,3,0.0
+cold,glue,6,4,0.0
+cold,glue,6,5,0.0
+cold,glue,6,6,0.0
+cold,glue,6,7,0.0
+cold,glue,6,8,0.0
+cold,glue,6,9,0.0
+cold,glue,6,10,0.0
+cold,probe,1,1,13.623
+cold,probe,1,2,16.108
+cold,probe,1,3,15.617
+cold,probe,1,4,18.386
+cold,probe,1,5,22.318
+cold,probe,1,6,28.424
+cold,probe,1,7,41.923
+cold,probe,1,8,15.448
+cold,probe,1,9,16.122
+cold,probe,1,10,14.021
+cold,probe,3,1,16.084
+cold,probe,3,2,17.729
+cold,probe,3,3,12.256
+cold,probe,3,4,23.091
+cold,probe,3,5,18.797
+cold,probe,3,6,30.012
+cold,probe,3,7,15.473
+cold,probe,3,8,16.034
+cold,probe,3,9,16.267
+cold,probe,3,10,15.213
+cold,probe,6,1,16.146
+cold,probe,6,2,16.728
+cold,probe,6,3,15.098
+cold,probe,6,4,32.902
+cold,probe,6,5,37.061
+cold,probe,6,6,18.806
+cold,probe,6,7,16.13
+cold,probe,6,8,15.916
+cold,probe,6,9,18.232
+cold,probe,6,10,15.94
+cold,scan,1,1,28.417
+cold,scan,1,2,32.687
+cold,scan,1,3,34.289
+cold,scan,1,4,35.4
+cold,scan,1,5,54.933
+cold,scan,1,6,48.583
+cold,scan,1,7,31.721
+cold,scan,1,8,29.393
+cold,scan,1,9,32.057
+cold,scan,1,10,30.621
+cold,scan,3,1,13.507
+cold,scan,3,2,12.544
+cold,scan,3,3,12.757
+cold,scan,3,4,20.535
+cold,scan,3,5,17.29
+cold,scan,3,6,17.883
+cold,scan,3,7,20.049
+cold,scan,3,8,14.823
+cold,scan,3,9,16.676
+cold,scan,3,10,16.866
+cold,scan,6,1,11.229
+cold,scan,6,2,11.311
+cold,scan,6,3,12.193
+cold,scan,6,4,14.824
+cold,scan,6,5,18.565
+cold,scan,6,6,13.64
+cold,scan,6,7,13.494
+cold,scan,6,8,11.937
+cold,scan,6,9,11.309
+cold,scan,6,10,12.199
+cold,plan,1,1,9.306
+cold,plan,1,2,9.879
+cold,plan,1,3,8.942
+cold,plan,1,4,14.888
+cold,plan,1,5,13.292
+cold,plan,1,6,15.942
+cold,plan,1,7,10.872
+cold,plan,1,8,10.477
+cold,plan,1,9,12.972
+cold,plan,1,10,11.146
+cold,plan,3,1,7.582
+cold,plan,3,2,7.523
+cold,plan,3,3,9.124
+cold,plan,3,4,12.133
+cold,plan,3,5,10.238
+cold,plan,3,6,14.11
+cold,plan,3,7,11.841
+cold,plan,3,8,9.525
+cold,plan,3,9,8.853
+cold,plan,3,10,9.56
+cold,plan,6,1,9.667
+cold,plan,6,2,7.256
+cold,plan,6,3,7.949
+cold,plan,6,4,11.197
+cold,plan,6,5,23.913
+cold,plan,6,6,8.679
+cold,plan,6,7,10.568
+cold,plan,6,8,8.494
+cold,plan,6,9,8.06
+cold,plan,6,10,9.614
+cold,leaves,1,1,40.777
+cold,leaves,1,2,46.95
+cold,leaves,1,3,36.164
+cold,leaves,1,4,40.801
+cold,leaves,1,5,37.581
+cold,leaves,1,6,45.998
+cold,leaves,1,7,28.926
+cold,leaves,1,8,23.466
+cold,leaves,1,9,39.831
+cold,leaves,1,10,26.132
+cold,leaves,3,1,15.547
+cold,leaves,3,2,13.867
+cold,leaves,3,3,12.855
+cold,leaves,3,4,21.397
+cold,leaves,3,5,20.686
+cold,leaves,3,6,20.125
+cold,leaves,3,7,19.725
+cold,leaves,3,8,16.998
+cold,leaves,3,9,17.345
+cold,leaves,3,10,15.087
+cold,leaves,6,1,14.127
+cold,leaves,6,2,11.61
+cold,leaves,6,3,12.342
+cold,leaves,6,4,17.162
+cold,leaves,6,5,15.83
+cold,leaves,6,6,14.603
+cold,leaves,6,7,15.787
+cold,leaves,6,8,13.864
+cold,leaves,6,9,13.32
+cold,leaves,6,10,12.505
+cold,rss,1,1,106.65234375
+cold,rss,1,2,106.75
+cold,rss,1,3,105.859375
+cold,rss,1,4,104.32421875
+cold,rss,1,5,105.484375
+cold,rss,1,6,106.16796875
+cold,rss,1,7,105.43359375
+cold,rss,1,8,106.12109375
+cold,rss,1,9,107.43359375
+cold,rss,1,10,106.12890625
+cold,rss,3,1,107.6015625
+cold,rss,3,2,105.16015625
+cold,rss,3,3,107.9921875
+cold,rss,3,4,106.62109375
+cold,rss,3,5,107.44921875
+cold,rss,3,6,106.8046875
+cold,rss,3,7,106.8515625
+cold,rss,3,8,106.26953125
+cold,rss,3,9,106.53515625
+cold,rss,3,10,107.8125
+cold,rss,6,1,107.25
+cold,rss,6,2,108.0390625
+cold,rss,6,3,108.09765625
+cold,rss,6,4,107.90234375
+cold,rss,6,5,105.9375
+cold,rss,6,6,107.23828125
+cold,rss,6,7,107.98828125
+cold,rss,6,8,108.01171875
+cold,rss,6,9,108.64453125
+cold,rss,6,10,108.12109375
+cold,compiled,1,1,26
+cold,compiled,1,2,26
+cold,compiled,1,3,26
+cold,compiled,1,4,26
+cold,compiled,1,5,26
+cold,compiled,1,6,26
+cold,compiled,1,7,26
+cold,compiled,1,8,26
+cold,compiled,1,9,26
+cold,compiled,1,10,26
+cold,compiled,3,1,26
+cold,compiled,3,2,26
+cold,compiled,3,3,26
+cold,compiled,3,4,26
+cold,compiled,3,5,26
+cold,compiled,3,6,26
+cold,compiled,3,7,26
+cold,compiled,3,8,26
+cold,compiled,3,9,26
+cold,compiled,3,10,26
+cold,compiled,6,1,26
+cold,compiled,6,2,26
+cold,compiled,6,3,26
+cold,compiled,6,4,26
+cold,compiled,6,5,26
+cold,compiled,6,6,26
+cold,compiled,6,7,26
+cold,compiled,6,8,26
+cold,compiled,6,9,26
+cold,compiled,6,10,26
+cold,hits,1,1,0
+cold,hits,1,2,0
+cold,hits,1,3,0
+cold,hits,1,4,0
+cold,hits,1,5,0
+cold,hits,1,6,0
+cold,hits,1,7,0
+cold,hits,1,8,0
+cold,hits,1,9,0
+cold,hits,1,10,0
+cold,hits,3,1,0
+cold,hits,3,2,0
+cold,hits,3,3,0
+cold,hits,3,4,0
+cold,hits,3,5,0
+cold,hits,3,6,0
+cold,hits,3,7,0
+cold,hits,3,8,0
+cold,hits,3,9,0
+cold,hits,3,10,0
+cold,hits,6,1,0
+cold,hits,6,2,0
+cold,hits,6,3,0
+cold,hits,6,4,0
+cold,hits,6,5,0
+cold,hits,6,6,0
+cold,hits,6,7,0
+cold,hits,6,8,0
+cold,hits,6,9,0
+cold,hits,6,10,0
+cold,misses,1,1,31
+cold,misses,1,2,31
+cold,misses,1,3,31
+cold,misses,1,4,31
+cold,misses,1,5,31
+cold,misses,1,6,31
+cold,misses,1,7,31
+cold,misses,1,8,31
+cold,misses,1,9,31
+cold,misses,1,10,31
+cold,misses,3,1,31
+cold,misses,3,2,31
+cold,misses,3,3,31
+cold,misses,3,4,31
+cold,misses,3,5,31
+cold,misses,3,6,31
+cold,misses,3,7,31
+cold,misses,3,8,31
+cold,misses,3,9,31
+cold,misses,3,10,31
+cold,misses,6,1,31
+cold,misses,6,2,31
+cold,misses,6,3,31
+cold,misses,6,4,31
+cold,misses,6,5,31
+cold,misses,6,6,31
+cold,misses,6,7,31
+cold,misses,6,8,31
+cold,misses,6,9,31
+cold,misses,6,10,31
