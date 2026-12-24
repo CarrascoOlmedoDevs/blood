@@ -104,3 +104,13 @@ In a local self-build with 278/278 object hits, the seed spent 121.38 s
 checking and 39.70 s emitting out of 228.62 s. A later source edit had
 63,664 scan hits and 209 misses, with 260/278 object hits. These are
 diagnostic traces at different cache states, not a speedup comparison.
+
+## Driver control under contention
+
+The in-compiler control uses BLOOD_WIN_DIRECT_LLD=0 and 1 in the same
+directory with BLOOD_OBJ_CACHE=0. After two warmup rounds, all 15
+shuffled pairs (seed 310) compiled zero objects and produced the same
+DLL hash. Link medians were 414.98 and 189.16 ms, respectively. Total
+wall medians were 1267.04 and 1076.82 ms. Concurrent builds made this
+series noisy. Both paired 95% intervals include parity. Keep the existing
+default and its fallback. The direct driver is already enabled.
